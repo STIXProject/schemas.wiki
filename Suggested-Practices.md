@@ -10,6 +10,8 @@ STIX IDs are [XML QNames](http://en.wikipedia.org/wiki/QName). Each ID includes 
 
 `[ns prefix]:[construct type]-[GUID]`
 
+The "ns prefix" should be a namespace prefix bound to a namespace owned/controlled by the producer of the content.
+
 Some examples:
 ```
 acme:package-ce431003-ad07-4c96-bd7a-a50a3196e2a0
@@ -23,7 +25,7 @@ In order to use this approach, you will need to define that namespace prefix in 
 <stix:STIX_Package xmlns:acme="http://acme.example.com" ...
 ```
 
-This format provides high assurance that IDs will be both unique and meaningful, because the producer namespace denotes who's producing it, the construct name denotes what it is, and the GUID guarantees uniqueness.
+This format provides high assurance that IDs will be both unique and meaningful, because the producer namespace denotes who's producing it, the construct name denotes what it is, and the overall ID including the GUID lends a high degree of confidence in its uniqueness.
 
 ## Referencing vs. Embedding
 
