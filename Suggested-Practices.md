@@ -1,4 +1,4 @@
-This page contains suggested practices for developing and consuming STIX content. There's a similar page in the CybOX wiki for CybOX Suggested Practices (TODO).
+This page contains suggested practices for developing and consuming STIX content. There's a similar page in the CybOX wiki for [CybOX Suggested Practices](https://github.com/CybOXProject/schemas/wiki/Suggested-Practices).
 
 Note that these are simply suggested practices. In many cases, operational or technical concerns may prohibit you from implementing them or they may just not make sense in your situation. That's perfectly fine, these are just suggestions.
 
