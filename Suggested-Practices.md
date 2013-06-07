@@ -107,7 +107,7 @@ If possible, an indicator should include the following fields:
 * A confidence assertion
 
 ### Creating pattern observables for indicators
-When creating observables for use as patterns within indicators, you should always set the condition attribute to an appropriate value, even if that value is equals. Leaving off the condition attribute implies that the observable is an instance rather than a pattern.
+When creating observables for use as patterns within indicators, you should always set the condition attribute on all possible fields to an appropriate value, even if that value is equals. Leaving off the condition attribute implies that the observable is an instance rather than a pattern.
 
 ## Handling
 
