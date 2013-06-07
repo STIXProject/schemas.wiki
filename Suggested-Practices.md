@@ -106,11 +106,6 @@ If possible, an indicator should include the following fields:
 * Indicated_TTP, even if pointing to a very simple TTP with just a title
 * A confidence assertion
 
-### Indicator Composition vs. Observable Composition
-Many times, you'll be creating indicators that include several pieces of information. For example, the indicator might include a few registry keys and a file hash for a piece of malware.
-
-When representing this, you can take two approaches: one is to include one indicator with an observable composition element for each value and the other is to include multiple indicators with a composite indicator. This decision is again a judgment call, but you should use indicator composition with individual indicators for each individually relevant piece of information.
-
 ### Creating pattern observables for indicators
 When creating observables for use as patterns within indicators, you should always set the condition attribute to an appropriate value, even if that value is equals. Leaving off the condition attribute implies that the observable is an instance rather than a pattern.
 
