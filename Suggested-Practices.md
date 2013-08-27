@@ -13,7 +13,7 @@ STIX IDs are [XML QNames](http://en.wikipedia.org/wiki/QName). Each ID includes 
 The "ns prefix" should be a namespace prefix bound to a namespace owned/controlled by the producer of the content.
 
 Some examples:
-```
+```xml
 acme:package-ce431003-ad07-4c96-bd7a-a50a3196e2a0
 acme:indicator-bf8bc5d5-c7e6-46b0-8d22-7500fea77196
 acme:campaign-79090715-8d6a-46b7-943b-c0bb9e063788
