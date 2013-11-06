@@ -6,4 +6,3 @@
 * [#67, Create STIX default vocabulary for Course_Of_Action/Type](https://github.com/STIXProject/schemas/issues/67)
 
 ### Proposal
-ST
