@@ -30,6 +30,14 @@ Specific suggests have been:
 |Compromised PKI Cert|Indicator describes a compromised PKI Certificate|
 |Login Name|Indicator describes a compromised Login Name|
 
+The process for this expansion will be the standard for changing a vocabulary:
+1. Create a new vocabulary, IndicatorTypeVocab-1.1, as a clone of IndicatorTypeVocab-1.0
+1. Add the new values to the vocabulary
+1. Update the default vocabulary for the Indicator/Type field to the new IndicatorTypeVocab-1.1.
+
+#### Impact
+There is no expected compatibility impact. Producers will have the option to use values in the new vocabulary and consumers can choose to use the new vocabulary or not as before.
+
 #### Requested Feedback
 
 1. Do all of the items being suggested for inclusion make sense? Are the descriptions and names accurate?
