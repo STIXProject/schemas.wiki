@@ -31,9 +31,10 @@ Specific suggests have been:
 |Login Name|Indicator describes a compromised Login Name|
 
 The process for this expansion will be the standard for changing a vocabulary:
-1. Create a new vocabulary, IndicatorTypeVocab-1.1, as a clone of IndicatorTypeVocab-1.0
+
+1. Create a new vocabulary, ```IndicatorTypeVocab-1.1```, as a clone of ```IndicatorTypeVocab-1.0```
 1. Add the new values to the vocabulary
-1. Update the default vocabulary for the Indicator/Type field to the new IndicatorTypeVocab-1.1.
+1. Update the default vocabulary for the ```Indicator/Type``` field to the new ```IndicatorTypeVocab-1.1```.
 
 #### Impact
 There is no expected compatibility impact. Producers will have the option to use values in the new vocabulary and consumers can choose to use the new vocabulary or not as before.
