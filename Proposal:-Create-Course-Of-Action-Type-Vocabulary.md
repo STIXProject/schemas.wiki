@@ -1,4 +1,5 @@
-**Comment Period Closes**: November 22, 2013  
+**Status**: Unreleased  
+**Comment Period Closes**: TBD  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/67
 
