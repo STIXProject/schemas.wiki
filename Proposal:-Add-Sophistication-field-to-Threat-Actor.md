@@ -8,9 +8,9 @@ This proposal concerns the STIX Threat Actor construct. In 1.0.1, there is no fi
 
 #### Proposal
 
-Add a field for representing the sophistication of a threat actor in STIX. This field would be of type ```stixCommon:StatementType```, which is used for many other fields in the Threat Actor construct (Motivation, Intended_Effect, and others).
+Add a field for representing the sophistication of a threat actor in STIX. This field would be of type ```stixCommon:StatementType```, which is used for many other fields in the Threat Actor construct (```Motivation```, ```Intended_Effect```, and others).
 
-Use of the StatementType allows you to convey a value in a controlled vocabulary, a description, a confidence, a timestamp the statement was made, and the information source of the statement.
+Use of the ```StatementType``` allows you to convey a value in a controlled vocabulary, a description, a confidence, a timestamp the statement was made, and the information source of the statement.
 
 Usage of the field would look something like this:
 
