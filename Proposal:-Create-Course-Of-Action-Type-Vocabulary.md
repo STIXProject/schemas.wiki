@@ -30,6 +30,11 @@ A community member suggested the following list:
 * ECS
 * Other
 
+The created vocabulary will be added to the ```stix_default_vocabularies.xsd``` file using the same structure as existing vocabularies and the schema annotations for the ```Course_Of_Action/Type``` field will be updated to suggest the new vocabulary as the default.
+
+#### Impact
+There is no compatibility impact expected to this change. Producers can use the new vocabulary as they choose and consumers can accept it or continue to accept free-form text as before.
+
 #### Requested Feedback
 
 1. Do all of the items being suggested for inclusion make sense? Are the names accurate?
