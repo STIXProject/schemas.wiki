@@ -24,6 +24,9 @@ Usage of the field would look something like this:
 </ta:ThreatActor>
 ```
 
+#### Impact
+There is no compatibility impact expected. Producers can begin to use the new ```Sophistication``` field and STIX 1.1 consumers can support it or not as they would any other field.
+
 #### Requested Feedback
 
 1. Should we add a ```Sophistication``` field to Threat Actor?
