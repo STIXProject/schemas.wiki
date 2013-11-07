@@ -13,7 +13,8 @@ Correct this vocabulary using the standard vocabulary update process:
 * Fix the typo in the newly created MotivationTypeVocab-1.1
 * Update the schema annotations for the Threat_Actor construct to indicate that MotivationTypeVocab-1.1 is the default vocabulary for the motivation field.
 
-This process allows producers of STIX 1.1 content to either upgrade to the corrected version or, if desired, to continue to use the old version. Consumers are not required to support both versions but, as a best practice, should.
+#### Impact
+There is no compatibility impact expected from this change. Producers can use the new vocabulary as they choose or continue to use the old one, while consumers may either support or not support the new vocabulary as they do any other vocabulary.
 
 #### Requested Feedback
 
