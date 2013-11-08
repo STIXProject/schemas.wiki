@@ -18,6 +18,7 @@ The suggested structure is to use an External_ID ID/Source pair, such that the m
 <incident:Incident id="example-1" xsi:type="incident:IncidentType">
   <External_ID source="Jira">ID-2134</External_ID>
 </incident:Incident>
+```
 
 #### Impact
 There is no expected compatibility impact. Producers will have the option to use the new fields and consumers can choose to handle or not handle them as with any other field in STIX.
