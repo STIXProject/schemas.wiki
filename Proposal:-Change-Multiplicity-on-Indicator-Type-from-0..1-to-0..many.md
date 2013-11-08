@@ -14,7 +14,7 @@ This proposal concerns the Type field of the STIX Indicator component. In STIX 1
 ```
 
 #### Proposal
-Change the multiplicity of the Type field on Indicator from ```0...1``` to ```0...many```. This would allow indicators to have multiple types, a feature that has been requested by the community. An example of an indicator with multiple types is:
+Change the multiplicity of the Type field on Indicator from ```0...1``` to ```0...many```. This would allow indicators to have multiple types, a feature that has been requested by the community. An example of an indicator with multiple types could be an indicator for IP addresses in a C2 network:
 
 ```
 <indicator:Indicator xsi:type="indicator:IndicatorType" id="example-1">
@@ -24,7 +24,7 @@ Change the multiplicity of the Type field on Indicator from ```0...1``` to ```0.
 </indicator:Indicator>
 ```
 
-Note the addition of the new Type, which would not have been legal in STIX 1.0.1. The specific schema change is to add the @maxOccurs attribute to the definition for IndicatorType/Type and set it to "unbounded" (the default is 1):
+Note the addition of the additional ```Type``` element, which would not have been legal in STIX 1.0.1. The specific schema change is to add the @maxOccurs attribute to the definition for IndicatorType/Type and set it to "unbounded" (the default is 1):
 
 **Old**
 ```
