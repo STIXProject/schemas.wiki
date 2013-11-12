@@ -8,7 +8,7 @@ This proposal concerns the STIX Threat Actor construct. In 1.0.1, there is no fi
 
 #### Proposal
 
-> This proposal and the suggested vocabulary were initially suggested by iSight Partners, Inc.
+> This proposal and the initial vocabulary were suggested by iSight Partners, Inc.
 
 Add a field for representing the sophistication of a threat actor in STIX. This field would be of type ```stixCommon:StatementType```, which is used for many other fields in the Threat Actor construct (```Motivation```, ```Intended_Effect```, and others).
 
