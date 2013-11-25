@@ -20,7 +20,7 @@ Usage of the field would look something like this:
 <ta:Threat_Actor>
   <ta:Title>Some Threat Actor</ta:Title>
   <ta:Sophistication>
-    <stixCommon:Value xsi:type="vocabs:ThreatActorSophisticationVocab-1.0">APT</stixCommon:Value>
+    <stixCommon:Value xsi:type="vocabs:ThreatActorSophisticationVocab-1.0">Innovator</stixCommon:Value>
     <stixCommon:Description>This actor is ...</stixCommon:Description>
   </ta:Sophistication>
 </ta:ThreatActor>
