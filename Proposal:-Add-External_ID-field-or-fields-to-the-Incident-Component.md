@@ -16,7 +16,7 @@ The suggested structure is to use an External_ID ID/Source pair, such that the m
 
 ```
 <incident:Incident id="example-1" xsi:type="incident:IncidentType">
-  <External_ID source="Jira">ID-2134</External_ID>
+  <External_ID source="ACME RTIR">ID-2134</External_ID>
 </incident:Incident>
 ```
 
