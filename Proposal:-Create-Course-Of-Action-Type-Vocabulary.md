@@ -1,4 +1,4 @@
-**Status**: Open  
+**Status**: Accepted, no additional suggestions  
 **Comment Period Closes**: November 22, 2013  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/67
@@ -40,3 +40,7 @@ There is no compatibility impact expected to this change. Producers can use the 
 
 1. Do all of the items being suggested for inclusion make sense? Are the names accurate?
 1. We'll need to add descriptions to these names. Are there any suggestions for descriptions?
+
+#### Resolution
+
+This proposal was accepted for 1.1 with no additional suggestions or modifications. It will be implemented as described above.
