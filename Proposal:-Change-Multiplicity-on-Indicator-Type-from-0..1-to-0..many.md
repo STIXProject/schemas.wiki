@@ -1,4 +1,4 @@
-**Status**: Open  
+**Status**: Accepted  
 **Comment Period Closes**: November 22, 2013  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/58
@@ -50,3 +50,7 @@ The drawback of this change is that, while it is technically backwards compatibl
 
 1. Should we make this change in STIX 1.1?
 1. If not, should we consider it for STIX 2.0?
+
+#### Resolution
+
+This proposal was accepted for STIX 1.1 and will be implemented as described above.
