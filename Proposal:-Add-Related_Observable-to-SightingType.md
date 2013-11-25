@@ -29,6 +29,7 @@ As an example of this capability:
     </indicator:Observable>
     <indicator:Sightings>
         <indicator:Sighting timestamp="2012-11-28T11:35:15Z">
+            <indicator:Source>Acme</indicator:Source>
             <indicator:Related_Observable>
                 <cybox:Object id="example-4">
                     <cybox:Properties xsi:type="URIObject:URIObjectType">
