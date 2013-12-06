@@ -1,4 +1,4 @@
-This page discusses contains information about the upcoming STIX 1.1 release. When complete, [STIX 1.1](http://stix.mitre.org/language/version1.1/) will be available on the main STIX website.
+This page contains information about the upcoming STIX 1.1 release. When complete, [STIX 1.1](http://stix.mitre.org/language/version1.1/) will be available on the main STIX website.
 
 ## Release Timeline
 
