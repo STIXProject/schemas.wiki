@@ -3,11 +3,11 @@ This page contains information about the upcoming STIX 1.1 release. When complet
 ## Release Timeline
 
 * **Initial Draft**: January 16 – This will incorporate all major changes and a vast majority of minor changes. It should let you see the overall picture of the new version, but there will almost certainly be minor changes between the draft and the release candidate as we finalize the schemas and do testing.
-* **Release Candidate**: February 11 – This will be equivalent to the final release unless any issues in it are identified. Its primary purpose is to allow yourselves and us to do some final testing to ensure that what gets published as the final release is as bug-free as possible.
+* **Release Candidate**: February 11 – This will be equivalent to the final release unless any issues in it are identified. Its primary purpose is to allow everyone to do some final testing to ensure that what is published as the final release is as bug-free as possible.
 * **Final Release**: February 20 – This is the final, official release. If any issues are found in the release candidate they will be fixed, otherwise this will just be a re-release of the release candidate.
 
 ## Community Proposals
-We welcome and encourage any feedback with regards to these proposals.  You can either reply to the corresponding thread on the STIX-discussion email list or by commenting on one of the open issues linked to in a given proposal (you will need a GitHub account for the latter).  Feedback you don’t wish to make public can be sent to STIX@mitre.org, although we encourage public feedback whenever possible.
+We welcome and encourage any feedback with regards to these proposals.  You can either reply to the corresponding thread on the STIX-discussion email list or by commenting on one of the open issues linked to a given proposal (you will need a GitHub account for the latter).  Feedback you don’t wish to make public can be sent to STIX@mitre.org, although we encourage public feedback whenever possible.
 
 New proposals will be added to this page and announced on the STIX-discussion email list. 
 
