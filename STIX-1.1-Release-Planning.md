@@ -12,21 +12,23 @@ We welcome and encourage any feedback with regards to these proposals.  You can 
 New proposals will be added to this page and announced on the STIX-discussion email list. 
 
 ### Round 1
-Comments closed
-* [[Proposal: Change Multiplicity on Indicator Type from 0..1 to 0..many]]
-* [[Proposal: Change Multiplicity on Package_Intent to 0..many]]
-* [[Proposal: Correct Typo in Motivation Vocabulary]]
-* [[Proposal: Create Course Of Action Type Vocabulary]]
+|Proposal|Status|
+|----|----|
+|[[Proposal: Change Multiplicity on Indicator Type from 0..1 to 0..many]]|**CLOSED**
+|[[Proposal: Change Multiplicity on Package_Intent to 0..many]]|**CLOSED**
+|[[Proposal: Correct Typo in Motivation Vocabulary]]|**CLOSED**
+|[[Proposal: Create Course Of Action Type Vocabulary]]|**CLOSED**
 
 ### Round 2
-Comments close December 6, 2013
-* [[Proposal: Add ability to indicate profile or profiles on a STIX_Package]]
-* [[Proposal: Add External_ID field or fields to the Incident Component]]
-* [[Proposal: Add Related_Observable to SightingType]]
-* [[Proposal: Add Sophistication field to Threat Actor]]
-* [[Proposal: Add Technical_Targeting field to TTP Victim_Targeting]]
-* [[Proposal: Expand Indicator Type Vocabulary]]
-* [[Proposal: Fix relationship from TTP to Exploit_Target]]
+|Proposal|Status|
+|----|----|
+|[[Proposal: Add ability to indicate profile or profiles on a STIX_Package]]|Open (12/6)
+|[[Proposal: Add External_ID field or fields to the Incident Component]]|Extended (12/13)
+|[[Proposal: Add Related_Observable to SightingType]]|Open (12/6)
+|[[Proposal: Add Sophistication field to Threat Actor]]|Open (12/6)
+|[[Proposal: Add Technical_Targeting field to TTP Victim_Targeting]]|Extended (12/13)
+|[[Proposal: Expand Indicator Type Vocabulary]]|Extended (12/13)
+|[[Proposal: Fix relationship from TTP to Exploit_Target]]|Open (12/6)
 
 ## Other Changes
 A full list of changes being made for this release can be found by looking at both the open and closed issues on the [issue tracker](https://github.com/STIXProject/schemas/issues?milestone=1).
