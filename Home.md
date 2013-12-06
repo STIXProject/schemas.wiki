@@ -11,6 +11,9 @@ If you're looking for information on how to get started with STIX, you should st
 ## Programmatic Support
 If you're creating STIX content programmatically using Python, you should check out our [bindings](https://github.com/STIXProject/python-stix) and [sample tools](https://github.com/STIXProject/Tools). There's also a repository for [community submitted content](https://github.com/STIXProject/contrib).
 
+## Upcoming Release Planning
+The STIX community is currently working on STIX 1.1. Please see the [[STIX 1.1 Release Planning]] page for more information, including a list of open and resolved proposals.
+
 ## Feedback
 If you have any feedback on STIX, feel free to contact us by:
 * [E-mailing us](mailto:stix@mitre.org)
