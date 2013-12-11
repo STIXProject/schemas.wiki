@@ -22,13 +22,13 @@ New proposals will be added to this page and announced on the STIX-discussion em
 ### Round 2
 |Proposal|Status|
 |----|----|
-|[[Proposal: Add ability to indicate profile or profiles on a STIX_Package]]|Open (12/6)
+|[[Proposal: Add ability to indicate profile or profiles on a STIX_Package]]|**CLOSED**
 |[[Proposal: Add External_ID field or fields to the Incident Component]]|Extended (12/13)
-|[[Proposal: Add Related_Observable to SightingType]]|Open (12/6)
-|[[Proposal: Add Sophistication field to Threat Actor]]|Open (12/6)
+|[[Proposal: Add Related_Observable to SightingType]]|**CLOSED**
+|[[Proposal: Add Sophistication field to Threat Actor]]|**CLOSED**
 |[[Proposal: Add Technical_Targeting field to TTP Victim_Targeting]]|Extended (12/13)
 |[[Proposal: Expand Indicator Type Vocabulary]]|Extended (12/13)
-|[[Proposal: Fix relationship from TTP to Exploit_Target]]|Open (12/6)
+|[[Proposal: Fix relationship from TTP to Exploit_Target]]|**CLOSED**
 
 ## Other Changes
 A full list of changes being made for this release can be found by looking at both the open and closed issues on the [issue tracker](https://github.com/STIXProject/schemas/issues?milestone=1).
