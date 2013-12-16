@@ -30,3 +30,7 @@ One small issue is that with both an ID field and a URL field, producers and con
 1. Should this capability be added to STIX?
 1. Should it allow a single ID or multiple external IDs?
 1. Is the suggested format for the external ID correct?
+
+#### Resolution
+
+There was a suggested that this allow referencing multiple external IDs, so this will be a list element. There was also a suggestion to add extra source data to these IDs, which is taken under consideration for a future update.
