@@ -1,4 +1,4 @@
-**Status**: Open  
+**Status**: Accepted with modifications  
 **Comment Period Closes**: 12/13/2013 - EXTENDED  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/27
