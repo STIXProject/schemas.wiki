@@ -22,9 +22,9 @@ Add a new `Campaign_References` element to `IndicatorType` where the type of the
 * 0 or 1 `Confidence` elements that is of the STIX `ConfidenceType` (enabling characterization of the confidence in the assertion that the referenced Campaign (whether by `campaign_ref` or `Campaign_Name`) is actually associated with the object containing the `Campaign_References` element).
 
 Using this approach you could easily do the following things:
-* Add a simple campaign appellation to an `Indicator` where a separate `Campaign` construct for that campaign may not exist (e.g. &lt;Campaign_Name>Disco Foo</Campaign_Name>)
+* Add a simple campaign appellation to an `Indicator` where a separate `Campaign` construct for that campaign may not exist (e.g. &lt;Campaign_Name&gt;Disco Foo&lt;/Campaign_Name&gt;)
 * Add a reference to a separately defined `Campaign` construct using the `campaign_ref` attribute (e.g. campaign_ref="example:campaign-1e2c4237-d469-4144-9c0b-9e5c0c513c49")
-* Add a set of simple campaign appellations to an `Indicator` where a given campaign may be known by several names (e..g <Campaign_Names><Campaign_Name>Disco Foo</Campaign_Name><Campaign_Name>Sunday Parade</Campaign_Name></Campaign_Names>)
+* Add a set of simple campaign appellations to an `Indicator` where a given campaign may be known by several names (e..g &lt;Campaign_Names&gt;&lt;Campaign_Name&gt;Disco Foo&lt;/Campaign_Name&gt;&lt;Campaign_Name&gt;Sunday Parade&lt;/Campaign_Name>&lt;/Campaign_Names&gt;)
 * Add a simple campaign appellation as a newly created name for new activity and then in the future also add a `campaign_ref` to a `Campaign` entry when more is known and that knowledge is formalized
 This new type would be added to the `stix_common.xsd` schema file such that it could be leveraged in several places throughout STIX.
 We currently propose adding a `Campaign_References` element of `CampaingReferencesType` to `Indicator`.
