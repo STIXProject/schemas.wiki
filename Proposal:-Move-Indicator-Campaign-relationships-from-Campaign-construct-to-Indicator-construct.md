@@ -20,6 +20,7 @@ Create a new `CampaignReferencesType` that can contain one or more `Campaign_Ref
 * 0 or 1 `campaign_ref` attribute (a STIX ID reference to a separately defined `Campaign`)
 * 0 or 1 `Campaign_Names` element containing 1 to many `Campaign_Name` elements each of which may be a string name for a campaign label
 * 0 or 1 `Confidence` elements that is of the STIX `ConfidenceType` (enabling characterization of the confidence in the assertion that the referenced Campaign (whether by `campaign_ref` or `Campaign_Name`) is actually associated with the object containing the `Campaign_References` element).
+
 Using this approach you could easily do the following things:
 * Add a simple campaign appellation to an `Indicator` where a separate `Campaign` construct for that campaign may not exist (e.g. <Campaign_Name>Disco Foo</Campaign_Name>)
 * Add a reference to a separately defined `Campaign` construct using the `campaign_ref` attribute (e.g. campaign_ref="example:campaign-1e2c4237-d469-4144-9c0b-9e5c0c513c49")
