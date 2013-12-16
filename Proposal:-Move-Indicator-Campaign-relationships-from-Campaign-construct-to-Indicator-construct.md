@@ -16,7 +16,7 @@ Based on their predominant use cases, numerous stakeholders in the STIX communit
 
 
 #### Proposal
-Add a new Campaign_References element to IndicatorType where the type of the new element is a new `CampaignReferencesType` that can contain one or more `Campaign_Reference` elements each of which can contain:
+Add a new `Campaign_References` element to `IndicatorType` where the type of the new element is a new `CampaignReferencesType` that can contain one or more `Campaign_Reference` elements each of which can contain:
 * 0 or 1 `campaign_ref` attribute (a STIX ID reference to a separately defined `Campaign`)
 * 0 or 1 `Campaign_Names` element containing 1 to many `Campaign_Name` elements each of which may be a string name for a campaign label
 * 0 or 1 `Confidence` elements that is of the STIX `ConfidenceType` (enabling characterization of the confidence in the assertion that the referenced Campaign (whether by `campaign_ref` or `Campaign_Name`) is actually associated with the object containing the `Campaign_References` element).
