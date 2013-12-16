@@ -38,8 +38,6 @@ It is further proposed that the existing `Related_Indicators` structure within t
 
 Upon our review of this proposed approach there do not seem to be any major ontological issues, though we are interested if you see any.
 
-Here is a graphical image of the draft schema for the new proposed structure.
-
 
 Here is the draft XSD code for the proposed solution.
 ```xml
