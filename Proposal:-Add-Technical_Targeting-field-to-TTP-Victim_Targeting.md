@@ -40,3 +40,13 @@ There is no expected compatibility impact. Producers will have the option to use
 
 1. Should this capability be added to STIX?
 1. Is the manner in which the proposal suggests adding it correct?
+
+#### Resolution
+
+The following changes will be implemented in STIX 1.1:
+* Add Targeted_Technical_Details (the new structure proposed for addition in 1.1 that leverages structured Observables)
+
+The following changes (renaming existing fields, adding new fields) will be implemented in a later version of STIX:
+* NEW: Targeted_Business_Function (this is a similar concept to the Business_Function_Or_Role element within Incident which currently does not have a default vocab but likely should)
+* NEW: Targeted_Asset_Class (leveraging AssetTypeVocab updated to latest VERIS content)
+* RENAME: Targeted_System_Function (renamed from the current Targeted_Systems and leveraging SystemTypeVocab)
