@@ -12,7 +12,7 @@ In STIX 1.0, relationships between `Indicators` and `Campaigns` are asserted wit
 * A very common use case would be to specify one or more Indicators related to a `Campaign`, share these and then over time specify and share more Indicators as more is learned. In this use case, the complete `Campaign` instance would need to be updated and resent with each new `Indicator` even though its core content had not changed.
 * If a given `Campaign` was known by multiple different names to different parties (a common occurrence), the current approach would require separate `Campaign` entries for each name with `Related_Indicators` defined within each `Campaign` instance to the set of related `Indicators`. If a single `Indicator` was applicable to several different `Campaigns`, the current approach would not give an easy way to discover this without scanning across all known `Campaigns`.
 
-Based on their predominant use cases, numerous stakeholders in the STIX community have asked for a simple way to add `Campaign` relationships to `Indicators` rather than the other way around.
+Based on their predominant use cases, numerous stakeholders in the STIX community have expressed an urgent need for a simple way to add `Campaign` relationships to `Indicators` rather than the other way around.
 
 
 #### Proposal
