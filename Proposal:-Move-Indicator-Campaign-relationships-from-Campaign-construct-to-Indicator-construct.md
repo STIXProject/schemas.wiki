@@ -32,7 +32,7 @@ This new type would be added to the `stix_common.xsd` schema file such that it c
 We currently propose adding a `Campaign_References` element of `CampaingReferencesType` to `Indicator`.
 For STIX 2.0, we see potential applicability to adding a similar element to other constructs such as `Incident`, `TTP`, `Exploit_Target`, `Threat_Actor` and potentially `Observables`.
 
-It should be noted that this relationship structure is a subset of the standard full extension of `GenericRelationshipListType` used in most relationships between STIX top level constructs. This is due to the fact that Campaigns are only applicable as separate constructs related from an Indicator and would never make sense to define inline within an Indicator as an inherent part of the Indicator itself.
+It should be noted that this relationship structure is a subset of the standard full extension of `GenericRelationshipListType` and not the full type used in most relationships between STIX top level constructs. This is due to the fact that Campaigns are only applicable as separate constructs related from an Indicator and would never make sense to define inline within an Indicator as an inherent part of the Indicator itself.
 
 It is further proposed that the existing `Related_Indicators` structure within the `Campaign` construct be removed in order to avoid consistency and complexity issues with maintaining the same relationships in multiple places.
 
