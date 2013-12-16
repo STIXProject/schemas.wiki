@@ -5,6 +5,7 @@
 
 #### Background Information
 This proposal concerns the ability to characterize relationships between Indicators and Campaigns in a simpler, more consistent, more ontologically coherent and more practical manner. The use of the current approach is considered a bug that needs resolving as soon as possible.
+
 In STIX 1.0, relationships between `Indicators` and `Campaigns` are asserted with the `Related_Indicators` element of the `Campaign` construct. There are several downsides to this approach:
 * From an ontology perspective it does not really make sense for related `Indicators` to be a part of `Campaigns` as `Campaigns` are a meta construct tying together various `Incidents` and/or `TTP` with some believed attribution and intent. `Indicators` may indicate `TTP` behaviors used within a `Campaign but they are not really part of the `Campaign` itself
 * If one wishes to specify an `Indicator` and give a simple name label to refer to believed related activity before details are known, they would have to create a separate `Campaign` construct with just a `Name` given and `Related_Indicator` and then pass along both the `Campaign` (mostly empty) and `Indicator` contstructs.
