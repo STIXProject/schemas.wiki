@@ -4,7 +4,7 @@
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/4
 
 #### Background Information
-The ```Relationship``` field of ```GenericRelationshipType``` is used to allow for the representation of the nature of a relationship between STIX components. This field is present in STIX 1.0.1 and is a controlled vocabulary type, however no vocabularies have been defined.
+The ```Relationship``` field of ```GenericRelationshipType``` is used to represent the nature of a relationship between STIX components. This field is present in STIX 1.0.1 and is a controlled vocabulary type, however no vocabularies have been defined.
 
 #### Proposal
 
