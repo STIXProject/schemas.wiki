@@ -62,7 +62,7 @@ An XML example could look like the following:
   <!-- snip -->
   <TTP:Exploit_Targets>
     <TTP:Related_Exploit_Target>
-      <stixCommon:Relationship>Targets Vulnerability</stixCommon:Relationship>
+      <stixCommon:Relationship>Targets</stixCommon:Relationship>
       <stixCommon:Confidence>
         <stixCommon:Value xsi:type="stixVocabs:HighMediumLowVocab-1.0">High</stixCommon:Value>
       </stixCommon:Confidence>
