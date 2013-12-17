@@ -6,7 +6,7 @@
 #### Background Information
 The CourseOfAction component currently contains a ```Structured_COA``` field that is intended to be a parallel to the ```Test_Mechanism``` field in an Indicator: it provides an extension point to represented structured, machine-processable courses of action in a specific format.
 
-CourseOfAction does not currently have a parallel for the ```Observable``` component of ```Indicator```, however: there is no way to use CybOX to describe a course of action that should be taken in a structured, machine-processable way.
+CourseOfAction does not currently have a parallel for the ```Observable``` component of ```Indicator```, however, so there is no way to use CybOX to describe a course of action that should be taken in a structured, machine-processable way.
 
 #### Proposal
 This proposal suggests adding a field called ```Related_Observables``` to the ```CourseOfAction``` component. This would allow for the expression of the technical details related to a COA using CybOX.
