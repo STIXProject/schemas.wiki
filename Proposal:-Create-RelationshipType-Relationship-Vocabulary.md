@@ -8,7 +8,7 @@ The Relationship vocabularies are used within the ```Relationship``` field of ``
 
 #### Proposal
 
-We should develop multiple vocabularies for representing the nature of relationships between STIX components. These vocabularies will become the default for the ```GenericRelationshipType/Relationship``` field.  Due to the number of potential component relationships that could exist, we need suggestions as to which vocabularies should be developed first, and what values should be contained in those vocabularies.
+We should develop one vocabulary for each STIX component and it's related component in order to represent the nature of relationships between STIX components. These vocabularies will become the default for the ```GenericRelationshipType/Relationship``` field.  Due to the number of potential component relationships that could exist, we need suggestions as to which vocabularies should be developed first, and what values should be contained in those vocabularies.
 
 The following represents a possible list of STIX components and related components where vocabularies could be defined:
 
