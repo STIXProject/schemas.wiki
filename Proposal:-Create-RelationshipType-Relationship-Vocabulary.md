@@ -78,4 +78,4 @@ There is no compatibility impact expected to this change. Producers can use the 
 #### Requested Feedback
 
 1. Which relationship vocabs would be most useful to define?
-1. What suggested vocabulary should be used to define those relationships deemed useful?
+1. What suggested vocabulary should be used to define those relationships?
