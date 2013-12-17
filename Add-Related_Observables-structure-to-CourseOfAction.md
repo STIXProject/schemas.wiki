@@ -34,7 +34,7 @@ For example:
 </coa:Course_Of_Action>
 ```
 
-There are a few things to pay attention to in this example: first, the observables contained use CybOX patterning to identify the parameters. You could use other conditions, apply_condition, and other CybOX patterning capabilities to build comprehensive sets of parameters to feed into the COA action. Second, note that it is a combination of the COA type and parameters that create an actionable Course of Action. The use of these fields in conjunction with each other, along with a shared understanding between producers and consumers as to how they're used, can be used to specify actionable courses of action that can be deployed without manual translation to various tools.
+There are a few things to pay attention to in this example: first, the observables contained use CybOX patterning to identify the parameters. You could use ```@condition```, ```@apply_condition```, and other CybOX patterning capabilities to build comprehensive parameters to feed into the COA action. Second, note that it is a combination of the COA type and parameters that create an actionable Course of Action. The use of these fields in conjunction with each other, along with a shared understanding between producers and consumers as to how they're used, can be used to specify and share actionable courses of action that can be deployed without manual translation to various tools.
 
 #### Impact
 There is no expected compatibility impact. Producers will have the option to use the new fields and consumers can choose to handle them or not as with any other field in STIX.
