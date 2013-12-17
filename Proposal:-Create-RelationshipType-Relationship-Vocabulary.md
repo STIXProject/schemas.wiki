@@ -8,7 +8,7 @@ The ```Relationship``` field of ```GenericRelationshipType``` is used to represe
 
 #### Proposal
 
-We should develop vocabularies for the uses of this field such that component-to-component relationships can be consistently described using standard vocabularies. Most likely, each type of relationship (i.e. Campaign->Threat Actor, Indicator->COA, etc.) would have a separate vocabulary defined. Each specific vocabulary will become the default for the ```GenericRelationshipType/Relationship``` field when used for that type of relationship.  Due to the number of component-to-component relationships that exist, we need suggestions as to which vocabularies should be developed first and what values should be contained in those higher-priority vocabularies.
+We should develop vocabularies for the uses of this field such that component-to-component relationships can be consistently described using standard vocabularies. Most likely, each type of relationship (i.e. Campaign->Threat Actor, Indicator->COA, etc.) would have a separate vocabulary defined. Each specific vocabulary will become the default for the ```GenericRelationshipType/Relationship``` field when used for that type of relationship.  Due to the number of component-to-component relationships that exist and the limited time left to work this issue for STIX 1.1, we need start addressing this issue with suggestions as to which vocabularies should be developed first and what values should be contained in those higher-priority vocabularies.
 
 The following represents a possible list of STIX components and all related components where vocabularies could be defined:
 
