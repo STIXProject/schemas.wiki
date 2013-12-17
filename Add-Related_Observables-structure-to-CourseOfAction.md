@@ -6,19 +6,19 @@
 #### Background Information
 In STIX 1.0.1 the CourseOfAction component contains a ```Structured_COA``` field that is intended to be a parallel to the ```Test_Mechanism``` field in an Indicator: it provides an extension point to represented structured, machine-processable courses of action in a specific format.
 
-CourseOfAction does not currently have a parallel for the ```Observable``` component of ```Indicator```, however, so there is no way to use CybOX to describe a course of action that should be taken in a structured, machine-processable way.
+CourseOfAction does not currently have a parallel for the ```Observable``` component of ```Indicator```, however. There is no mechanism to give a structured description of the parameters of the CourseOfAction. For example, if the COA is BLOCK, the parameters could be the list of IP addresses, domains, or e-mail addresses.
 
 #### Proposal
-This proposal suggests adding a field called ```Related_Observables``` to the ```CourseOfAction``` component. This would allow for the expression of the technical details related to a COA using CybOX.
+This proposal suggests adding a field called ```Parameter_Observables``` to the ```CourseOfAction``` component. This would allow for the expression of the technical parameters of the COA using CybOX.
 
 For example:
 
 ```
 <coa:Course_Of_Action id="example-1">
-  <coa:Title>Block network traffic to 1.2.3.4 on port 4321</coa:Title>
+  <coa:Title>Block outbound traffic to network socket</coa:Title>
   <coa:Type xsi:type="stixVocabs:CourseOfActionTypeVocab-1.0">Perimeter Blocking</coa:Type>
-  <coa:Related_Observables>
-    <coa:Related_Observable id="example-2">
+  <coa:Parameter_Observables>
+    <coa:Observable id="example-2">
       <cybox:Object id="example-3">
         <cybox:Properties xsi:type="SocketAddress:SocketAddressObjectType">
           <SocketAddress:IP_Address category="ipv4-addr">
@@ -29,10 +29,12 @@ For example:
           </SocketAddress:Port>
         </cybox:Properties>
       </cybox:Object>
-    </coa:Related_Observable>
-  </coa:Related_Observables>
+    </coa:Observable>
+  </coa:Parameter_Observables>
 </coa:Course_Of_Action>
 ```
+
+There are a few things to pay attention to in this example: first, the observables contained use CybOX patterning to identify the parameters. You could use other conditions, apply_condition, and other CybOX patterning capabilities to build comprehensive sets of parameters to feed into the COA action. Second, note that it is a combination of the COA type and parameters that create an actionable Course of Action. The use of these fields in conjunction with each other, along with a shared understanding between producers and consumers as to how they're used, can be used to specify actionable courses of action that can be deployed without manual translation to various tools.
 
 #### Impact
 There is no expected compatibility impact. Producers will have the option to use the new fields and consumers can choose to handle them or not as with any other field in STIX.
