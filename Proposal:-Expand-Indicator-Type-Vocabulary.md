@@ -29,6 +29,8 @@ Specific suggests have been:
 |----|----|
 |Compromised PKI Cert|Indicator describes a compromised PKI Certificate|
 |Login Name|Indicator describes a compromised Login Name|
+|IMEI Watchlist|Indicator describes a watchlist for IMEI (handset) identifiers|
+|IMSI Watchlist|Indicator describes a watchlist for IMSI (SIM card) identifiers|
 
 The process for this expansion will be the standard for changing a vocabulary:
 
