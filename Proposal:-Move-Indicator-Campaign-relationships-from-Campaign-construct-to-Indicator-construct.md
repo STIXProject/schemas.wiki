@@ -89,7 +89,7 @@ For STIX 2.0, we see potential applicability to adding a similar element to othe
 
 Once again, it should be noted that this relationship structure is a subset of the standard full extension of `GenericRelationshipListType` and not the full type used in most relationships between STIX top level constructs. This is due to the fact that Campaigns are only applicable as separate constructs related from an Indicator and would never make sense to define inline within an Indicator as an inherent part of the Indicator itself.
 
-It is further proposed that the existing `Related_Indicators` structure within the `Campaign` construct be removed in order to avoid consistency and complexity issues with maintaining the same relationships in multiple places. This does have the effect of invalidating any existing 1.0 or 1.0.1 content using that structure, however. This is likely the most significant backwards-incompatible change being proposed for STIX 1.1 so please carefully evaluate any potential impact against your current content.
+It is further proposed that the existing `Related_Indicators` structure within the `Campaign` construct be removed in order to avoid inconsistency and complexity issues with maintaining the same relationships in multiple places. This does have the effect of invalidating any existing 1.0 or 1.0.1 content using that structure, however. This is likely the most significant backwards-incompatible change being proposed for STIX 1.1 so please carefully evaluate any potential impact against your current content.
 
 Upon our review of this proposed approach there do not seem to be any major ontological issues, though we are interested if you see any.
 
