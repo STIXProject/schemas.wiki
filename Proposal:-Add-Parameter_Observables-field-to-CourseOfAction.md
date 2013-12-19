@@ -1,5 +1,5 @@
-**Status**: Pending  
-**Comment Period Closes**: TBD  
+**Status**: Open  
+**Comment Period Closes**: 1/3/2014  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/28
 
