@@ -14,6 +14,8 @@ First, download the [IP Watchlist sample](xml/IP_Watchlist.xml) we'll be working
 
 The intent of this file (if it were a real file and not an example) would be to provide a list of IP address that are suspected (or known) to be malicious. In STIX, this is done using the Indicator construct, utilizing CybOX observables: the CybOX observable is a pattern that matches data that can be observed (IP addresses in network traffic, for example) while the STIX indicator describes what it means when the CybOX pattern matches.
 
+Let's get started at the very top by looking through the XML Namespace declarations.
+
 ## Namespaces and Schema Locations
 
 ```xml
