@@ -1,10 +1,10 @@
-## Concept
+## Understand the Concept
 
-The first step to getting started with STIX is to understand why it was developed, what problems it is designed to solve, and how you can use it to solve those problems. The [STIX Whitepaper](http://stix.mitre.org/about/documents/STIX_Whitepaper_v1.0.pdf) is a great start to understanding this: it will explain all of that as well as what the individual components of STIX are and how they fit together.
+The first and most important step to getting started with STIX is to understand why it was developed, what problems it is designed to solve, and how you can use it to solve those problems. The [STIX Whitepaper](http://stix.mitre.org/about/documents/STIX_Whitepaper_v1.0.pdf) is a great start to understanding this: it will explain all of that as well as what the individual components of STIX are and how they fit together.
 
 We're also happy to set up either teleconferences or in-person meetings (in the Boston, MA and Washington, DC area) to go through introductory session, a more in-depth training/development session, or to walk you through how to map your existing content into STIX. If that's something you're interested in, reach out to us at stix@mitre.org and let us know.
 
-## Data Model and Schemas
+## Familiarize yourself with the Data Model and Schemas
 In STIX 1.0.1 and 1.1, the data model is represented as an XML Schema. The STIX schemas define the canonical STIX data model and the only official way to share STIX information is through XML instance documents that conform to these schemas.
 
 If you're an XML person, now would be a good time to download the schemas. To do so, visit [the release page](http://stix.mitre.org/language/version1.0.1/) and choose which bundle of content you want to download. The recommended download is the [All Files (Offline)](http://stix.mitre.org/language/version1.0.1/stix_v1.0.1_offline.zip) bundle. It contains all STIX schemas, all CybOX schemas, and all extension/external schemas. In other words, everything you need to validate STIX instance documents. We do not suggest using the schemas from this GitHub schemas repository unless you know what you're doing: these are development versions and are not optimized for ease of use.
@@ -12,7 +12,7 @@ If you're an XML person, now would be a good time to download the schemas. To do
 ### Schema Documentation
 In either case, the schema documentation is available both for those of you that aren't as familiar with XML Schema and those that are but don't want to have to pour through XML. This documentation is available on the [release page](http://stix.mitre.org/language/version1.0.1/), under the "Documentation" column.
 
-## Samples
+## Look through the Samples
 
 If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.0.1/samples.html) for just that reason, containing both short, use-case driven samples and longer reports that map to prose reports released by industry. We also have a [[walkthrough|Sample Walkthrough]] that takes a look at the IP Watchlist from the samples page and walks you through the various STIX and CybOX concepts that it uses.
 
