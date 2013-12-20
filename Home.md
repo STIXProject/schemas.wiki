@@ -6,6 +6,7 @@ If you're looking for information on how to get started with STIX, you should st
 
 1. Downloading the [official release](http://stix.mitre.org/language/version1.0/)
 1. Looking at the online documentation (available on the release page) and the [FAQ](http://stix.mitre.org/about/faqs.html)
+1. Reading our [[Getting Started]] guide
 1. Reading through the [[Suggested Practices]]
 
 ## Programmatic Support
