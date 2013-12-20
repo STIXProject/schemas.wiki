@@ -1,4 +1,4 @@
-This walkthrough will look at two STIX documents and use them to describe key STIX concepts. The first sample will be a very simple IP Watchlist and the second will be the sample report content mapped from FireEye's Poison Ivy analysis.
+This walkthrough will look at a simple STIX document and look through it piece by piece to help describe basic STIX concepts. Specifically, we'll look at a watchlist for IP addresses to see how STIX can be used to describe indicators of malicious activity.
 
 # Prerequisites
 
