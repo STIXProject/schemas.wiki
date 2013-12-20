@@ -8,7 +8,7 @@ You also should have good XML tools in order to work with STIX. Most of the STIX
 
 Finally, this tutorial does assume intermediate knowledge of XML. You should know what elements are, what attributes are, what validation means, and other basic concepts. If you don't, it's suggested that you either use higher-level tooling when working with STIX or read up on XML before looking into STIX.
 
-# IP Watchlist Sample
+# Get Started
 
 First, download the [IP Watchlist sample](xml/IP_Watchlist.xml) we'll be working with. It's very similar to the one hosted on the STIX sample page except I've modified the ```schemaLocation``` attribute to use the online schemas so you can validate it without a local copy of the schemas. Open this file up in your XML editor.
 
