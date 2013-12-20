@@ -175,11 +175,11 @@ Now, if you go to autocomplete new elements in the indicator you'll find that no
   xmlns:stixVocabs="http://stix.mitre.org/default_vocabularies-1"
   xmlns:stixCommon="http://stix.mitre.org/common-1"
   xmlns:cyboxCommon="http://cybox.mitre.org/common-2"
-  xmlns:indicator="http://stix.mitre.org/indicator-2"
+  xmlns:indicator="http://stix.mitre.org/Indicator-2"
   xmlns:example="http://example.com"
   xsi:schemaLocation="
     http://stix.mitre.org/stix-1 http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd
-    http://stix.mitre.org/indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
+    http://stix.mitre.org/Indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.0.1/stix_common.xsd
     http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/cybox_common.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.0.1/stix_default_vocabularies.xsd
@@ -255,15 +255,15 @@ Next, we need to identify the correct CybOX object type to use to represent file
   xmlns:stixVocabs="http://stix.mitre.org/default_vocabularies-1"
   xmlns:stixCommon="http://stix.mitre.org/common-1"
   xmlns:cyboxCommon="http://cybox.mitre.org/common-2"
-  xmlns:cybox="http://cybox.mitre.org/core-2"
-  xmlns:indicator="http://stix.mitre.org/indicator-2"
+  xmlns:cybox="http://cybox.mitre.org/cybox-2"
+  xmlns:indicator="http://stix.mitre.org/Indicator-2"
   xmlns:FileObj="http://cybox.mitre.org/objects#FileObject-2"
   xmlns:example="http://example.com"
   xsi:schemaLocation="
     http://stix.mitre.org/stix-1 http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd
-    http://stix.mitre.org/indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
+    http://stix.mitre.org/Indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.0.1/stix_common.xsd
-    http://cybox.mitre.org/core-2 http://cybox.mitre.org/XMLSchema/core/2.0.1/cybox_core.xsd
+    http://cybox.mitre.org/cybox-2 http://cybox.mitre.org/XMLSchema/core/2.0.1/cybox_core.xsd
     http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/cybox_common.xsd
     http://cybox.mitre.org/objects#FileObject-2 http://cybox.mitre.org/XMLSchema/objects/File/2.0.1/File_Object.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.0.1/stix_default_vocabularies.xsd
@@ -340,12 +340,12 @@ These fields are fairly standard STIX, so I'll just show you the end result. It 
     </cybox:Object>
   </indicator:Observable>
   <indicator:Confidence>
-    <Value xsi:type="stixVocabs:HighMediumLowVocab-1.0">Medium</Value>
+    <stixCommon:Value xsi:type="stixVocabs:HighMediumLowVocab-1.0">Medium</stixCommon:Value>
   </indicator:Confidence>
 </stix:Indicator>
 ```
 
-The Valid_Time_Position is added above Observable (most STIX elements are ordered) and the Confidence structure is added below it. Did you catch the controlled vocabulary for Confidence/Value and remember to add the timezone for the Valid_Time_Position?
+The Valid_Time_Position is added above Observable (most STIX elements are ordered) and the Confidence structure is added below it. Did you catch the controlled vocabulary for Confidence/Value and remember to add the timezone for the Valid_Time_Position? We also started using a new vocabulary in the CybOX vocabularies namespace, so you would have needed to import the CybOX vocabularies namespace/schema as we did for the STIX vocab schema earlier.
 
 ## Add the TTP
 
@@ -419,6 +419,7 @@ An alternative to the reference-based approach using @idref is embedding the TTP
       </ttp:Behavior>
     </stix:TTP>
   </indicator:Indicated_TTP>
+  <!--snip-->
 </stix:Indicator>
 ```
 
@@ -435,23 +436,27 @@ The entire document, by the way, should look something like this:
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:stix="http://stix.mitre.org/stix-1"
   xmlns:stixVocabs="http://stix.mitre.org/default_vocabularies-1"
+  xmlns:cyboxVocabs="http://cybox.mitre.org/default_vocabularies-2"
   xmlns:stixCommon="http://stix.mitre.org/common-1"
-  xmlns:cybox="http://cybox.mitre.org/core-2"
+  xmlns:cybox="http://cybox.mitre.org/cybox-2"
   xmlns:cyboxCommon="http://cybox.mitre.org/common-2"
-  xmlns:indicator="http://stix.mitre.org/indicator-2"
-  xmlns:ttp="http://stix.mitre.org/ttp-1"
+  xmlns:indicator="http://stix.mitre.org/Indicator-2"
+  xmlns:ttp="http://stix.mitre.org/TTP-1"
   xmlns:FileObj="http://cybox.mitre.org/objects#FileObject-2"
   xmlns:example="http://example.com"
   xsi:schemaLocation="
     http://stix.mitre.org/stix-1 http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd
-    http://stix.mitre.org/indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
-    http://stix.mitre.org/ttp-1 http://stix.mitre.org/XMLSchema/ttp/1.0.1/ttp.xsd
+    http://stix.mitre.org/Indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
+    http://stix.mitre.org/TTP-1 http://stix.mitre.org/XMLSchema/ttp/1.0.1/ttp.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.0.1/stix_common.xsd
-    http://cybox.mitre.org/core-2 http://cybox.mitre.org/XMLSchema/core/2.0.1/cybox_core.xsd
+    http://cybox.mitre.org/cybox-2 http://cybox.mitre.org/XMLSchema/core/2.0.1/cybox_core.xsd
     http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/cybox_common.xsd
     http://cybox.mitre.org/objects#FileObject-2 http://cybox.mitre.org/XMLSchema/objects/File/2.0.1/File_Object.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.0.1/stix_default_vocabularies.xsd
-  ">
+    http://cybox.mitre.org/default_vocabularies-2 http://cybox.mitre.org/XMLSchema/default_vocabularies/2.0.1/cybox_default_vocabularies.xsd
+  "
+  version="1.0.1"
+  id="package-example:382ded87-52c9-4644-bab0-ad3168cbad59">
   <stix:STIX_Header>
     <stix:Title>Example File Hash Watchlist for Fake Malware XYZ</stix:Title>
     <stix:Package_Intent xsi:type="stixVocabs:PackageIntentVocab-1.0">Indicators - Malware Artifacts</stix:Package_Intent>
@@ -484,12 +489,12 @@ The entire document, by the way, should look something like this:
           </cybox:Properties>
         </cybox:Object>
       </indicator:Observable>
-      <indicator:Confidence>
-        <Value xsi:type="stixVocabs:HighMediumLowVocab-1.0">Medium</Value>
-      </indicator:Confidence>
       <indicator:Indicated_TTP>
         <stixCommon:TTP idref="example:ttp-f3eb3e3f-fb53-427e-9171-ff5bc0b1e6cd"/>
       </indicator:Indicated_TTP>
+      <indicator:Confidence>
+        <stixCommon:Value xsi:type="stixVocabs:HighMediumLowVocab-1.0">Medium</stixCommon:Value>
+      </indicator:Confidence>
     </stix:Indicator>
   </stix:Indicators>
   <stix:TTPs>
