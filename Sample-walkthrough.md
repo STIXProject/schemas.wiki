@@ -1,6 +1,6 @@
 This walkthrough will look at a simple STIX document and look through it piece by piece to help describe basic STIX concepts. Specifically, we'll look at a watchlist for IP addresses to see how STIX can be used to describe indicators of malicious activity.
 
-# Prerequisites
+## Prerequisites
 
 Prior to going through this walkthrough, you should understand the general concept of what STIX is, what problems it is designed to solve, and how it is used to solve those problems. The best place to do that is by going to the [[Getting Started]] page and reading through the whitepaper and other materials linked from there.
 
@@ -8,7 +8,7 @@ You also should have good XML tools in order to work with STIX. Most of the STIX
 
 Finally, this tutorial does assume intermediate knowledge of XML. You should know what elements are, what attributes are, what validation means, and other basic concepts. If you don't, it's suggested that you either use higher-level tooling when working with STIX or read up on XML before looking into STIX.
 
-# Get Started
+## Get Started
 
 First, download the [IP Watchlist sample](xml/IP_Watchlist.xml) we'll be working with. It's very similar to the one hosted on the STIX sample page except I've modified the ```schemaLocation``` attribute to use the online schemas so you can validate it without a local copy of the schemas. Open this file up in your XML editor.
 
