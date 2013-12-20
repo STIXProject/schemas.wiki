@@ -10,11 +10,11 @@ In STIX 1.0.1 and 1.1, the data model is represented as an XML Schema. The STIX 
 If you're an XML person, now would be a good time to download the schemas. To do so, visit [the release page](http://stix.mitre.org/language/version1.0.1/) and choose which bundle of content you want to download. The recommended download is the [All Files (Offline)](http://stix.mitre.org/language/version1.0.1/stix_v1.0.1_offline.zip) bundle. It contains all STIX schemas, all CybOX schemas, and all extension/external schemas. In other words, everything you need to validate STIX instance documents. We do not suggest using the schemas from this GitHub schemas repository unless you know what you're doing: these are development versions and are not optimized for ease of use.
 
 ### Schema Documentation
-In either case, the schema documentation is available both for those of you that aren't as familiar with XML Schema and those that are but don't want to have to pour through XML. This documentation is also available on the [release page](http://stix.mitre.org/language/version1.0.1/), under the "Documentation" column.
+In either case, the schema documentation is available both for those of you that aren't as familiar with XML Schema and those that are but don't want to have to pour through XML. This documentation is available on the [release page](http://stix.mitre.org/language/version1.0.1/), under the "Documentation" column.
 
 ## Samples
 
-If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.0.1/samples.html) for just that reason, containing both short, use-case driven samples and longer reports that map to prose reports released by industry.
+If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.0.1/samples.html) for just that reason, containing both short, use-case driven samples and longer reports that map to prose reports released by industry. We also have a [[|Walkthrough|Sample Walkthrough]] that takes a look at the IP Watchlist from the samples page and walks you through the various STIX and CybOX concepts that it uses.
 
 ## Next Steps
 Once you understand the core concepts of how STIX works and have either the schemas or the documentation so you can look up any data model questions, there are a couple options for where to look next:
