@@ -181,7 +181,7 @@ Now, if you go to autocomplete new elements in the indicator you'll find that no
     http://stix.mitre.org/stix-1 http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd
     http://stix.mitre.org/indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.0.1/stix_common.xsd
-    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/stix_common.xsd
+    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/cybox_common.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.0.1/stix_default_vocabularies.xsd
   ">
 ```
@@ -242,7 +242,7 @@ So to start, we just need to create the CybOX observable and object wrappers:
 </stix:Indicator>
 ```
 
-Notice that we've assigned IDs for the Observable and Object. CybOX IDs are recommended on major components and follow the same format as STIX IDs.
+Notice that we've assigned IDs for the Observable and Object. CybOX IDs are recommended on major components and follow the same format as STIX IDs. You'll also see that we've started using the "cybox" namespace, which has not been defined yet. If you're using an XML tool, it probably complained at you. The fix, as usual, is to import this schema.
 
 #### Object Properties
 
@@ -255,6 +255,7 @@ Next, we need to identify the correct CybOX object type to use to represent file
   xmlns:stixVocabs="http://stix.mitre.org/default_vocabularies-1"
   xmlns:stixCommon="http://stix.mitre.org/common-1"
   xmlns:cyboxCommon="http://cybox.mitre.org/common-2"
+  xmlns:cybox="http://cybox.mitre.org/core-2"
   xmlns:indicator="http://stix.mitre.org/indicator-2"
   xmlns:FileObj="http://cybox.mitre.org/objects#FileObject-2"
   xmlns:example="http://example.com"
@@ -262,7 +263,8 @@ Next, we need to identify the correct CybOX object type to use to represent file
     http://stix.mitre.org/stix-1 http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd
     http://stix.mitre.org/indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.0.1/stix_common.xsd
-    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/stix_common.xsd
+    http://cybox.mitre.org/core-2 http://cybox.mitre.org/XMLSchema/core/2.0.1/cybox_core.xsd
+    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/cybox_common.xsd
     http://cybox.mitre.org/objects#FileObject-2 http://cybox.mitre.org/XMLSchema/objects/File/2.0.1/File_Object.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.0.1/stix_default_vocabularies.xsd
   ">
@@ -428,12 +430,14 @@ Congratulations, you just wrote a STIX document. It might be a simple one, but y
 
 The entire document, by the way, should look something like this:
 
+xml
 ```
 <stix:STIX_Package
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:stix="http://stix.mitre.org/stix-1"
   xmlns:stixVocabs="http://stix.mitre.org/default_vocabularies-1"
   xmlns:stixCommon="http://stix.mitre.org/common-1"
+  xmlns:cybox="http://cybox.mitre.org/core-2"
   xmlns:cyboxCommon="http://cybox.mitre.org/common-2"
   xmlns:indicator="http://stix.mitre.org/indicator-2"
   xmlns:ttp="http://stix.mitre.org/ttp-1"
@@ -444,7 +448,8 @@ The entire document, by the way, should look something like this:
     http://stix.mitre.org/indicator-2 http://stix.mitre.org/XMLSchema/indicator/2.0.1/indicator.xsd
     http://stix.mitre.org/ttp-1 http://stix.mitre.org/XMLSchema/ttp/1.0.1/ttp.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.0.1/stix_common.xsd
-    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/stix_common.xsd
+    http://cybox.mitre.org/core-2 http://cybox.mitre.org/XMLSchema/core/2.0.1/cybox_core.xsd
+    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.0.1/cybox_common.xsd
     http://cybox.mitre.org/objects#FileObject-2 http://cybox.mitre.org/XMLSchema/objects/File/2.0.1/File_Object.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.0.1/stix_default_vocabularies.xsd
   ">
