@@ -18,7 +18,7 @@ If you're just starting out in STIX and want to see what it's capable of, I sugg
 
 STIXViz also includes stix_to_html as a component, so downloading the packaged build is a 2-for-one.
 
-* [Direct Download (exe)](http://stix.mitre.org/downloads/APT1-STIX.zip)
+* [Direct Download (exe)](http://stix.mitre.org/downloads/StixVizDistro.zip)
 * [Usage Guide](https://github.com/STIXProject/stix-viz/wiki/STIXViz-Usage)
 * [Source Code](https://github.com/STIXProject/stix-viz/)
 
