@@ -501,6 +501,7 @@ The entire document, by the way, should look something like this:
     </stix:TTP>
   </stix:TTPs>
 </stix:STIX_Package>
+```
 
 # Where to go from here
 
