@@ -430,8 +430,7 @@ Congratulations, you just wrote a STIX document. It might be a simple one, but y
 
 The entire document, by the way, should look something like this:
 
-xml
-```
+```xml
 <stix:STIX_Package
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:stix="http://stix.mitre.org/stix-1"
