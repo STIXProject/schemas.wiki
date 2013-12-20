@@ -158,13 +158,14 @@ There are a few things we did here:
 
 Now that we've finished the header, let's move on to adding the indicator itself. First, we create the wrapper element and a stub indicator.
 
-```
+```xml
 <stix:STIX_Package ...>
   <stix:STIX_Header><!-- snip --></stix:STIX_Header>
   <stix:Indicators>
     <stix:Indicator></stix:Indicator>
   </stix:Indicators>
 </stix:STIX_Package>
+```
 
 Now, if you go to autocomplete new elements in the indicator you'll find that not many are available. This is because the core STIX components also use the `xsi:type` abstraction mechanism. This allows STIX Core to be used without requiring it to import each of the components. It does mean, however that we need to add the indicators schema to our document. We add the prefix mapping to the head of the document with the other namespaces and update the schemaLocation attribute to add the mapping to the actual schema:
 
