@@ -1,4 +1,4 @@
-_**UNDER DEVELOPMENT: This guide is still under development. Please consider that it may be both inaccurate and/or incomplete._
+_**UNDER DEVELOPMENT**: This guide is still under development. Please consider that it may be both inaccurate and/or incomplete._
 
 There are several potential avenues for attack when processing incoming STIX documents. The following list is non-exhaustive and should not take the place of a comprehensive security review that takes into account your unique technology stack and processes.
 
