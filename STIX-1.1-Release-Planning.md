@@ -38,5 +38,10 @@ New proposals will be added to this page and announced on the STIX-discussion em
 |[[Proposal: Document Redundant fields in KillChainPhaseReferenceType]]|**CLOSED**|
 |[[Proposal: Expand VulnerabilityType in Exploit Target]]|Extended|
 
+### Others
+|Proposal|Status|
+|----|----|
+|[[Proposal: Move Indicator Campaign relationships from Campaign construct to Indicator construct]]|Open until 1/17/2014|
+
 ## Other Changes
 A full list of changes being made for this release can be found by looking at both the open and closed issues on the [issue tracker](https://github.com/STIXProject/schemas/issues?milestone=1).
