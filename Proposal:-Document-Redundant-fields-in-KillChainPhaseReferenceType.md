@@ -1,4 +1,4 @@
-**Status**: Open  
+**Status**: Accepted  
 **Comment Period Closes**: 1/3/2014  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/41
@@ -44,3 +44,7 @@ There is no compatibility impact expected to this change. It is a simple annotat
 #### Requested Feedback
 
 1. Is the KillChainPhaseReferenceType issue a bug that needs to be fixed in 1.1 or is our current approach to fixing it in documentation now and fully resolving it in the next major release acceptable?
+
+#### Resolution
+
+This proposal was accepted as-is: the inconsistency will not be corrected in schema for 1.1 but the expected behavior and suggested practices will be documented in the schema annotations.
