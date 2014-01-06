@@ -34,7 +34,7 @@ New proposals will be added to this page and announced on the STIX-discussion em
 |Proposal|Status|
 |----|----|
 |[[Proposal: Add Parameter_Observables field to CourseOfAction]]|**CLOSED**|
-|[[Proposal: Create RelationshipType Vocabularies]]|**CLOSED**4|
+|[[Proposal: Create RelationshipType Vocabularies]]|**CLOSED**|
 |[[Proposal: Document Redundant fields in KillChainPhaseReferenceType]]|**CLOSED**|
 |[[Proposal: Expand VulnerabilityType in Exploit Target]]|**CLOSED**|
 
