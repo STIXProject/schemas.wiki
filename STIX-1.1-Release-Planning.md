@@ -33,10 +33,10 @@ New proposals will be added to this page and announced on the STIX-discussion em
 ### Round 3
 |Proposal|Status|
 |----|----|
-|[[Proposal: Add Parameter_Observables field to CourseOfAction]]|Open until 1/3/2014|
-|[[Proposal: Create RelationshipType Vocabularies]]|Open until 1/3/2014|
-|[[Proposal: Document Redundant fields in KillChainPhaseReferenceType]]|Open until 1/3/2014|
-|[[Proposal: Expand VulnerabilityType in Exploit Target]]|Open until 1/3/2014|
+|[[Proposal: Add Parameter_Observables field to CourseOfAction]]|**CLOSED**|
+|[[Proposal: Create RelationshipType Vocabularies]]|**CLOSED**4|
+|[[Proposal: Document Redundant fields in KillChainPhaseReferenceType]]|**CLOSED**|
+|[[Proposal: Expand VulnerabilityType in Exploit Target]]|**CLOSED**|
 
 ## Other Changes
 A full list of changes being made for this release can be found by looking at both the open and closed issues on the [issue tracker](https://github.com/STIXProject/schemas/issues?milestone=1).
