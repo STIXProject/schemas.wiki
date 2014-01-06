@@ -1,4 +1,4 @@
-**Status**: Open  
+**Status**: Deferred  
 **Comment Period Closes**: 1/3/2014  
 **Affects Backwards Compatibility**: NO  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/4
@@ -81,3 +81,7 @@ There is no compatibility impact expected to this change. Producers can use the 
 
 1. Which vocabularies should be defined first? In other words, what types of relationships would benefit most from having relationship description vocabularies defined?
 1. What terms should each of these vocabularies contain?
+
+#### Resolution
+
+Although we received good feedback on this proposal, there was not enough solid feedback on specific items to give us anything to implement in STIX 1.1. Therefore, this issue will be deferred.
