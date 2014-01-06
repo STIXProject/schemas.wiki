@@ -43,3 +43,11 @@ There is no expected compatibility impact. Producers will have the option to use
 
 1. Should this capability be added to STIX?
 1. Is the manner in which it's being added correct?
+
+#### Resolution
+
+There was a suggestion to collaborate with MILE on a common solution, feedback arising out of that was:
+1. Some concern about COAs in content at all. Could a malicious party craft an IODEF (or STIX) document that directed a malicious action?
+2. There was also a question about sharing COAs without knowing what the receiving party could support.
+
+These are good comments, but in the interest of moving the state of the art forward and providing a place for users to experiment, we will continue with this proposal as-is. Feedback on the implementation or how it works operationally will be valuable in determining what in STIX needs to change to further improve this capability.
