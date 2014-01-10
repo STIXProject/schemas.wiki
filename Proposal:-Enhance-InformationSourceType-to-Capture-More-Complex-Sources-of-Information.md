@@ -31,7 +31,7 @@ Finally, this proposal suggests the addition of `Information_Source` elements to
 A simple single author scenario could be represented as:
 ```
 <stix:Information_Source>
-<stixCommon:Identity><stixCommon:Name>Org A</stixCommon:Name></stixCommon:Identity>
+	<stixCommon:Identity><stixCommon:Name>Org A</stixCommon:Name></stixCommon:Identity>
 	<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Initial Author</stixCommon:Role>
 </stix:Information_Source>
 
