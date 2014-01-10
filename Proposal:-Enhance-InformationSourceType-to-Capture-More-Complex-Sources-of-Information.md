@@ -40,7 +40,7 @@ A simple single author scenario could be represented as:
 A translation case such as MITRE’s translation of the Mandiant APT1 report into STIX could be represented as:
 ```
 <stix:Information_Source>
-<stixCommon:Identity><stixCommon:Name>Org B</stixCommon:Name></stixCommon:Identity>
+	<stixCommon:Identity><stixCommon:Name>Org B</stixCommon:Name></stixCommon:Identity>
 	<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Transformer/Translator</stixCommon:Role>
 	<stixCommon:Contributing_Sources>
 		<stixCommon:Source>
@@ -57,7 +57,7 @@ A translation case such as MITRE’s translation of the Mandiant APT1 report int
 The full complex scenario given as an example above could be represented as:
 ```
 <stix:Information_Source>
-<stixCommon:Identity><stixCommon:Name>Org E</stixCommon:Name></stixCommon:Identity>
+	<stixCommon:Identity><stixCommon:Name>Org E</stixCommon:Name></stixCommon:Identity>
 	<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Aggregator</stixCommon:Role>
 	<stixCommon:Contributing_Sources>
 		<stixCommon:Source>
