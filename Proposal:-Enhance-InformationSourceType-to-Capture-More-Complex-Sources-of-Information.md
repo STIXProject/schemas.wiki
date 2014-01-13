@@ -115,4 +115,8 @@ This proposal resolves what is considered a significant shortcoming in STIX 1.0.
 #### Requested Feedback
 
 1. Should this capability be added to STIX?
-1. Is the manner in which the proposal suggests adding it correct?
+2. Are the specified additional fields appropriate?
+3. Are the specified additional fields adequate?
+4. Are the proposed values for `InformationSourceRoleVocab-1.0` appropriate?
+5. Are the proposed values for `InformationSourceRoleVocab-1.0` adequate?
+2. Should this capability be added in STIX 1.1 or wait until STIX 2.0 (NOTE: Exact timeframe for STIX 2.0 release is still undefined)?
