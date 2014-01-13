@@ -62,15 +62,15 @@ The full complex scenario given as an example above could be represented as:
 	<stixCommon:Contributing_Sources>
 		<stixCommon:Source>
 			<stix:Information_Source>
-						<stixCommon:Identity><stixCommon:Name>Org D</stixCommon:Name></stixCommon:Identity>
-						<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Content Enhancer/Refiner</stixCommon:Role>
-						<stixCommon:Contributing_Sources>
-							<stixCommon:Source>
-								<stix:Information_Source>
-									<stixCommon:Identity><stixCommon:Name>Org B</stixCommon:Name></stixCommon:Identity>
-									<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Transformer/Translator</stixCommon:Role>
-									<stixCommon:Contributing_Sources>
-										<stixCommon:Source>
+				<stixCommon:Identity><stixCommon:Name>Org D</stixCommon:Name></stixCommon:Identity>
+				<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Content Enhancer/Refiner</stixCommon:Role>
+				<stixCommon:Contributing_Sources>
+					<stixCommon:Source>
+						<stix:Information_Source>
+							<stixCommon:Identity><stixCommon:Name>Org B</stixCommon:Name></stixCommon:Identity>
+							<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Transformer/Translator</stixCommon:Role>
+							<stixCommon:Contributing_Sources>
+								<stixCommon:Source>
 											<stix:Information_Source>
 												<stixCommon:Identity><stixCommon:Name>Org A</stixCommon:Name></stixCommon:Identity>
 												<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Initial Author</stixCommon:Role>
