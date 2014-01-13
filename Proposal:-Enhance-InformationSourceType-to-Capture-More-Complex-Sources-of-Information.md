@@ -17,7 +17,7 @@ This example illustrates the need to characterize more than just the immediate s
 This proposal suggests the following set of refinements to the `InformationSourceType` :
 
 * Addition of a `Description` field for providing a broad description of the nature of the information source
-* Addition of a `Role` field (of ControlledVocabularyStringType) to characterize the role played by the information source party
+* Addition of a `Role` field (of `ControlledVocabularyStringType`) to characterize the role played by the information source party
 * Change the name of the `Contributors` field to `Contributing_Sources` to more appropriately address its purpose
 * Change the name of `ContributorsType` to `ContributingSourcesType` to more appropriately address its purpose
 * Change the name of the `Contributor` field within the (newly renamed) `ContributingSourcesType` to `Source` to more appropriately address its purpose
