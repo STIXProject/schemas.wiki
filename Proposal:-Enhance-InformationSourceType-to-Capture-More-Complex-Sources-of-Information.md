@@ -110,7 +110,7 @@ The full complex scenario given as an example above could be represented as:
 
 
 #### Impact
-This proposal resolves what is considered a significant shortcoming in STIX 1.0.1 that needs to be urgently addressed for a wide range of content the community is trying to represent today. It is not fully backward compatible but the areas of incompatibility are localized to the `Contributors` construct which appears to be rarely used due to its current limitations. Specifically, it changes the name of the `Contributors` and `Contributor` field and changes the `Contributor` field from `IdentityType` to `InformationSourceType` adding a `Specification` layer above the `Identity` construct. Any instances of `InformationSourceType` would need to have the names of the `Contributors` and `Contributor` fields changed and a `Specification` element layer added to be valid for STIX 1.1.
+This proposal resolves what is considered a significant shortcoming in STIX 1.0.1 that needs to be urgently addressed for a wide range of content the community is trying to represent today. It is not fully backward compatible but the areas of incompatibility are localized to the `Contributors` construct which appears to be rarely used due to its current limitations. Specifically, it changes the name of the `Contributors` and `Contributor` field and changes the `Contributor` field from `IdentityType` to `InformationSourceType`, adding a `Specification` layer above the `Identity` construct. Any instances of `InformationSourceType` would need to have the names of the `Contributors` and `Contributor` fields changed and a `Specification` element layer added to be valid for STIX 1.1.
 
 #### Requested Feedback
 
