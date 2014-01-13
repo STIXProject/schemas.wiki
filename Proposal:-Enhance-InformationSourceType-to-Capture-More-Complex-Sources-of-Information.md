@@ -1,5 +1,5 @@
 **Status**: Open  
-**Comment Period Closes**: 01/20/2013  
+**Comment Period Closes**: 01/20/2014  
 **Affects Backwards Compatibility**: YES  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/26
 
