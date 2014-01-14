@@ -33,8 +33,8 @@ These new types would be added to the `stix_core.xsd` schema file.
 
 These changes enable objectives #2, #4 and #8 described above.
 
-Add a new `Related_Packages` element to `IndicatorType`, `IncidentType`, `TTPType`, `CourseOfActionType`, `ExploitTargetType`, `CampaignType`, and `ThreatActorType`. That element would consistent of a list of zero or more `Related_Package` elements, each of type `RelatedPackageType`. `RelatedPackageType` would be a limited relationship similar to the newly proposed `CampaignReferenceType`  (https://github.com/STIXProject/schemas/wiki/Proposal:-Move-Indicator-Campaign-relationships-from-Campaign-construct-to-Indicator-construct).
-It would extend `stixCommon:GenericRelationshipType` and add a simple `idref` attribute thus precluding the specification of a full related Package inline but supporting the indirect referencing of a related Package specified elsewhere.
+Add a new `Related_Packages` element to `IndicatorType`, `IncidentType`, `TTPType`, `CourseOfActionType`, `ExploitTargetType`, `CampaignType`, and `ThreatActorType`. That element would consistent of a list of zero or more `Package_Reference` elements, each of type `RelatedPackageRefType`. `RelatedPackageRefType` would be a limited relationship similar to the newly proposed `CampaignReferenceType`  (https://github.com/STIXProject/schemas/wiki/Proposal:-Move-Indicator-Campaign-relationships-from-Campaign-construct-to-Indicator-construct).
+It would extend `stixCommon:GenericRelationshipType` and add a simple `idref` attribute thus precluding the specification of a full related `Package` inline but supporting the indirect referencing of a related `Package` specified elsewhere.
 
 Of course, at the `Package_Reference` level you would also have the standard relationship metadata:
 
