@@ -11,14 +11,14 @@ There has been discussion on and off in the community about expanding the groupi
 These discussions have resulted in the following set of desired objectives for STIX grouping/packaging capability: 
 
 1.	Support delivery of STIX content (this one is very fundamental)
-2.	Support delivery of multiple different STIX Packages within the same document
-3.	Support description of each Package (Title, Description, Intent/Affinity, Handling, Information Source)
-4.	Support for defining a Package enclosing other Packages (e.g. FooBar threat report for Jan 16, 2014 containing content on ThreatA, ThreatB and ThreatC)
-5.	Support for conveying a Package with description and full STIX core content specified inline (this is the basic STIX use case)
-6.	Support for conveying a “manifest”-style Package with a description and references to STIX core content defined elsewhere
-7.	Support for conveying a Package description without STIX core content (this provides the ability to characterize threat information contexts that may not currently exist in STIX form; e.g. a prose threat information report from a vendor)
-8.	Support for asserting relationships between Packages
-9.	Support for asserting relationships from STIX core content constructs to related Packages (implicit in this is the ability for a STIX core content instance (e.g. Indicator) to be related to multiple Packages)
+2.	Support delivery of multiple different STIX `Packages` within the same document
+3.	Support description of each `Package` (`Title`, `Description`, `Intent/Affinity`, `Handling`, `Information Source`)
+4.	Support for defining a `Package` enclosing other `Packages` (e.g. FooBar threat report for Jan 16, 2014 containing content on ThreatA, ThreatB and ThreatC)
+5.	Support for conveying a `Package` with description and full STIX core content specified inline (this is the basic STIX use case)
+6.	Support for conveying a “manifest”-style `Package` with a description and references to STIX core content defined elsewhere
+7.	Support for conveying a `Package` description without STIX core content (this provides the ability to characterize threat information contexts that may not currently exist in STIX form; e.g. a prose threat information report from a vendor)
+8.	Support for asserting relationships between `Packages`
+9.	Support for asserting relationships from STIX core content constructs to related `Packages` (implicit in this is the ability for a STIX core content instance (e.g. `Indicator`) to be related to multiple `Packages`)
 
 
 Objectives #1, #3, #5, #6 and #7 above are all enabled in the current STIX 1.0.1 release.
