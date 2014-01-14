@@ -6,7 +6,7 @@
 #### Background Information
 This proposal concerns the ability to provide more flexibility in how STIX content can be grouped/packaged for varying contextual use cases. STIX 1.0.1 currently supports the ability to define a single ```<STIX_Package>``` construct per file containing a set of set of characterizing metadata in the ```<STIX_Header>``` construct and specific STIX core content (`Observables`, `Indicators`, `Incidents`, `TTPs`, `Exploit_Targets`, `Campaigns`, `Threat_Actors` and `Courses_of_Action`) either directly or via reference.
 
-There has been discussion on and off in the community about expanding the grouping capability to support more flexibility including the ability to specify multiple Packages within a STIX file, the ability to define hierarchies of Packages, the ability to define “manifest”-style Packages with metadata and all content being specified by reference, the ability to specify relationships between Packages, the ability to specify relationships from STIX core content instances to related Packages, etc.
+There has been discussion on and off in the community about expanding the grouping/packaging capability to support more flexibility including the ability to specify multiple Packages within a STIX file, the ability to define hierarchies of Packages, the ability to define “manifest”-style Packages with metadata and all content being specified by reference, the ability to specify relationships between Packages, the ability to specify relationships from STIX core content instances to related Packages, etc.
 
 These discussions have resulted in the following set of objectives for STIX grouping/packaging capability: 
 
