@@ -42,7 +42,7 @@ New proposals will be added to this page and announced on the STIX-discussion em
 |Proposal|Status|
 |----|----|
 |[[Proposal: Move Indicator Campaign relationships from Campaign construct to Indicator construct]]|Open until 1/17/2014|
-|[[Proposal Enable More Flexible Structuring of STIX Package Content]]|Open until 1/20/2014|
+|[[Proposal  Enable More Flexible Structuring of STIX Package Content]]|Open until 1/20/2014|
 |[[Proposal: Enhance InformationSourceType to Capture More Complex Sources of Information]]|Open until 1/20/2014|
 
 ## Other Changes
