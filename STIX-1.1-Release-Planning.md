@@ -2,7 +2,8 @@ This page contains information about the upcoming STIX 1.1 release. When complet
 
 ## Release Timeline
 
-* **Initial Draft**: January 16 – This will incorporate all major changes and a vast majority of minor changes. It should let you see the overall picture of the new version, but there will almost certainly be minor changes between the draft and the release candidate as we finalize the schemas and do testing.
+* **Initial Draft**: January 16 – This will incorporate all major changes except versioning and revocation and a vast majority of minor changes. It should let you get an early look at the overall picture of most of what is included in the new version.
+* **Draft 2**: February 3 – This will incorporate all major and minor changes. It should let you see the overall picture of the new version, but there will almost certainly be bug fixes or other minor changes between this draft and the release candidate as we finalize the schemas and do testing.
 * **Release Candidate**: February 11 – This will be equivalent to the final release unless any issues in it are identified. Its primary purpose is to allow everyone to do some final testing to ensure that what is published as the final release is as bug-free as possible.
 * **Final Release**: February 20 – This is the final, official release. If any issues are found in the release candidate they will be fixed, otherwise this will just be a re-release of the release candidate.
 
