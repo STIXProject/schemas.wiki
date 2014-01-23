@@ -1,4 +1,4 @@
-**Status**: Open  
+**Status**: Accepted w/ modifications  
 **Comment Period Closes**: 1/17/2014  
 **Affects Backwards Compatibility**: ***YES***  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/55
@@ -154,3 +154,7 @@ This proposal resolves what is considered a bug in STIX 1.0.1 and is not fully b
 2. Is the mechanism in which this is implemented, including the set of fields on `ReferencedCampaignType`, correct?
 3. Are there any significant issues with removing `Related_Indicators` from `CampaignType`?
 4. Are there any ontological issues other than those discussed above?
+
+#### Resolution
+
+This proposal was accepted with the stipulation that the existing mechanism (Campaign -> Indicator) was kept and marked as deprecated rather than removed.
