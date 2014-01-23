@@ -1,5 +1,5 @@
-**Status**: Open  
-**Comment Period Closes**: TBD  
+**Status**: Accepted  
+**Comment Period Closes**: 1/20/2014  
 **Affects Backwards Compatibility**: No  
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/56
 
@@ -60,3 +60,7 @@ There is no expected compatibility impact. Producers will have the option to use
 3. Is there value in the ability to assert relationships between Packages?
 4. Is there value in the ability to assert relationships from STIX core content instances to a related Package?
 5. Is there value in the ability to assert relationships from STIX core content instances to multiple related Packages?
+
+#### Resolution
+
+There was some discussion on this item but no concrete suggested changes. This issue will be implemented as described above in 1.1 and will be revisited in 2.0.
