@@ -4,7 +4,7 @@
 **Relevant Issue**: https://github.com/STIXProject/schemas/issues/93
 
 #### Background Information
-Several members of the STIX community have recently encountered a few cases where it would be useful to be able to represent which “personas” a threat was leveraging. For example, a phishing campaign might purport to be sending e-mails from Target or a piece of malware might masquerade as being from Acme, Inc.
+Several members of the STIX community have recently encountered a few cases where it would be useful to be able to represent which “personas” a threat was leveraging for masquerading as other parties. For example, a phishing campaign might purport to be sending e-mails from Target, a malicious website may be setup to look identical to a particular bank,or a piece of malware might masquerade as being from Acme, Inc.
 
 STIX 1.0.1 does not have an existing mechanism to represent this.
 
