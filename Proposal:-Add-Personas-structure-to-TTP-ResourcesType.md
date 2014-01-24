@@ -36,7 +36,7 @@ The implementation for this would essentially be to add the `Personas` element t
     <xs:element name="Infrastructure" type="ttp:InfrastructureType" minOccurs="0"><!-- snip --></xs:element>
     <xs:element name="Personas" type="ttp:PersonasType" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>The Infrastructure field characterizes specific classes or instances of personas (identities) leveraged by a threat.</xs:documentation>
+        <xs:documentation>The Personas field characterizes specific classes or instances of personas (identities) leveraged by a threat.</xs:documentation>
       </xs:annotation>
     </xs:element>
   </xs:sequence>
