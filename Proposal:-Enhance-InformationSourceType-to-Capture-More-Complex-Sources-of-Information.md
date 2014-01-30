@@ -29,7 +29,7 @@ Finally, this proposal suggests the addition of `Information_Source` elements to
 
 
 A simple single author scenario could be represented as:
-```
+```xml
 <stix:Information_Source>
 	<stixCommon:Identity><stixCommon:Name>Org A</stixCommon:Name></stixCommon:Identity>
 	<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Initial Author</stixCommon:Role>
@@ -38,7 +38,7 @@ A simple single author scenario could be represented as:
 ```
 
 A translation case such as MITRE’s translation of the Mandiant APT1 report into STIX could be represented as:
-```
+```xml
 <stix:Information_Source>
 	<stixCommon:Identity><stixCommon:Name>MITRE</stixCommon:Name></stixCommon:Identity>
 	<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Transformer/Translator</stixCommon:Role>
@@ -55,7 +55,7 @@ A translation case such as MITRE’s translation of the Mandiant APT1 report int
 
 
 The full complex scenario given as an example above could be represented as:
-```
+```xml
 <stix:Information_Source>
 	<stixCommon:Identity><stixCommon:Name>Org E</stixCommon:Name></stixCommon:Identity>
 	<stixCommon:Role xsi:type="stixVocabs:InformationSourceRoleVocab-1.0">Aggregator</stixCommon:Role>
