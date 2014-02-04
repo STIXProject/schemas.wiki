@@ -12,7 +12,7 @@ Finally, it's best if you have some idea of how STIX works at the XML level, so 
 
 ## Get Started
 
-The first step is to get the STIX schemas (so you can easily reference them) and create a new file. For this new file we'll use schema locations that point to the offline schemas: if you're offline (or even if you're not) you can also omit the `schemaLocation` attribute, making it slightly harder to validate the document, or you can use local schema locations (just use a relative path).
+The first step is to get the STIX schemas (so you can easily reference them) and create a new file. Although we'll use the online schema locations to actually perform validation, it's helpful to have an offline copy so you can refer to them when creating content.
 
 ## Creating the package
 
@@ -26,7 +26,7 @@ As a general rule, all STIX content should be enclosed in a STIX_Package. This a
 
 ### Define namespace prefixes
 
-You'll notice two things: one is that STIX_Package is in the `stix` namespace and two is that this obviously isn't valid yet. In order to make this valid (and to make it validate) we need to declare the relevant namespace prefixes. Since we might not know what all of these are from the start, I like to add a couple default ones at first and then expand on that as I use things. So, let's define some basic namespaces used in most STIX documents first. `xsi` is required to use `xsi:type`, `stix` is the top-level STIX namespace (that STIX_Package is in), `stixVocabs` is the namespace for the default vocabularies, `stixCommon` and `cyboxCommon` are library namespaces that are used throughout STIX, and `example` is the namespace we'll use when creating IDs (it denotes the producer of the content, so feel free to use your company name here). We'll be adding more throughout this tutorial, but in general the namespaces below are a good place to start.
+You'll notice two things: one is that STIX_Package uses the `stix` namespace prefix and the second is that this obviously isn't valid yet. In order to make this valid, we need to declare the relevant namespace prefixes and map them to the full namespaces. Since we might not know what all of these are from the start, I like to add a couple commonly used ones at first and then expand on that as I use things. So, let's define some basic namespaces used in most STIX documents first. `xsi` is required to use `xsi:type` (the STIX extension mechanism), `stix` is the top-level STIX namespace (that STIX_Package is in), `stixVocabs` is the namespace for the default vocabularies, `stixCommon` and `cyboxCommon` are library namespaces that are used throughout STIX, and `example` is the namespace we'll use when creating IDs (it denotes the producer of the content, so feel free to use your company name here). We'll be adding more throughout this tutorial, but in general the namespaces below are a good place to start.
 
 ```
 <stix:STIX_Package
@@ -41,7 +41,7 @@ You'll notice two things: one is that STIX_Package is in the `stix` namespace an
 
 ### Add schemaLocation
 
-Next, let's set the schemaLocation attribute, which is a space-separated list of namespaces mapped to schemas. In this case, we say the `http://stix.mitre.org/stix-1` namespace can be found in the `http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd` schema. You can find these locations by going to the [current release](http://stix.mitre.org/language/version1.0.1/) page and copying the XSD URL for the correct link (STIX Core, in this case).
+Next, let's set the schemaLocation attribute, which is a space-separated list of namespaces mapped to schemas. In this case, we say the `http://stix.mitre.org/stix-1` namespace can be found in the `http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd` schema. You can find these locations by going to the [current release](http://stix.mitre.org/language/version1.0.1/) page and copying the XSD URL for the correct link (STIX Core, in this case). If you're offline or behind a firewall and can't access the schema locations above, you can also use a relative or absolute path to a local copy of the schema that you've downloaded.
 
 ```
 <stix:STIX_Package
@@ -60,7 +60,7 @@ Next, let's set the schemaLocation attribute, which is a space-separated list of
 </stix:STIX_Package>
 ```
 
-Note that we don't need a schema location for xsi (because editors always know what it means) and for example (because it's only used for IDs, not schema constructs).
+Note that we don't need a schema location for xsi (because editors always know what it means) or for example (because it's only used for IDs, not schema constructs).
 
 ### Set the version and ID
 
@@ -76,7 +76,7 @@ We set the `version` attribute to "1.0.1" (the latest version) and the ID to an 
 
 ### Validate the document
 
-Try to validate the document in your XML tool. With the schemaLocation set and the namespaces defined, the document should now validate against the schemas and we can move on. In many tools, the editor will now automatically validate the document against the schemas and even autocomplete element and attribute names (both Oxygen and XML Spy do this).
+Try to validate the document in your XML tool. With the schemaLocation set and the namespaces defined, the document should now validate against the schemas and we can move on. In many tools, the editor will now automatically validate the document against the schemas and even autocomplete element and attribute names for you (both Oxygen and XML Spy do this).
 
 ## Add the STIX_Header
 
@@ -96,7 +96,7 @@ Per the [[suggested practices|https://github.com/STIXProject/schemas/wiki/Sugges
 * Package_Intent
 * Information_Source
 
-Always check the suggested practices to see if an element is recommended. We recommend you add certain elements because we find they're useful to consumers of your content.
+Always check the suggested practices to see if an element is recommended. We recommend you add certain elements because we find they're useful to consumers of STIX content, and so by following these recommendations whenever possible you'll create content that's most useful to the people using your content.
 
 ### Add Title
 Moving along, let's add the title, that's easy:
@@ -120,7 +120,7 @@ If you followed the sample walkthrough, or have been checking the documentation,
 </stix:STIX_Header>
 ```
 
-In many editors, those types will autocomplete for you. Additionally, the element value itself will autocomplete once you put in the xsi:type. Either way, we take a look through the values that are acceptable for that vocabulary (looking in the schemas, in the documentation, or in the editor autocomplete) and choose "Indicators - Malware Artifacts".
+In many editors, the possible types you can use for `xsi:type` will autocomplete for you. Additionally, the element value itself will autocomplete once you put in the `xsi:type`. Either way, we take a look through the values that are acceptable for that vocabulary (looking in the schemas, in the documentation, or in the editor autocomplete) and choose "Indicators - Malware Artifacts".
 
 ```
 <stix:STIX_Header>
