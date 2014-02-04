@@ -284,7 +284,7 @@ Next, we'll create the `Properties` element and fill in the `xsi:type`:
 
 Finally, we add in the fields to represent the hash. This will vary greatly depending on what type of indicator you want to create: IP indicators, domain indicators, e-mail indicators, file indicators, etc. will all use different fields. Essentially, search through the objects and the object fields to see what you want the indicator to trigger on and add those fields.
 
-```
+```xml
 <cybox:Properties xsi:type="FileObj:FileObjectType">
   <FileObj:Hashes>
     <cyboxCommon:Hash>
@@ -320,7 +320,7 @@ It's generally a good idea to include a confidence in your indicators so you can
 
 These fields are fairly standard STIX, so I'll just show you the end result. It might be a good exercise to try adding them yourself first, though.
 
-```
+```xml
 <stix:Indicator xsi:type="indicator:IndicatorType" id="example:indicator-3c3885fe-a350-4a5c-aae3-6f014df36975">
   <indicator:Title>Malware XYZ Hashes</indicator:Title>
   <indicator:Type xsi:type="stixVocabs:IndicatorTypeVocab-1.0">File Hash Watchlist</indicator:Type>
@@ -362,7 +362,7 @@ First, we need to import the TTP schema by defining the namespace and adding it 
 
 Next, we add the TTPs element with a TTP and id:
 
-```
+```xml
 <stix:TTPs>
   <stix:TTP xsi:type="ttp:TTPType" id="example:ttp-f3eb3e3f-fb53-427e-9171-ff5bc0b1e6cd">
   </stix:TTP>
@@ -373,7 +373,7 @@ Next, we add the TTPs element with a TTP and id:
 
 Next, we'll give it a title appropriate to the malware we want to represent and a Behavior/Malware instance to identify the malware:
 
-```
+```xml
 <stix:TTP xsi:type="ttp:TTPType" id="example:ttp-f3eb3e3f-fb53-427e-9171-ff5bc0b1e6cd">
   <ttp:Title>Malware XYZ</ttp:Title>
   <ttp:Behavior>
@@ -392,7 +392,7 @@ Alright, now we've got an indicator with file hashes for a piece of malware and 
 
 This is where STIX relationships come in. Essentially, we want to relate the Indicator to the TTP using the "Indicated_TTP" field on the indicator:
 
-```
+```xml
 <stix:Indicator xsi:type="indicator:IndicatorType" id="example:indicator-3c3885fe-a350-4a5c-aae3-6f014df36975">
   <!-- snip -->
   <indicator:Indicated_TTP>
