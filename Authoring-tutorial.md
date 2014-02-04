@@ -18,7 +18,7 @@ The first step is to get the STIX schemas (so you can easily reference them) and
 
 As a general rule, all STIX content should be enclosed in a STIX_Package. This allows you to represent metadata about the content, such as the intent, title, and information source. So, let's start off with that:
 
-```
+```xml
 <stix:STIX_Package>
 
 </stix:STIX_Package>
@@ -28,7 +28,7 @@ As a general rule, all STIX content should be enclosed in a STIX_Package. This a
 
 You'll notice two things: one is that STIX_Package uses the `stix` namespace prefix and the second is that this obviously isn't valid yet. In order to make this valid, we need to declare the relevant namespace prefixes and map them to the full namespaces. Since we might not know what all of these are from the start, I like to add a couple commonly used ones at first and then expand on that as I use things. So, let's define some basic namespaces used in most STIX documents first. `xsi` is required to use `xsi:type` (the STIX extension mechanism), `stix` is the top-level STIX namespace (that STIX_Package is in), `stixVocabs` is the namespace for the default vocabularies, `stixCommon` and `cyboxCommon` are library namespaces that are used throughout STIX, and `example` is the namespace we'll use when creating IDs (it denotes the producer of the content, so feel free to use your company name here). We'll be adding more throughout this tutorial, but in general the namespaces below are a good place to start.
 
-```
+```xml
 <stix:STIX_Package
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:stix="http://stix.mitre.org/stix-1"
@@ -43,7 +43,7 @@ You'll notice two things: one is that STIX_Package uses the `stix` namespace pre
 
 Next, let's set the schemaLocation attribute, which is a space-separated list of namespaces mapped to schemas. In this case, we say the `http://stix.mitre.org/stix-1` namespace can be found in the `http://stix.mitre.org/XMLSchema/core/1.0.1/stix_core.xsd` schema. You can find these locations by going to the [current release](http://stix.mitre.org/language/version1.0.1/) page and copying the XSD URL for the correct link (STIX Core, in this case). If you're offline or behind a firewall and can't access the schema locations above, you can also use a relative or absolute path to a local copy of the schema that you've downloaded.
 
-```
+```xml
 <stix:STIX_Package
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xmlns:stix="http://stix.mitre.org/stix-1"
@@ -64,7 +64,7 @@ Note that we don't need a schema location for xsi (because editors always know w
 
 ### Set the version and ID
 
-```
+```xml
 <stix:STIX_Package
   ...
   version="1.0.1"
@@ -82,7 +82,7 @@ Try to validate the document in your XML tool. With the schemaLocation set and t
 
 Next, we need to add a STIX_Header element in order to represent metadata. It should be added inside STIX_Package:
 
-```
+```xml
 <stix:STIX_Package
   ... >
   <stix:STIX_Header>
@@ -101,7 +101,7 @@ Always check the suggested practices to see if an element is recommended. We rec
 ### Add Title
 Moving along, let's add the title, that's easy:
 
-```
+```xml
 <stix:STIX_Header>
   <stix:Title>Example File Hash Watchlist for Fake Malware XYZ</stix:Title>
 </stix:STIX_Header>
@@ -113,7 +113,7 @@ After that comes the package intent. The package intent tells consumers what typ
 
 If you followed the sample walkthrough, or have been checking the documentation, you'll know that this field is a controlled vocabulary. To figure out which vocabulary you should use by default, check the [schema annotations](http://stix.mitre.org/language/version1.0.1/xsddocs/core/1.0.1/stix_core_xsd.html#STIXHeaderType_Package_Intent) for the field. You can do this either in the online docs (linked from the release page) or by looking directly at the schemas. In this case, they tell us to use "PackageIntentVocab-1.0", so we set that in the `xsi:type` field (see the section on xsi:type in the sample walkthrough for more info on this).
 
-```
+```xml
 <stix:STIX_Header>
   <stix:Title>Example File Hash Watchlist for Fake Malware XYZ</stix:Title>
   <stix:Package_Intent xsi:type="stixVocabs:PackageIntentVocab-1.0"></stix:Package_Intent>
@@ -122,7 +122,7 @@ If you followed the sample walkthrough, or have been checking the documentation,
 
 In many editors, the possible types you can use for `xsi:type` will autocomplete for you. Additionally, the element value itself will autocomplete once you put in the `xsi:type`. Either way, we take a look through the values that are acceptable for that vocabulary (looking in the schemas, in the documentation, or in the editor autocomplete) and choose "Indicators - Malware Artifacts".
 
-```
+```xml
 <stix:STIX_Header>
   <stix:Title>Example File Hash Watchlist for Fake Malware XYZ</stix:Title>
   <stix:Package_Intent xsi:type="stixVocabs:PackageIntentVocab-1.0">Indicators - Malware Artifacts</stix:Package_Intent>
@@ -133,7 +133,7 @@ In many editors, the possible types you can use for `xsi:type` will autocomplete
 
 The information source field contains information about, naturally, the source of the watchlist. We'll fill in the author (us) and the time it was created:
 
-```
+```xml
 <stix:STIX_Header>
   <stix:Title>Example File Hash Watchlist for Fake Malware XYZ</stix:Title>
   <stix:Package_Intent xsi:type="stixVocabs:PackageIntentVocab-1.0">Indicators - Malware Artifacts</stix:Package_Intent>
