@@ -214,7 +214,6 @@ That looks like a lot, but a couple are easy: `Title` and `Type` are very simila
 
 It might be worth seeing if you can add these yourself before looking to see how I did it. Specifically, make sure you can identify the fact that `Type` is a controlled vocabulary field and, from there, figure out which vocabulary to use.
 
-```
 ```xml
 <stix:Indicator xsi:type="indicator:IndicatorType" id="example:indicator-3c3885fe-a350-4a5c-aae3-6f014df36975">
   <indicator:Title>Malware XYZ Hashes</indicator:Title>
