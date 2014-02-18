@@ -14,11 +14,11 @@ In either case, the schema documentation is available both for those of you that
 
 ### Look through the Samples
 
-If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.0.1/samples.html) for just that reason, containing both short, use-case driven samples and longer reports that map to prose reports released by industry. We also have a [[walkthrough|Sample Walkthrough]] that takes a look at the IP Watchlist from the samples page and walks you through the various STIX and CybOX concepts that it uses.
+If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.0.1/samples.html) for just that reason, containing both short, use-case driven samples and longer reports that map to prose reports released by industry. We also have a [[walkthrough|Sample Walkthrough (1.0.1)]] that takes a look at the IP Watchlist from the samples page and walks you through the various STIX and CybOX concepts that it uses.
 
 ## Next Steps
 Once you understand the core concepts of how STIX works and have either the schemas or the documentation so you can look up any data model questions, there are a couple options for where to look next:
 
-* If you want to jump right into sample content, see the [[Sample Walkthrough]]
+* If you want to jump right into sample content, see the [[Sample Walkthrough (1.0.1)]]
 * If you're interested in user-level tooling and programmatic support, go to the [[Tools]] page
-* Finally, if you want to get started creating content, you want the [[Authoring Tutorial]]
+* Finally, if you want to get started creating content, you want the [[Authoring Tutorial (1.0.1)]]
