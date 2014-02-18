@@ -1,4 +1,4 @@
-This authoring tutorial will walk you through how to create a simple indicator that looks for a file hash and, if that file hash is found, points to a piece of malware that might be present. You can think of it as a correlary to the [[sample walkthrough]]: while that takes an existing piece of content and explains what it means, this will walk through how to actually author content. This guide will show how to author content by hand, so when using the bindings and APIs some of this might be done for you. The general concepts, though, might be helpful regardless of how you're creating content.
+This authoring tutorial will walk you through how to create a simple indicator that looks for a file hash and, if that file hash is found, points to a piece of malware that might be present. You can think of it as a correlary to the [[sample walkthrough (1.0.1)]]: while that takes an existing piece of content and explains what it means, this will walk through how to actually author content. This guide will show how to author content by hand, so when using the bindings and APIs some of this might be done for you. The general concepts, though, might be helpful regardless of how you're creating content.
 
 ## Prerequisites
 
@@ -8,7 +8,7 @@ You also should have good XML tools in order to work with STIX. Most of the STIX
 
 This tutorial does assume intermediate knowledge of XML. You should know what elements are, what attributes are, what validation means, and other basic concepts. If you don't, it's suggested that you either use higher-level tooling when working with STIX or read up on XML before looking into STIX.
 
-Finally, it's best if you have some idea of how STIX works at the XML level, so at minimum you should go through the [[sample walkthrough]] first.
+Finally, it's best if you have some idea of how STIX works at the XML level, so at minimum you should go through the [[sample walkthrough (1.0.1)]] first.
 
 ## Get Started
 
