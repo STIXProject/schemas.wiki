@@ -64,7 +64,7 @@ At the top level of almost every STIX document will be the `STIX_Package` elemen
 
 One attribute you'll see on STIX_Package is `version`. This version attribute is strongly suggested when creating content and indicates which version of STIX the package conforms to. In this case, the package conforms to STIX 1.0.1.
 
-The other important attribute is `@id`. As you might expect, the `@id` is a globally unique ID given to an instance of a construct in STIX. STIX suggests several practices for creating and using IDs that you can see on our [[Suggested Practices|Suggested Practices#formatting-ids]] page. (I'll take a timeout to let you read that section). As you can see, in this case we've set the namespace portion of the ID to "example" and the ID portion to "Indicator-33fe3b22-0201-47cf-85d0-97c02164528d" in keeping with STIX suggested practices. You'll also remember that we had defined the example namespace in the head of the document:
+The other important attribute is `@id`. As you might expect, the `@id` is a globally unique ID given to an instance of a construct in STIX. STIX suggests several practices for creating and using IDs that you can see on our [[Suggested Practices|Suggested Practices (1.0.1)#formatting-ids]] page. (I'll take a timeout to let you read that section). As you can see, in this case we've set the namespace portion of the ID to "example" and the ID portion to "Indicator-33fe3b22-0201-47cf-85d0-97c02164528d" in keeping with STIX suggested practices. You'll also remember that we had defined the example namespace in the head of the document:
 
 ```xml
 xmlns:example="http://example.com/"
@@ -145,7 +145,7 @@ Though we're looking at an indicator now, the two pieces of data we'll look at a
 
 The first thing to note is that, as we discussed above, the xsi:type attribute is used to indicate that we're implementing the `IndicatorBaseType` extension point on the `Indicator` element with a type of `IndicatorType`. For each component you add (except Observable) you will need to do this.
 
-Next, notice the ID attribute. We suggest giving all top-level components in STIX an ID compliant with our [[Suggested Practices|Suggested Practices#formatting-ids]].
+Next, notice the ID attribute. We suggest giving all top-level components in STIX an ID compliant with our [[Suggested Practices|Suggested Practices (1.0.1)#formatting-ids]].
 
 ### Indicator Type
 
