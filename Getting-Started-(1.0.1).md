@@ -19,6 +19,6 @@ If you're like many people, there's no substitute for good sample data when work
 ## Next Steps
 Once you understand the core concepts of how STIX works and have either the schemas or the documentation so you can look up any data model questions, there are a couple options for where to look next:
 
-* If you want to jump right into sample content, see the [[Sample Walkthrough (1.0.1)]]
+* If you want to jump right into sample content, see the [[Sample Walkthrough|Sample Walkthrough (1.0.1)]]
 * If you're interested in user-level tooling and programmatic support, go to the [[Tools]] page
-* Finally, if you want to get started creating content, you want the [[Authoring Tutorial (1.0.1)]]
+* Finally, if you want to get started creating content, you want the [[Authoring Tutorial|Authoring Tutorial (1.0.1)]]
