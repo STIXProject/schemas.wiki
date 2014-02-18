@@ -1,5 +1,11 @@
 This page contains information about the upcoming STIX 1.1 release. When complete, [STIX 1.1](http://stix.mitre.org/language/version1.1/) will be available on the main STIX website.
 
+## Release Status
+
+This STIX 1.1 release candidate is now published on the STIX website: http://stix.mitre.org/language/version1.1/
+
+Please review, test, and evaluate to ensure that it doesn't have any bugs or introduce any regressions. At this point, bugs will be addressed and fixed but new features will be deferred to the next major or minor release.
+
 ## Release Timeline
 
 * **Initial Draft**: January 16 – This will incorporate all major changes except versioning and revocation and a vast majority of minor changes. It should let you get an early look at the overall picture of most of what is included in the new version.
