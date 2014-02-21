@@ -68,7 +68,7 @@ Note that we don't need a schema location for xsi (because editors always know w
 <stix:STIX_Package
   ...
   version="1.0.1"
-  id="package-example:382ded87-52c9-4644-bab0-ad3168cbad59">
+  id="example:package-382ded87-52c9-4644-bab0-ad3168cbad59">
 </stix:STIX_Package>
 ```
 
