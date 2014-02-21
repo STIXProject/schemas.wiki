@@ -9,8 +9,10 @@ In STIX 1.1 and 1.1, the data model is represented as an XML Schema. The STIX sc
 
 If you're an XML person, now would be a good time to download the schemas. To do so, visit [the release page](http://stix.mitre.org/language/version1.1/) and choose which bundle of content you want to download. The recommended download is the [All Files (Offline)](http://stix.mitre.org/language/version1.1/stix_v1.1_offline.zip) bundle. It contains all STIX schemas, all CybOX schemas, and all extension/external schemas. In other words, everything you need to validate STIX instance documents. We do not suggest using the schemas from this GitHub schemas repository unless you know what you're doing: these are development versions and are not optimized for ease of use.
 
-#### Review the Schema Documentation
-In either case, the schema documentation is available both for those of you that aren't as familiar with XML Schema and those that are but don't want to have to pour through XML. This documentation is available on the [release page](http://stix.mitre.org/language/version1.1/), under the "Documentation" column.
+#### Review the Data Dictionary and Schema Documentation
+The best way to familiarize yourself with the data model is to browse through the data dictionaries. These are available on the [release page](http://stix.mitre.org/language/version1.1/) under the "Data Dictionaries" download section. They'll list all of the STIX constructs, their fields, and what it all means.
+
+The schema documentation is also available both for those of you that want a little more detail than the data dictionaries but don't want to dig into the XML. This documentation is available on the [release page](http://stix.mitre.org/language/version1.1/), under the "Documentation" column.
 
 ### Look through the Samples
 
