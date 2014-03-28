@@ -54,7 +54,7 @@ Next, let's set the schemaLocation attribute, which is a space-separated list of
   xsi:schemaLocation="
     http://stix.mitre.org/stix-1 http://stix.mitre.org/XMLSchema/core/1.1/stix_core.xsd
     http://stix.mitre.org/common-1 http://stix.mitre.org/XMLSchema/common/1.1/stix_common.xsd
-    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.1/stix_common.xsd
+    http://cybox.mitre.org/common-1 http://cybox.mitre.org/XMLSchema/common/2.1/cybox_common.xsd
     http://stix.mitre.org/default_vocabularies-1 http://stix.mitre.org/XMLSchema/default_vocabularies/1.1/stix_default_vocabularies.xsd
   ">
 </stix:STIX_Package>
