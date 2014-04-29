@@ -1,8 +1,8 @@
-### Understand the Concept
+### Background
 
-The first and most important step to getting started with STIX is to understand why it was developed, what problems it is designed to solve, and how you can use it to solve those problems. The [STIX Whitepaper](http://stix.mitre.org/about/documents/STIX_Whitepaper_v1.0.pdf) is a great start to understanding this: it will explain all of that as well as what the individual components of STIX are and how they fit together.
+The [STIX Whitepaper](http://stix.mitre.org/about/documents/STIX_Whitepaper_v1.0.pdf) explains the impetus for standardizing threat data in the security community.
 
-We're also happy to set up either teleconferences or in-person meetings (in the Boston, MA and Washington, DC area) to go through introductory session, a more in-depth training/development session, or to walk you through how to map your existing content into STIX. If that's something you're interested in, reach out to us at stix@mitre.org and let us know.
+Contact <stix@mitre.org> for a complimentary introduction to the standard and how it can be applied to your data. If you're local to Boston or Washington, DC, training is available in person or via group teleconference. 
 
 ### Familiarize yourself with the Data Model and Schemas
 In STIX 1.1 and 1.1, the data model is represented as an XML Schema. The STIX schemas define the canonical STIX data model and the only official way to share STIX information is through XML instance documents that conform to these schemas.
