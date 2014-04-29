@@ -12,11 +12,11 @@ Visit [the release page](http://stix.mitre.org/language/version1.1/) and choose 
 #### Review the Data Dictionary and Schema Documentation
 The best way to familiarize yourself with the data model is to browse through the data dictionaries. These are available on the [release page](http://stix.mitre.org/language/version1.1/) under the "Data Dictionaries" download section. They'll list all of the STIX constructs, their fields, and what it all means.
 
-The schema documentation is also available both for those of you that want a little more detail than the data dictionaries but don't want to dig into the XML. This documentation is available on the [release page](http://stix.mitre.org/language/version1.1/), under the "Documentation" column.
+The schema documentation is also available for those of you that want a little more detail than the data dictionaries but don't want to dig into the XML. This documentation is available on the [release page](http://stix.mitre.org/language/version1.1/), under the "Documentation" column.
 
 ### Look through the Samples
 
-If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.1/samples.html) for just that reason, containing both short, use-case driven samples and longer reports that map to prose reports released by industry. We also have a [[walkthrough|Sample Walkthrough (1.1)]] that takes a look at the IP Watchlist from the samples page and walks you through the various STIX and CybOX concepts that it uses.
+If you're like many people, there's no substitute for good sample data when working with a new language or tool. The STIX project has a [samples page](http://stix.mitre.org/language/version1.1/samples.html) for just that reason, containing short, use-case driven samples and longer reports that map to prose reports released by industry. We also have a [[walkthrough|Sample Walkthrough (1.1)]] that takes a look at the IP Watchlist from the samples page and walks you through the various STIX and CybOX concepts that it uses.
 
 ## Next Steps
 Once you understand the core concepts of how STIX works and have either the schemas or the documentation so you can look up any data model questions, there are a couple options for where to look next:
