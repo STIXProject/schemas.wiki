@@ -1,5 +1,3 @@
-Welcome to the STIX Project wiki!
-
 ## Getting Started
 
 If you're looking for information on how to get started with STIX, you should start by:
