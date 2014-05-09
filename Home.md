@@ -1,4 +1,4 @@
-# DEPRECATED IN FAVOR OF [better documentation](stixproject.github.io)
+# WIKI DEPRECATED - see [documentation](stixproject.github.io)
 ## Getting Started
 
 If you're looking for information on how to get started with STIX, you should start by:
