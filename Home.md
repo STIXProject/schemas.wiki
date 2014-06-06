@@ -1,18 +1,18 @@
-# WIKI DEPRECATED - see [documentation](stixproject.github.io)
-## Getting Started
+# STIX Project Wiki
+## Documentation and Getting Started
 
-If you're looking for information on how to get started with STIX, you should start by:
+The STIX documentation has been moved to our documentation site: http://stixproject.github.io
 
-1. Download the [official release](http://stix.mitre.org/language/version1.1/)
-1. Read the online documentation (available on the release page) and the [FAQ](http://stix.mitre.org/about/faqs.html)
-1. Read the [[Getting Started|Getting Started (1.1)]] guide
-1. Read through the [[Suggested Practices|Suggested Practices (1.0.1)]]
+## Project Information
 
-## API Support
-If you're creating STIX content using Python, you should check out our [bindings](https://github.com/STIXProject/python-stix) and [sample tools](https://github.com/STIXProject/Tools). There's also a repository for [community submitted content](https://github.com/STIXProject/contrib).
+Project information and background on STIX is available on the project homepage: http://stix.mitre.org
 
 ## Feedback
 If you have any feedback on STIX:
 * [E-mail us](mailto:stix@mitre.org)
-* Join the [mailing lists](http://stix.mitre.org/community/registration.html)
+* Join the [mailing lists](http://stix.mitre.org/community/registration.html) and send a message
 * Open an [issues](https://github.com/STIXProject/schemas/issues?state=open)
+
+## Community Pages
+
+This is a community wiki meant to be used by the entire STIX community. Feel free to [create new pages](https://github.com/STIXProject/schemas/wiki/_new) with information relevant to the community. We request that you keep marketing information or pitches for open source and commercial tools off the wiki.
