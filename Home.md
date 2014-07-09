@@ -1,4 +1,3 @@
-# STIX Project Wiki
 ## Documentation and Getting Started
 
 The STIX documentation has been moved to our documentation site: http://stixproject.github.io
