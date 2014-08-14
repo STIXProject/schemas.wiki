@@ -98,7 +98,7 @@ No dissent.
 
 ### Versioning
 
-Lots of discussion, where it was realized that the decision really depends on the use case that the profile intends to address. Sharing by an ISAC requires full versioning, simple sharing by producers/consumers does not.
+Lots of discussion, where it was realized that the decision really depends on the use case that the profile intends to address. Sharing by an ISAC requires full versioning, simple sharing by producers/consumers may not.
 
 **Actions: will depend on which use case this is addressing. The answer is really fully dependent on that. After getting consensus on which ones need to be developed, this section will be updated w/ the appropriate answer.**
 
