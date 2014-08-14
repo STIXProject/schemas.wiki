@@ -22,7 +22,7 @@ There was not a strong consensus, but general opinion seemed to lean towards inc
 
 **Action: The STIX team will send an e-mail to the discussion list with the options and an explanation**
 
-## Minimal Baseline Indicator Sharing Profile
+## Simple Baseline Indicator Sharing Profile
 
 The team and community walked through the overview document that was sent out ahead of time. In cases where there was decent consensus for a change an action will be taken to update the profile before it is sent out again. In cases where someone commented but there was not strong consensus, a note will be made in the overview document indicating the comment but the profile itself will not be changed.
 
