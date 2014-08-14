@@ -15,9 +15,11 @@ If you have any feedback on STIX:
 ## STIX Community Calls
 We try to hold STIX Community Calls on or around the second Thursday of every month. Information on each meeting is posted to the [STIX Discussion List](http://stix.mitre.org/community/registration.html).
 * May 2014 - Call held on 5/8. no notes (We will do better to have notes in the future)
-* June 2014 - Call held on 6/12. [Notes](https://github.com/STIXProject/schemas/wiki/June-2014-Community-Meeting)
+* June 2014 - Call held on 6/12. [[Notes|June-2014-Community-Meeting]]
 * July 2014 - Cancelled
-* August 2014 - Targeted for roughly 8/14/2014
+* August 2014 - Call held on 8/14. [[Notes|August-2014-Community-Meeting]]
+* September 2014 - Scheduled for 9/11
+* October 2014 - Scheduled for 10/9
 
 ## Community Pages
 
