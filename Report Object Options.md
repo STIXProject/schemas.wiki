@@ -2,7 +2,7 @@
 
 ### Option 1: Accept FS-ISAC Proposal
 
-Accept the [FS-ISAC Proposal](https://github.com/STIXProject/schemas/wiki/FS-ISAC-Proposal:-Add-Report-Component-as-Minor-Release) proposal and implement via a minor release.
+Accept the [FS-ISAC Proposal](https://github.com/STIXProject/schemas/wiki/FS-ISAC-Proposal:-Add-Report-Object-as-Minor-Release) proposal and implement via a minor release.
 
 ### Option 2: Accept FS-ISAC Proposal, but as Major Release
 
