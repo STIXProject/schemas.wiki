@@ -54,7 +54,7 @@ This change is implemented as follows. Note that when fields are "removed", if t
   * `Package_Intent` - Used to convey context so not necessary
 * `Related_Packages` - Does not really make sense for a wrapper to be related to other wrappers
 
-Additionally, the ability to reference content from `STIX_Package` would be removed. Content would only be able to be embedded in `STIX_Package`.
+Additionally, the ability to reference content from the top-level containers in `STIX_Package` would be removed. Content would only be embedded in these top-level containers `STIX_Package` in keeping with the purpose of `STIX_Package` as envelope-only.
 
 The following fields would **remain** on `STIX_Package`:
 * `@id`, which could be used for tracking but could not be referenced in content from STIX (because it's a raw envelope)
