@@ -38,3 +38,7 @@ This approach maintains the explicit distinction between envelopes and reports i
 In a future major release, this would merge towards the original FS-ISAC proposal:
   * STIX_Package would become a raw envelope and would never convey context. This is equivalent to the original FS-ISAC proposal
   * A new Report Object would be added per the FS-ISAC proposal. At that time the community could evaluate whether this Report could contain embedded content (making simple reports more compact) or would be equivalent to the FS-ISAC proposal and only allow references. That decision could be made during the major release cycle to allow tool authors, content creators, and users to get experience with the processing model.
+
+### Option n
+
+We're always open to other suggestions. Does anyone else have any thoughts on how to implement this capability with a minimum of disruption?
