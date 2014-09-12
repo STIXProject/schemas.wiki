@@ -17,3 +17,13 @@ The majority of the call was taken up by a discussion of the [Report Object Prop
 ## Community Indicator Profile
 
 Due to the length of the Report Object conversation we did not get a chance to talk about the community indicator sharing profiles. A follow-up message will be sent to the discussion list to continue the conversation.
+
+## Other topics
+
+### Version attribute
+
+There was a short discussion of the `@version` attribute on STIX_Package, during which there was general agreement that it should be made required in future versions.
+
+### Release schedule
+
+Several people in the chat noted that the report object conversation (and others, including requiring @version) would require a discussion of the release timeline.
