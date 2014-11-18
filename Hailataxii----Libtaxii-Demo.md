@@ -1,16 +1,12 @@
-# Background
-
-## Hailataxii
+### Hailataxii
 
 [Hailataxii](http://hailataxii.com) is a service that Soltra stood up to host open source threat intel that they've mapped into STIX. It's hosted at http://hailataxii.com and can be accessed by any TAXII 1.1 client.
 
-## Libtaxii
+### Libtaxii
 
 [Libtaxii](https://github.com/TAXIIProject/libtaxii) is a client library for working with TAXII. It includes a set of client scripts that are accessible from the command line.
 
 To use libtaxii to access hailataxii, first install libtaxii. Next, the following commands can be used:
-
-# Demo
 
 ## Discovery
 
