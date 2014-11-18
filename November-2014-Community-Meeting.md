@@ -26,7 +26,7 @@ John showed a few commands for how to access that content via [libtaxii](https:/
 
 John gave a quick tutorial on how to use data markings, including common pitfalls and suggested practices. He also showed the [marking_parser](https://github.com/STIXProject/contrib/tree/master/marking-parser) script that parses the markings in a STIX document and tells you what they apply to.
 
-The bundle of content and associated commands that were demonstrated are available at the [[data-marking-tutorial]] page.
+The bundle of content that was demonstrated to show the pitfalls and corrections are [here](https://gist.github.com/johnwunder/bbc000bd0f40bb3d0470) or via [download](https://gist.github.com/johnwunder/bbc000bd0f40bb3d0470/download).
 
 ## Indicator Profile
 
