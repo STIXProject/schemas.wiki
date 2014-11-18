@@ -14,7 +14,7 @@ The STIX team gave a quick status update on:
 
 ## Documentation overview
 
-John went over recent updates to the documentation site. A complete sitemap can be found in the [[documentation-sitemap]], that will cover everything that was discussed in the call.
+John went over recent updates to the documentation site. A complete sitemap can be found in the [[Documentation Sitemap]], that will cover everything that was discussed in the call.
 
 ## Hailataxii
 
