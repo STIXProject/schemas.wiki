@@ -20,7 +20,7 @@ John went over recent updates to the documentation site. A complete sitemap can 
 
 Aharon Chernin presented work that Soltra has done on standing up http://hailataxii.com. It contains mappings of open source threat intelligence feeds into STIX/CybOX made accessible via TAXII.
 
-John showed a few commands for how to access that content via [libtaxii](https://github.com/TAXIIProject/libtaxii). The commands are reproduced on the [[hailataxii-demo]] page.
+John showed a few commands for how to access that content via [libtaxii](https://github.com/TAXIIProject/libtaxii). The commands are reproduced on the [[Hailataxii and Libtaxii Demo]] page.
 
 ## Data Markings
 
