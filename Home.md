@@ -21,7 +21,7 @@ We try to hold STIX Community Calls on or around the second Thursday of every mo
 * September 2014 - Call held on 9/11. [[Notes|September-2014-Community-Meeting]]
 * October 2014 - Call held on 10/9. [[Notes|October-2014-Community-Meeting]]
 * November 2014 - Call held on 11/13. [[Notes|November-2014-Community-Meeting]]
-* December 2014 - Scheduled for 12/11.
+* December 2014 - Call held on 12/11. [[Notes|December-2014-Community-Meeting]]
 
 ## Community Pages
 
