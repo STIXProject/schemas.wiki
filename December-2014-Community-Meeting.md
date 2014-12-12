@@ -19,7 +19,7 @@ The STIX team asked if anyone in the community thought other issues should be ad
 
 ** Followup: The STIX team will formally announce the release on the STIX discussion list. At that time the community can review the list of issues targeted for inclusion and make suggestions. The release announcement will detail a timeline for when proposals will be issued and when the release will be finalized.**
 
-Release progress can be tracked on the [STIX 1.2 Milestone](https://github.com/STIXProject/schemas/milestones/Version%201.2) page on Github and the schema changes can be tracked in the [STIX 1.2 branch](https://github.com/STIXProject/schemas/tree/1.2rc).
+Release progress can be tracked on the [STIX 1.2 Milestone](https://github.com/STIXProject/schemas/milestones/Version%201.2) page on Github and the schema changes can be tracked in the [STIX 1.2 branch](https://github.com/STIXProject/schemas/tree/version_1.2).
 
 ## java-stix Demo
 
