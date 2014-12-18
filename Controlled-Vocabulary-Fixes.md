@@ -1,6 +1,6 @@
 * **Status: Open**
 * **Closes: January 5, 2015**
-* **Issue: [#218](https://github.com/STIXProject/schemas/issues/218)**
+* **Issue: [#218](https://github.com/STIXProject/schemas/issues/218), [#217](https://github.com/STIXProject/schemas/issues/217)**
 
 ## Proposal
 
