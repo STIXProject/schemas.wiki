@@ -10,4 +10,4 @@ The proposed list of issues to include in STIX 1.2 is contained on the [mileston
 
 ## Feedback
 
-Feedback can be sent to the public [STIX discussion list](mailto:stix-discussion-list@lists.mitre.org) (make sure to [join](http://stix.mitre.org/community/registration.html) first) or sent to [stix@mitre.org](mailto:stix@mitre.org) (private to only the STIX team).
+Feedback can be sent to the public [STIX discussion list](mailto:stix-discussion-list@lists.mitre.org) (make sure to [join](http://stix.mitre.org/community/registration.html) first) or sent privately to the core STIX team at [stix@mitre.org](mailto:stix@mitre.org).
