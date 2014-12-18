@@ -1,6 +1,6 @@
 * **Status: Open**
 * **Closes: January 5, 2015**
-* **Issue: [#218](https://github.com/STIXProject/schemas/issues/218)
+* **Issue: [#218](https://github.com/STIXProject/schemas/issues/218)**
 
 ## Proposal
 
@@ -28,9 +28,13 @@ Although there are two entries of "Fraud Detection" this is schema-valid and doe
 
 [Diff](https://github.com/STIXProject/schemas/compare/issue_218)
 
+**Decision: Should this change be made in version 1.2?**
+
 ### Remove duplicate entry from AssetTypeVocab
 
 Additionally, [a minor change](https://github.com/STIXProject/schemas/issues/217) will remove spurious duplicates from the `AssetType` default vocabulary. This should not require client-side changes since the values were exact duplicates.
+
+**Decision: Should this change be made in version 1.2?**
 
 ## Feedback
 
