@@ -27,4 +27,4 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 
 ## Feedback
 
-Feedback can be sent to the [STIX discussion list](mailto:stix-discussion-list@lists.mitre.org) (make sure to [join](http://stix.mitre.org/community/registration.html) first), as a comment on the appropriate Github issue, or sent to [stix@mitre.org](mailto:stix@mitre.org) (private to only the STIX team).
+Feedback can be sent to the public [STIX discussion list](mailto:stix-discussion-list@lists.mitre.org) (make sure to [join](http://stix.mitre.org/community/registration.html) first), as a comment on the appropriate Github issue, or sent to [stix@mitre.org](mailto:stix@mitre.org) (private to only the STIX team).
