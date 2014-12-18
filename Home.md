@@ -6,6 +6,10 @@ The STIX documentation has been moved to our documentation site: http://stixproj
 
 Project information and background on STIX is available on the project homepage: http://stix.mitre.org
 
+## STIX Version 1.2
+
+STIX Version 1.2 is currently under development! Please see the [[Version 1.2 Release Planning]] page to stay up to date on current status and see the current list of open proposals.
+
 ## Feedback
 If you have any feedback on STIX:
 * [E-mail us](mailto:stix@mitre.org)
