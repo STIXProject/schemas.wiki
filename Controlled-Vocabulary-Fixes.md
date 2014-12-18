@@ -4,7 +4,7 @@
 ## Proposal
 
 
-In [this change](https://github.com/STIXProject/schemas/issues/217), we remove a spurious entry from the `Asset` default vocabulary. This should not require client-side changes since the values were exact duplicates.
+In [this change](https://github.com/STIXProject/schemas/issues/217), we remove a spurious duplicates from the `Asset` default vocabulary. This should not require client-side changes since the values were exact duplicates.
 
 Another [change](https://github.com/STIXProject/schemas/issues/218) will rename two `Detection` vocabulary entries to distinguish between them. This *may* require client-side changes if these entries were referenced strictly by name.
 
