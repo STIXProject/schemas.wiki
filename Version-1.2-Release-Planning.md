@@ -22,7 +22,7 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 |Open|[[Version 1.2 Scope]]|
 |Unpublished|Report Fields|
 |Unpublished|Report Relationships|
-|Unpublished|Controlled Vocabulary Fixes|
+|Unpublished|[[Controlled Vocabulary Fixes]]|
 |Unpublished|Version 1.2 Release Candidate|
 
 ## Feedback
