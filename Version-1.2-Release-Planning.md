@@ -1,6 +1,6 @@
 ## Overview
 
-STIX 1.2 will be a minor release of the STIX language designed to add the `Report` construct into the language as soon as possible. The anticipated release is late winter 2015.
+STIX 1.2 will be a minor release of the STIX language designed to add the `Report` construct into the language as soon as possible. The anticipated release is early spring 2015.
 
 * [Github Milestone](https://github.com/STIXProject/schemas/milestones/Version%201.2)
 * [Github Branch](https://github.com/STIXProject/schemas/tree/version_1.2)
