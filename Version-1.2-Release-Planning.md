@@ -20,9 +20,10 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 |Status|Proposal|
 |------|--------|
 |Open|[[Version 1.2 Scope]]|
-|Unpublished|Report Fields|
-|Unpublished|Report Relationships|
-|Unpublished|[[Controlled Vocabulary Fixes]]|
+|Open|[[Implement Report Object|Proposal: Implement Report Object]]|
+|Open|[[Reports Cannot Embed Content|Proposal: Reports Cannot Embed Content]]|
+|Open|[[Packages Cannot Contain Other Packages|Proposal: Packages Cannot Contain Other Packages]]
+|Open|[[Controlled Vocabulary Fixes]]|
 |Unpublished|Version 1.2 Release Candidate|
 
 ## Feedback
