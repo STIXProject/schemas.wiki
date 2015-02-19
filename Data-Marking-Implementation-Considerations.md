@@ -26,7 +26,7 @@ The following selector evaluation results should be expected when run against th
 <table class="tg">
   <tr>
     <th class="tg-031e">XPath Selector</th>
-    <th class="tg-031e">len(node-set())</th>
+    <th class="tg-031e"># Nodes</th>
     <th class="tg-031e">Returned Nodes</th>
   </tr>
   <tr>
