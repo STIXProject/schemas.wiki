@@ -11,18 +11,13 @@ The XPath data model specification defines [seven types of nodes](http://www.w3.
 The following selector evaluation results should be expected when run against the XML document.
 
 ```xml
-<Foo xmlns="http://example.com/foo">
-    <!-- This Foo instance is for demonstration purposes only! -->
-    <Bar id='Test' some="thing">Hi</Bar>
-    <Bar id='AnotherTest' encoding="utf-8"><![CDATA[TESTTEST]]></Bar>
-</Foo>
+1   <Foo xmlns="http://example.com/foo">
+2        <!-- This Foo instance is for demonstration purposes only! -->
+3        <Bar id='Test' some="thing">Hi</Bar>
+4        <Bar id='AnotherTest' encoding="utf-8"><![CDATA[TESTTEST]]></Bar>
+5   </Foo>
 ```
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-</style>
 <table class="tg">
   <tr>
     <th>XPath Selector</th>
@@ -34,26 +29,26 @@ The following selector evaluation results should be expected when run against th
     <td>10</td>
     <td>
         <ul>
-	    <li>Element: <code>Foo</code></li>
+	    <li>Element (1): <code>Foo</code></li>
 	    <li>Text: Whitespace before comment</li>
-	    <li>Comment: "This Foo instance..."</li>
+	    <li>Comment (2): "This Foo instance..."</li>
 	    <li>Text: Whitespace before <code>Bar</code>element</li>
-    	    <li>Element: <code>Bar</code></li>
-	    <li>Text: The "Hi" within <code>Bar</code></li>
+    	    <li>Element (3): <code>Bar</code></li>
+	    <li>Text (3): The "Hi" within <code>Bar</code></li>
 	    <li>Text: Whitespace before second <code>Bar</code></li>
-	    <li>Element: The second <code>Bar</code></li>
-	    <li>Text: The <code>cdata</code> text within <code>Bar</code></li>
+	    <li>Element (4): The second <code>Bar</code></li>
+	    <li>Text (4): The <code>cdata</code> text within <code>Bar</code></li>
 	    <li>Text: Whitespace (newline) before closing <code>&lt;/Foo&gt;</li>
         <ul>
     </td>
   </tr>
   <tr>
-    <td>//text()</td>
+    <td>//@*</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>//@*</td>
+    <td>//text()</td>
     <td></td>
     <td></td>
   </tr>
