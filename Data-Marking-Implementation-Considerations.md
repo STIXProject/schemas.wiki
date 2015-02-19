@@ -25,14 +25,14 @@ The following selector evaluation results should be expected when run against th
 </style>
 <table class="tg">
   <tr>
-    <th class="tg-031e">XPath Selector</th>
-    <th class="tg-031e"># Nodes</th>
-    <th class="tg-031e">Returned Nodes</th>
+    <th>XPath Selector</th>
+    <th># Nodes</th>
+    <th>Returned Nodes</th>
   </tr>
   <tr>
-    <td class="tg-031e">//node()</td>
-    <td class="tg-031e">10</td>
-    <td class="tg-031e">
+    <td>//node()</td>
+    <td>10</td>
+    <td>
         <ul>
 	    <li>Element: <code>Foo</code></li>
 	    <li>Text: Whitespace before comment</li>
@@ -48,33 +48,33 @@ The following selector evaluation results should be expected when run against th
     </td>
   </tr>
   <tr>
-    <td class="tg-031e">//text()</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td>//text()</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td class="tg-031e">//@*</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td>//@*</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td class="tg-031e">//comment()</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td>//comment()</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td class="tg-031e">//namespace::node()</td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td>//namespace::node()</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
-    <td class="tg-031e"></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
