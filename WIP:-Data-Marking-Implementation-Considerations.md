@@ -6,6 +6,24 @@ This wiki is intended to describe some of the considerations developers must mak
 # XPath: Defining Scope
 In its current form, the scope of markings is defined by the `Controlled_Structure` field which conveys said scope via an [`XPath`](http://www.w3.org/TR/xpath/) selector. XPaths can be used to address particular parts of an XML document through the definition and evaluation of a [location path](http://www.w3.org/TR/xpath/#location-paths) against a context node found within the XML document.
 
+## Example - Marking an Entire Document
+
+The `Controlled_Structure` used in this `STIX_Header` example uses `//node() | //@*` which means that the `Marking` applies to the entire document because the `//node() | //@*` selects every XML node in the document.
+
+```xml
+1    <stix:STIX_Header>
+2        <stix:Handling>
+3            <marking:Marking>
+4                <marking:Controlled_Structure>//node() | //@*</marking:Controlled_Structure>
+5                <marking:Marking_Structure xsi:type='simpleMarking:SimpleMarkingStructureType'>
+6                    <simpleMarking:Statement>Copyright 2014, Acme Inc.</simpleMarking:Statement>
+7                </marking:Marking_Structure>
+8            </marking:Marking>
+9         </stix:Handling>
+10    </stix:STIX_Header>
+```
+
+
 ## Node Types
 The XPath data model specification defines [seven types of nodes](http://www.w3.org/TR/xpath/#data-model) which can be addressed via an XPath location path.
 
