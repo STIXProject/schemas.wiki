@@ -4,7 +4,7 @@ In STIX, [data markings](http://stixproject.github.io/documentation/concepts/dat
 This wiki is intended to describe some of the considerations developers must make when designing a system which applies and evaluates STIX data markings.
 
 # XPath: Defining Scope
-In its current form, the scope of markings is defined by the `Controlled_Structure` field which conveys said scope via an `XPath`(http://www.w3.org/TR/xpath/) selector. XPaths can be used to address particular parts of an XML document through the definition and evaluation of a [location path](http://www.w3.org/TR/xpath/#location-paths) against a context node found within the XML document.
+In its current form, the scope of markings is defined by the `Controlled_Structure` field which conveys said scope via an [`XPath`](http://www.w3.org/TR/xpath/) selector. XPaths can be used to address particular parts of an XML document through the definition and evaluation of a [location path](http://www.w3.org/TR/xpath/#location-paths) against a context node found within the XML document.
 
 ## Node Types
 The XPath data model specification defines [seven types of nodes](http://www.w3.org/TR/xpath/#data-model) which can be addressed via an XPath location path.
