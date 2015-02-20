@@ -1,6 +1,8 @@
 # Introduction
 In STIX, [data markings](http://stixproject.github.io/documentation/concepts/data-markings) are used to mark specific pieces of information with some information. In many cases that information is handling instructions, classifications, or terms of use but in reality the data markings structure can be used to mark the data with anything. For example, data markings could be used to indicate that the STIX document is part of an exercise and is not actual production data.
 
+This wiki is intended to describe some of the considerations developers must make when designing a system which applies and evaluates STIX data markings.
+
 # XPath: Defining Scope
 In its current form, the scope of markings is defined by the `Controlled_Structure` field which conveys said scope via an `XPath`(http://www.w3.org/TR/xpath/) selector. XPaths can be used to address particular parts of an XML document through the definition and evaluation of a [location path](http://www.w3.org/TR/xpath/#location-paths) against a context node found within the XML document.
 
