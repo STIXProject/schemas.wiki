@@ -1,5 +1,5 @@
 * **Status: Open**
-* **Closes: January 9, 2015**
+* **Closes: TBD**
 * **Issue: [#223](https://github.com/STIXProject/schemas/issues/223)**
 
 Per previous conversations on the mailing list and in-person calls, the FS-ISAC [Report Object Proposal](https://github.com/STIXProject/schemas/wiki/FS-ISAC-Proposal:-Add-Report-Object-as-Minor-Release) has been accepted for version 1.2 of STIX. In order to present the big picture of whether or not to include the report construct at all certain decisions had to be made but the specifics of those decisions were not discussed by the community.
