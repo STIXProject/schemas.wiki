@@ -24,7 +24,8 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 |Open|[[Reports Cannot Embed Content|Proposal: Reports Cannot Embed Content]]|
 |Open|[[Packages Cannot Contain Other Packages|Proposal: Packages Cannot Contain Other Packages]]
 |Open|[[Controlled Vocabulary Fixes]]|
-|Unpublished|Versioning Vocabulary|
+|Open|[[Versioning Vocabulary|Proposal: Add default controlled vocabulary for versioning]]|
+|Open|[[Allow Multiple Descriptions|Proposal: Allow Multiple Descriptions]]|
 |Unpublished|Version 1.2 Release Candidate|
 
 ## Feedback
