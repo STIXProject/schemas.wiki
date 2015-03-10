@@ -1,5 +1,7 @@
 Discussion of the requirements, use cases, and design decisions around versioning.
 
+**Note: this is an area for discussion, not for ground truth. Please see the documentation on http://stixproject.github.io if you're looking for information on how things are done now. Otherwise, edit away.**
+
 ## Use Cases
 
 * Party A issues new content
