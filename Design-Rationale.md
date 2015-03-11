@@ -12,4 +12,4 @@
 - We use XML, because TODO
 
 ## Implementation
-- Rather than storing XML data in a persistent database, we suggest that developers parse STIX data and store it in their own optimized schema. Then the Python library may be used to export STIX content from their database on demand.
+- Rather than storing XML data in a persistent database, we suggest that developers parse STIX data and store it in their a database-specific manner. [Python scripts](https://github.com/STIXProject/python-stix) may be used to export STIX content from their database on demand.
