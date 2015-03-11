@@ -3,7 +3,7 @@
 [See this page for general implementation advice](https://stixproject.github.io/documentation/concepts/)
 
 ## Versioning
-[see page](STIXProject/schemas/wiki/Design:-Versioning)
+[see page](https://github.com/STIXProject/schemas/wiki/Design:-Versioning)
 
 ## Data Markings
 - We use a list of XPaths to mark specific elements, because of TODO
