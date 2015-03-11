@@ -3,8 +3,11 @@
 [See this page for general implementation advice](https://stixproject.github.io/documentation/concepts/)
 
 ## Flexibility
-- There are several ways to encode the same data
-- Implementations must handle a large set of possible input and [create well-formatted output](https://en.wikipedia.org/wiki/Robustness_principle)
+- There are multiple ways to encode the same data into STIX
+Solution: implementations should handle a the full range of potential input and [create well-formatted output](https://en.wikipedia.org/wiki/Robustness_principle)
+
+- STIX can be extended, meaning that incoming data may be in an unfamiliar format
+Solution: Users may communicate a Profile to negotiate the type of STIX format that they support and will produce
 
 ## Versioning
 [see page](https://github.com/STIXProject/schemas/wiki/Design:-Versioning)
