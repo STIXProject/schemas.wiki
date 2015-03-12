@@ -5,8 +5,8 @@
 
 ## Release Topics
 
-### Multiple Descriptions
-* There was a discussion about whether the approach was embedding STIX more down the path of Path markings
+### [Multiple Descriptions](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Allow-Multiple-Descriptions)
+* There was a discussion about whether the approach was digging STIX farther into the hole of XPath markings
   * Aharon and others are concerned that it creates a defined usage for marking under the major object level which hasn’t really been expressed yet.
   * Sean said that the use case has existed for awhile, we’re not creating it but rather addressing it.
   * XPath data markings are also not doable in JSON, what’s the solution there?
@@ -14,15 +14,15 @@
 * It was also suggested that language support would also be a use case for multiple descriptions. MITRE felt that this would be better addressed in a consolidated fashion in 2.0 and Pat agreed. Gary pointed out that it might even use the same “marking” approach as handling does now.
 * **Consensus**: For the description field itself, consensus seemed to be that we should add the field per the proposal and address both data markings more generally and language support in 2.0
 
-### Versioning
+### [Versioning](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Add-default-controlled-vocabulary-for-versioning)
 * There was a fairly length discussion on versioning. Most people feel that it needs to be re-considered in the 2.0 release, potentially with the CRUD concept that Pat has outlined.
 * Multiple people expressed that the simpler the vocabulary the better
 * Sean pointed out that the verbs in the current proposal were derived from previous discussions.
-* The general tone of the conversation by the end of the discussion seemed to lean towards having just “updates” and “deletes”.
+* **Consensus**: The general tone of the conversation by the end of the discussion seemed to lean towards having just “updates” and “deletes” but there's probably still more discussion to have.
 
 ### Report Object
-* There was no further discussion on the report object itself. Aharon agrees that there are use cases for nested packages (so long it’s clear that there’s no context suggested by that, it’s just a convenience) and so there's good consensus on that proposal.
-* There was a long discussion about embedding content within reports, unfortunately that discussion did not really move things in either direction
+* There was no further discussion on the report object itself. Aharon agrees that there are use cases for [nested packages](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Packages-Cannot-Contain-Other-Packages) so long it’s clear that there’s no context suggested by that, it’s just a convenience, and so there's good consensus on that proposal. We'll confirm on the mailing list and then close/reject the proposal to prohibit nested packages.
+* There was a long discussion about [embedding content within reports](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Reports-Cannot-Embed-Content), however it didn't seem to move things in either direction:
   * On the DISALLOW side
     * Fewer options are better than more options
     * We should be encouraging people to create good content (read: has IDs) and only allowing references does that
