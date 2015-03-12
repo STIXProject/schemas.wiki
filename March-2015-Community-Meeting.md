@@ -12,7 +12,7 @@
   * XPath data markings are also not doable in JSON, what’s the solution there?
     * Bret will explore potential solutions and present at the next community meeting
 * It was also suggested that language support would also be a use case for multiple descriptions. MITRE felt that this would be better addressed in a consolidated fashion in 2.0 and Pat agreed. Gary pointed out that it might even use the same “marking” approach as handling does now.
-* **Consensus**: For the description field itself, consensus seemed to be that we should add the field per the proposal and address both data markings more generally and language support in 2.0
+* **Consensus**: For the description field itself, consensus seemed to be that we should add the field per the proposal and address both data markings and language support more generally in 2.0.
 
 ### [Versioning](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Add-default-controlled-vocabulary-for-versioning)
 * There was a fairly length discussion on versioning. Most people feel that it needs to be re-considered in the 2.0 release, potentially with the CRUD concept that Pat has outlined.
@@ -21,7 +21,8 @@
 * **Consensus**: The general tone of the conversation by the end of the discussion seemed to lean towards having just “updates” and “deletes” but there's probably still more discussion to have.
 
 ### Report Object
-* There was no further discussion on the report object itself. Aharon agrees that there are use cases for [nested packages](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Packages-Cannot-Contain-Other-Packages) so long it’s clear that there’s no context suggested by that, it’s just a convenience, and so there's good consensus on that proposal. We'll confirm on the mailing list and then close/reject the proposal to prohibit nested packages.
+* There was no further discussion on the report object itself. Aharon agrees that there are use cases for [nested packages](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Packages-Cannot-Contain-Other-Packages) so long it’s clear that there’s no context suggested by that, it’s just a convenience, and so there's good consensus on that proposal. 
+  * **Consensus:** We'll confirm on the mailing list and if there are no objections close/reject the proposal to prohibit nested packages.
 * There was a long discussion about [embedding content within reports](https://github.com/STIXProject/schemas/wiki/Proposal%3A-Reports-Cannot-Embed-Content), however it didn't seem to move things in either direction:
   * On the DISALLOW side
     * Fewer options are better than more options
@@ -33,10 +34,11 @@
     * IDs are already strongly suggested
   * Aharon offered that he would strongly prefer to DISALLOW it but could live with either. He also suggested that we could ALLOW it but require IDs be included on all content within the Report.
     * MITRE team pointed out that that might be hard to validate.
+  * **Consensus**: Because we did not reach consensus on the call we'll post these notes to the mailing list and continue the conversation there.
 
 ## Specification & UML
 Desiree Beck and Rich Piazza from the MITRE STIX team went over an example of the representation-independent specification and UML model that are being developed.
-* They will be published to the Github “specifications” repository as they’re ready.
+* They will be published to the Github [specifications repository](https://github.com/STIXProject/specifications) as they’re ready.
 * At this point anything out there should be considered DRAFT.
 * Bret and Pat were both very happy to see them.
 
