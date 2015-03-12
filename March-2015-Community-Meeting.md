@@ -21,7 +21,7 @@
 * The general tone of the conversation by the end of the discussion seemed to lean towards having just “updates” and “deletes”.
 
 ### Report Object
-* There was no further discussion on the report object itself. Aharon agrees that there are use cases for nested packages (so long it’s clear that there’s no context suggested by that, it’s just a convenience).
+* There was no further discussion on the report object itself. Aharon agrees that there are use cases for nested packages (so long it’s clear that there’s no context suggested by that, it’s just a convenience) and so there's good consensus on that proposal.
 * There was a long discussion about embedding content within reports, unfortunately that discussion did not really move things in either direction
   * On the DISALLOW side
     * Fewer options are better than more options
