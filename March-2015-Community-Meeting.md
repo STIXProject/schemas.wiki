@@ -60,5 +60,6 @@ The STIX schemas issue tracker is used to track current and upcoming issues. [Li
 
 ### In-person Meetings
 * The team will be at RSA and will almost certainly be arranging some kind of meetup
+  * We'll be sure to announce that on the list when it happens. We'll also send out a news article with a listing of the talks that explicitly mention STIX/TAXII.
 * Bret and others suggested actual working sessions, including an offer to hold one at Georgetown.
   * The MITRE team could not commit to attending those.
