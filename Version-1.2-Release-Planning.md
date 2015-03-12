@@ -10,8 +10,6 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 |------------|-----------------|
 |**12/16/14**|Release Announced|
 |**12/18/14**|Initial Proposals Sent|
-|**1/2/15**|Close of comment period for release scope, finalize list of issues|
-|**1/14/15**|Close of comment period for all proposals, changeset finalized|
 |**4/17/15**|Release Candidate published|
 |**5/15/15**|Version 1.2 Released, including core tools and documentation|
 |**5/29/15**|All supporting tools are up-to-date with version 1.2|
