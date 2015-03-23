@@ -1,5 +1,5 @@
 * **Status: Accepted**
-* **Closes: January 2, 2015**
+* **Closed: March 23, 2015**
 
 The proposed list of issues to include in STIX 1.2 is contained on the [milestone page](https://github.com/STIXProject/schemas/issues?q=milestone%3A%22Version+1.2%22+). Once this proposal has been accepted that list will be finalized and only those issues will be addressed for STIX 1.2.
 
