@@ -1,5 +1,5 @@
-* **Status: Open**
-* **Closes: March 18, 2015**
+* **Status: Accepted/Modified**
+* **Closed: March 23, 2015**
 * **Issue: [#244](https://github.com/STIXProject/schemas/issues/244)**
 
 ## Background
@@ -30,6 +30,14 @@ This is an attempt to capture the core takeaways of the discussions that have oc
 |`Replaces`|The new content represents a modified form of the previous content where the previous content should be considered invalid and the new content should be used in its place.|UC3|
 |`Replaces - Corrects`|The new content represents a modified form of the previous content with corrections to errors in the existing information. The previous content should be considered invalid and the new content should be used in its place.|UC3i|
 |`Revokes`|The previous content is asserted to be invalid and should not be considered for operational purposes.|UC4|
+
+## Modification
+
+Based on community discussion this proposal was accepted with modifications: rather than six elements, it will include three:
+
+* Revokes
+* Updates - Corrects
+* Updates - Revises
 
 ## Feedback
 
