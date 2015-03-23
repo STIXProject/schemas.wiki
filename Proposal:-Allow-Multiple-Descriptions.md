@@ -1,5 +1,5 @@
-* **Status: Open**
-* **Closes: March 11, 2015**
+* **Status: Accepted**
+* **Closed: March 23, 2015**
 * **Issue: [#186](https://github.com/STIXProject/schemas/issues/186)**
 
 ## Background
