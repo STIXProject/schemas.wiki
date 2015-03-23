@@ -19,7 +19,7 @@ Solution: Users may communicate a Profile to negotiate the type of STIX format t
 * Apply markings to either a set of fields or a single field (a.k.a field level markings).
 * Markings need to be applied to structures that are not part of the stix language (i.e. MAEC, CybOX, CVRF, CIQ, etc.)
 * Apply multiple markings to a single field or structure. 
-* Different organizations have different marking schemes and the stix language should allow for other marking schemes to be applied.
+* Different organizations have different marking schemes and the stix language should allow for other these marking schemes to be modeled and applied.
 
 ## Language Choice
 - We use XML, because TODO
