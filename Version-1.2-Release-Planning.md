@@ -17,13 +17,13 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 ## Proposals
 |Status|Proposal|
 |------|--------|
-|Open|[[Version 1.2 Scope]]|
-|Open|[[Implement Report Object|Proposal: Implement Report Object]]|
-|Open|[[Reports Cannot Embed Content|Proposal: Reports Cannot Embed Content]]|
-|Open|[[Packages Cannot Contain Other Packages|Proposal: Packages Cannot Contain Other Packages]]
-|Open|[[Controlled Vocabulary Fixes]]|
-|Open|[[Versioning Vocabulary|Proposal: Add default controlled vocabulary for versioning]]|
-|Open|[[Allow Multiple Descriptions|Proposal: Allow Multiple Descriptions]]|
+|Closed|[[Version 1.2 Scope]]|
+|Accepted|[[Implement Report Object|Proposal: Implement Report Object]]|
+| Rejected |[[Reports Cannot Embed Content|Proposal: Reports Cannot Embed Content]]|
+|Rejected|[[Packages Cannot Contain Other Packages|Proposal: Packages Cannot Contain Other Packages]]
+|Accepted|[[Controlled Vocabulary Fixes]]|
+|Modified/Accepted|[[Versioning Vocabulary|Proposal: Add default controlled vocabulary for versioning]]|
+|Accepted|[[Allow Multiple Descriptions|Proposal: Allow Multiple Descriptions]]|
 |Unpublished|Version 1.2 Release Candidate|
 
 ## Feedback
