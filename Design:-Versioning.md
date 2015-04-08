@@ -57,6 +57,21 @@ Because of the CREATE action and the allowance for versioning anywhere in a cons
 * May be difficult to implement, as versioning can be applied anywhere rather than only in certain places.
 * May be awkward in multi-party sharing scenarios: what happens if you get an UPDATE or a DELETE for something you don't have created yet?
 
+### Do not solve in STIX
+
+Another potential solution is to not solve versioning in STIX. Systems could use a combination of existing mechanisms and/or custom APIs defined on a per-sharing organization basis. If a community-wide solution is necessary, that solution could be designed external to STIX and either reference or wrap STIX content in order to version it.
+
+#### Pros
+
+* Does not pollute the STIX data model with non-cyber threat concepts
+* Allows communities to implement different solutions to fit their needs (or no solution) rather than one-size-fits-all.
+* Does not have to be specific to STIX, solution could encompass MAEC, raw CybOX, and other languages.
+
+#### Cons
+
+* Lack of community consensus could create divergent solutions and decrease interoperability
+* Solutions external to STIX may not capture STIX-specific semantics
+
 ## Related Topics
 
 ### Effective Date
