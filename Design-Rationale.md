@@ -10,3 +10,18 @@
 
 ## Language Choice
 - We use XML, because TODO
+
+## CybOX Patterning
+- TODO
+
+## Indicator vs. Sightings vs. Observables vs. Incidents
+- TODO
+
+## xsi:type
+- TODO
+
+## Versioned Schemas
+- TODO
+
+## TTP Composition
+- TODO
