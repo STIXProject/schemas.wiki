@@ -8,8 +8,11 @@ Discussion of the requirements, use cases, and design decisions around versionin
 * Party A issues an update to existing content
 * Party A revokes content that they issued
 * Party B issues an update to content published by Party A (i.e. suggested revision)
+* Party B issues additional content on top of that published by Party A (i.e. suggested expansion)
 * Party B issues a revoke for content published by Party A (i.e. suggested revoke)
 * Party C confirms content has been revoked, purged, etc (i.e. confirmation. Note that no content is passed in this use case)
+* Party A asserts new relationships between content they've already published
+* Party B asserts new relationships between content published by Party A (and potentially other parties, including themselves).
 
 ## Current Implementation
 
