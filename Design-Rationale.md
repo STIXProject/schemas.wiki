@@ -36,10 +36,22 @@ Cons of current approach:
 * Fact that an observable is a pattern is denoted on a field basis rather than observable basis, meaning there can be conflicts (one field has a condition, another doesn't)
 * Many implementors neglect to add `@condition="Equals"` to their pattern observables that check for equality
 
+CybOX Issue [#352](https://github.com/CybOXProject/schemas/issues/352)
+
 ## Indicator vs. Sightings vs. Observables vs. Incidents
 
 Use cases for sightings are:
 * TODO
+
+Issue #306
+
+## Relationships: Embed vs. Reference
+
+The rationale for allowing both embedded and referenced relationships is:
+* Referencing relationships is required because many-to-many relationships are necessary, which is not possible with embedded.
+* Embedded relationships are nice because they allow people to use a simpler approach if they don't need the complexity of referencing relationships.
+
+It has been suggested that either embedded or referenced relationships be removed: #201. Note that if relationships become top-level constructs (per #291) this decision point is irrelevant.
 
 ## xsi:type
 
@@ -51,6 +63,8 @@ The rationale behind using `xsi:type` ([http://stixproject.github.io/documentati
 
 In retrospect, a negative of this is that it's difficult to understand and implement if you're working with the XML directly in code or even manually (i.e. not via bindings and APIs).
 
+Issue #311
+
 ## TTP Composition
 * TODO: Explain how and why malware, attack patterns, infrastructure, etc. are all *types* of TTPs
 
@@ -59,3 +73,11 @@ In retrospect, a negative of this is that it's difficult to understand and imple
 Schemas were versioned separately in order to denote how they evolved over time and with the intention that with each release some schemas would change and others would not. It would also allow for out-of-release releases of component schemas.
 
 In retrospect, a negative of this is that it can be confusing. The `@version` attribute on components in particular has led to confusion many times. We've also not seen many cases where a document consists of schemas from more than one STIX release (and in any case they would likely not be compatible with each other due to changes in STIX Common).
+
+Issue #312
+
+## QName IDs
+
+The primary use case that led to QName IDs was the ability to have a namespace for the IDs. This helps to prevent ID collisions (in particular if a tool is not using GUIDs) and indicates which producer created the construct.
+
+It has been suggested that STIX move to URI-based IDs. This is more in line with the W3C specification on [using QNames as IDs](http://www.w3.org/2001/tag/doc/qnameids-2004-03-17) but the approach would need to ensure unique IDs and indicate which producer created the content (assuming that is still a requirement).
