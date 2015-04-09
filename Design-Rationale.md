@@ -1,6 +1,6 @@
 # Design Choices
 
-[See this page for general implementation advice](https://stixproject.github.io/documentation/concepts/)
+[See this page for general implementation advice](https://stixproject.github.io/documentation/concepts/)  on how STIX currently should be used. This wiki page is intended to track why things are the way that they are, not how to use them.
 
 ## Versioning
 [[Design:-Versioning]]
