@@ -51,7 +51,7 @@ The rationale for allowing both embedded and referenced relationships is:
 * Referencing relationships is required because many-to-many relationships are necessary, which is not possible with embedded.
 * Embedded relationships are nice because they allow people to use a simpler approach if they don't need the complexity of referencing relationships.
 
-It has been suggested that either embedded or referenced relationships be removed: #201. Note that if relationships become top-level constructs (per #291) this decision point is irrelevant.
+It has been suggested that either embedded or referenced relationships be removed: [#201](https://github.com/STIXProject/issues/201). Note that if relationships become top-level constructs (per [#291](https://github.com/STIXProject/issues/291)) this decision point is irrelevant.
 
 ## xsi:type
 
