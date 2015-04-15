@@ -83,3 +83,6 @@ The primary use case that led to QName IDs was the ability to have a namespace f
 It has been suggested that STIX move to URI-based IDs. This is more in line with the W3C specification on [using QNames as IDs](http://www.w3.org/2001/tag/doc/qnameids-2004-03-17) but the approach would need to ensure unique IDs and indicate which producer created the content (assuming that is still a requirement).
 
 Issue [#301](https://github.com/STIXProject/issues/301)
+
+## Indicator Sharing
+[[Indicator-Sharing]]
