@@ -20,5 +20,18 @@ Please note that this section is on Indicator _Sharing_, not the Indicator const
 1. Member org sites the indicator (Note - what's the requirement behind this use case?)
 1. The Sharing organization sends an update to a previously published indicator.
 
+## Member, Brokers, and Federation
+This section makes an attempt at defining roles for information sharing.
+
+* **Member** - A Member is an organization that participates in an information sharing group.
+* **Broker** - A Broker is an organization that facilitates information exchange in an information sharing group.
+* **Information sharing group** - A group of Members and a Broker that exchange threat information.
+* **Federation** - Federation is the exchange of information across brokers.
+
+Note that any one organization might be a member of multiple information sharing groups. A single organization might have a role as both a Member and a Broker.
+
+Pictures:
+(TBD)
+
 ## Other discussion
 Are there any missing use cases?
