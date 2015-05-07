@@ -31,7 +31,13 @@ This section makes an attempt at defining roles for information sharing.
 Note that any one organization might be a member of multiple information sharing groups. A single organization might have a role as both a Member and a Broker.
 
 Pictures:
-(TBD)
+Member Broker Federation: 
+![Member Broker Sequence](https://github.com/STIXProject/stixproject.github.io/blob/master/images/member-broker-federation-sequence.png)
+[PlantUML Source](https://github.com/STIXProject/stixproject.github.io/blob/master/images/member-broker-federation-sequence.txt)
+
+![Member Broker Federation Architecture](https://github.com/STIXProject/stixproject.github.io/blob/master/images/member-broker-federation.png)
+[PlantUML Source](https://github.com/STIXProject/stixproject.github.io/blob/master/images/member-broker-federation.txt)
+
 
 ## Other discussion
 Are there any missing use cases?
