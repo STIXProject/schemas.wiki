@@ -24,7 +24,7 @@ STIX 1.2 will be a minor release of the STIX language designed to add the `Repor
 |Accepted|[[Controlled Vocabulary Fixes]]|
 |Modified/Accepted|[[Versioning Vocabulary|Proposal: Add default controlled vocabulary for versioning]]|
 |Accepted|[[Allow Multiple Descriptions|Proposal: Allow Multiple Descriptions]]|
-|Unpublished|Version 1.2 Release Candidate|
+|Closed|Version 1.2 Release Candidate|
 
 ## Feedback
 
