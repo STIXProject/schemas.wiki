@@ -1,6 +1,6 @@
 Discussion of the requirements, use cases, and design decisions around data markings.
 
-**Note: this is an area for discussion, not for ground truth. Please see the documentation on http://stixproject.github.io if you're looking for information on how things are done now. Otherwise, edit away.**
+**Note: this is an area for discussion, pull requests appreciated. See [documentation] (http://stixproject.github.io) if you're looking for information on current usage. **
 
 ## Use Cases
 
@@ -34,11 +34,9 @@ Information about the current implementation is on the [documentation site](http
 * Multiple locations that markings can be placed can lead to ambiguity (potentially unnecessary duplication)
 * Only works in XML, meaning that even if XML is the only serialization format it can be hard to apply them in code object models (Python, Java, etc.)
 
-## Proposed Implementations
+## Proposed Implementations of Inline Markings
+[As proposed by the community](https://github.com/STIXProject/schemas/issues/231)
 
-### Inline Markings
-
-Per Bret Jordan in #231:
 ```xml
 <stix:indicator>
   <marking xsi:type=“tlp:TLPMarkingStructureType"tlp:color="GREEN”/>
