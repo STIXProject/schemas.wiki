@@ -22,7 +22,7 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 
 #### Discussion
 
-**Wunder**: Is this actually a requirement? I could imagine not having an automated validation capability and leaving it to the tools to validate what comes in. That said, as a way to encode the format rules it would certainly be desirable, so IMO it should be moved to SHOULD.
+**Wunder**: It's probably heretical to say this, but is it actually a requirement? I could imagine not having a standard validation capability and leaving it to the tools to make a best effort. That said, as a way to encode the format rules it would certainly be desirable, so given that IMO this item should be a SHOULD, not a MUST.
 
 ### 3. Speed and Scalability (MUST)
 
@@ -102,7 +102,7 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 
 #### Discussion
 
-Wunder: If you were to ask me the format that I prefer to use personally it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
+**Wunder**: IMO it would be nice to see some examples of equivalent constructs in XML and JSON (and XML Schema and JSON schema). I think Intelworks or someone else had converted some of STIX 1.2 over, can we link to that as an example? Did it have JSON schema?
 
 ### Binary Format
 
@@ -121,4 +121,8 @@ Wunder: If you were to ask me the format that I prefer to use personally it woul
 
 #### Discussion
 
-Wunder: I find binary protocols more compelling as alternative bindings than as an MTI binding. I think using a binary protocol is unnecessary for a lot of CTI traffic and would be a barrier to adoption because developers aren't as familiar with it.
+**Wunder**: I find binary protocols more compelling as alternative bindings than as an MTI binding. I think using a binary protocol is unnecessary for a lot of CTI traffic and would be a barrier to adoption because developers aren't as familiar with it.
+
+## Conclusions
+
+**Wunder**: If you were to ask me the format that I prefer to use personally knowing what I know now it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
