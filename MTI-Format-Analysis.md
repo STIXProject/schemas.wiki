@@ -22,7 +22,7 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 
 #### Discussion
 
-Wunder: Is this actually a requirement? I could imagine not having an automated validation capability and leaving it to the tools to validate what comes in. That said, as a way to encode the format rules it would certainly be desirable.
+**Wunder**: Is this actually a requirement? I could imagine not having an automated validation capability and leaving it to the tools to validate what comes in. That said, as a way to encode the format rules it would certainly be desirable, so IMO it should be moved to SHOULD.
 
 ### 3. Speed and Scalability (MUST)
 
@@ -30,7 +30,7 @@ The MTI format MUST be scalable to the level identified by the TC.
 
 #### Discussion
 
-Wunder: what level do we care about here?
+**Wunder**: We need to define what level of scale we care about supporting in the MTI specification, but I haven't seen any numbers other than what TAXII put together.
 
 ### 4. Human-Readability (SHOULD)
 
@@ -38,15 +38,15 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 
 #### Discussion
 
-Wunder: IMO this is a nice-to-have but not a requirement, mainly because it makes it so much easier to debug (not for usage outside of tools).
+**Wunder**: IMO this is a nice-to-have but not a requirement. Human readable formats are much easier to debug, but IMO usage of the binding outside of tools is not something we should aim for.
 
 ### 5. Query Capability (SHOULD)
 
-The MTI format SHOULD support some kind of standard query capability (e.g. XPath).
+The MTI format SHOULD support some kind of standard document query capability (e.g. XPath).
 
 #### Discussion
 
-Wunder: I'm not sure whether this is actually a requirement or even a nice-to-have? Currently the only place it's used is in profiles and in data markings, two of the most complicated parts of STIX/CybOX.
+**Wunder**: I'm not sure whether this is actually a requirement or even a nice-to-have? Currently the only place it's used is in profiles and in data markings, two of the most complicated parts of STIX/CybOX. Maybe this is one of those things we should toss aside for simplicity's sake?
 
 ### 6. Extension Capability (SHOULD)
 
@@ -54,7 +54,7 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 
 #### Discussion
 
-Wunder: I'm not sure whether this is actually a requirement or even a nice-to-have? Currently the only place it's used is in profiles and in data markings, two of the most complicated parts of STIX/CybOX.
+**Wunder**: I don't know whether any formats wouldn't support this, but it's worth explicitly listing it if we expect the high-level model to leverage this capability.
 
 ### 7. Backwards-Compatibility (MAY)
 
@@ -62,13 +62,11 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 
 #### Discussion
 
-Wunder: Since the previous versions were XML, this is a (small) argument for XML.
+**Wunder**: Since the previous versions were XML, this is an argument for XML. Continuity is a good thing.
 
 ## Format Analysis
 
 ### XML
-
-XML is the same format that historic versions of STIX, TAXII, and CybOX support.
 
 **PRO**  
 * Strong cross-language support
@@ -78,13 +76,13 @@ XML is the same format that historic versions of STIX, TAXII, and CybOX support.
 * More natural to work with for many developers (enterprise, government)
 
 **CON**
-* Large size (unless you use [EXI](http://www.w3.org/XML/EXI/), which is not human-readable)
+* Large size (unless you use [EXI](http://www.w3.org/XML/EXI/), which is not human-readable and has much worse tool/language support)
 * Powerful schema allows for complicated schema (elements vs. attributes, namespaces, xsi:type, etc.)
 * Somewhat difficult to work with in its raw form
 
 #### Discussion
 
-Wunder: One option we should consider is greatly simplifying the set of XML Schema constructs we actually use. For example, we could consider developing a binding to XML that only uses elements (no attributes), does not use namespaces, does not use `xsi:type`, etc. This would greatly simplify the XML that we use while maintaining the ability to use XML's great tool support and providing (some) backwards compatibility (though most everything would need to be rewritten, at least it's the same base technology).
+Wunder: One option we should consider is greatly simplifying the set of XML Schema constructs we actually use. For example, we could consider developing a binding to XML that only uses elements (no attributes), doesn't use namespaces, doesn't use `xsi:type`, etc. This would greatly simplify the XML that we use while maintaining the ability to use XML's great tool support and providing (some) backwards compatibility (though most everything would need to be rewritten, at least it's the same base technology).
 
 ### JSON
 
@@ -104,7 +102,7 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 
 #### Discussion
 
-Wunder: This is my preferred format due to its combination of simplicity, natural language support (better than XML IMO), schema support, and human readability (for debugging).
+Wunder: If you were to ask me the format that I prefer to use personally it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
 
 ### Binary Format
 
