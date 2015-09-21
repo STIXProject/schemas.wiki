@@ -6,7 +6,7 @@ This page captures a trade-off analysis for the CTI TC's consensus MTI format wh
 * Additionally, one and only one binding specification to a serialization format will be identified and standardized as "mandatory to implement"
 * Zero or more alternative specifications could be identified and standardized as alternative bindings if there is sufficient interest
 
-## Requirements
+## Evaluation Criteria
 
 ### 1. Language Support (MUST)
 
