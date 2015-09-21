@@ -134,7 +134,7 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 
 **CON**
 * JSON Schema is not standard and therefore tool support may be inconsistent **Jordan**: It is currently in Draft 4 at IETF
-* Would require tech stack refresh from legacy STIX/CybOX/TAXII XML
+* Would require tech stack refresh from legacy STIX/CybOX/TAXII XML **Jordan**: This will need to be done anyway as the STIX 2.0 and TAXII 2.0 will be so different. 
 * Not as compressed as binary format
 
 #### Discussion
