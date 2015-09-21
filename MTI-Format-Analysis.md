@@ -11,6 +11,7 @@ This page captures a trade-off analysis for the CTI TC's consensus MTI format wh
 ### 1. Language Support (MUST)
 
 The MTI format MUST be supported across a wide variety of languages, minimally Python, Java, and C#. The more the better, though.
+
 **Jordan**: Must have languages also include C, C++, PHP, Go, Ruby, Perl. Nice to have list is a lot larger. 
 
 
