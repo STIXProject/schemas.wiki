@@ -11,6 +11,8 @@ This page captures a trade-off analysis for the CTI TC's consensus MTI format wh
 ### 1. Language Support (MUST)
 
 The MTI format MUST be supported across a wide variety of languages, minimally Python, Java, and C#. The more the better, though.
+**Jordan**: Must have languages also include C, C++, PHP, Go, Ruby, Perl. Nice to have list is a lot larger. 
+
 
 #### Discussion
 
@@ -26,6 +28,8 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 
 **Barnum**: This seems like a pretty important criteria if we are striving for verifiable interoperability.
 
+**Jordan**: I am not sure this is really a requirement.  And some serialization libraries handle extra or missing data better than others.  XML and JSON both have schema validation, and I believe binary solutions do as well. So regardless, we should be covered here. 
+
 ### 3. Speed and Scalability (MUST)
 
 The MTI format MUST be scalable to the level identified by the TC.
@@ -35,6 +39,8 @@ The MTI format MUST be scalable to the level identified by the TC.
 **Wunder**: We need to define what level of scale we care about supporting in the MTI specification, but I haven't seen any numbers other than what TAXII put together.
 
 **Barnum**: I would argue that this factor is completely use case dependent. Different use cases would have different requirements for speed and scalability. For choosing an MTI, I think the key question for this factor would be determining the threshold (from a speed and scalability perspective) for use cases that an MTI would support and which ones would need alternative forms to support.
+
+**Jordan**: If we are successful, then we are going to have an enormous amount of STIX data flowing around. While some use cases may only deal with a small number of items a day, those are not the use-cases we need to be concerned with as it is easy for them to deal with bloat. I am thinking that people need to plan for the processing, serialization and transmission of 50,000 STIX objects a day at the low end, and 10,000,000 a day on the high end.  This metric is based on a standard 20,000 FTE company where every device in the network can consume, produce, or enrich STIX data.  
 
 ### 4. Human-Readability (SHOULD)
 
@@ -46,6 +52,8 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 
 **Barnum**: Aligned to but not exactly the same as "human readability" is the potential advantage of a structured text-based format to support very simple transformations and filtering (e.g. markings-based tear lines) of content. Maybe this is a separate factor but seems heavily related here so I did not create a new factor.
 
+**Jordan**: I agree with Wunder, this is a nice to have. At the end of the day, it will be hundreds of applications that consume and process the STIX data and make it pretty for the end user. Even in the debugging use case the documents can be so large that it is painful to even make sense of them.  I think we would really need to create command line tools that make sense of the data for debugging.  
+
 ### 5. Query Capability (SHOULD)
 
 The MTI format SHOULD support some kind of standard document query capability (e.g. XPath).
@@ -55,6 +63,8 @@ The MTI format SHOULD support some kind of standard document query capability (e
 **Wunder**: I'm not sure whether this is actually a requirement or even a nice-to-have? Currently the only place it's used is in profiles and in data markings, two of the most complicated parts of STIX/CybOX. Maybe this is one of those things we should toss aside for simplicity's sake?
 
 **Barnum**: I think this should stay here as a SHOULD. The whole point of the STIX language and any serialization format is to support the real world CTI use cases. The need to query STIX content is a key part of the real-world use cases not an artificial requirement added by the language itself. As such I don't think the factor can be discarded for simplicity's sake.
+
+**Jordan**: I am okay with Query, as long as it is implementable.  I would argue that what we have today is not, and we might as well not even have it.  I am thinking that this might be a pending item for a 2.1 or 2.2 version of STIX.
 
 ### 6. Extension Capability (SHOULD)
 
@@ -66,6 +76,8 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 
 **Barnum**: I would assert that this should be a MUST rather than a SHOULD.
 
+**Jordan**: I think everything should support this. But it is good to call it out.  
+
 ### 7. Backwards-Compatibility (MAY)
 
 The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX, and TAXII. This would allow for easier upgrade paths.
@@ -73,6 +85,8 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 #### Discussion
 
 **Wunder**: Since the previous versions were XML, this is an argument for XML. Continuity is a good thing.
+
+**Jordan**: I think STIX 2.0 is going to be a big enough change that people will need to refactor and rewrite code.  So this is not really a requirement at this point. STIX 1.x was about getting our feet wet and figuring out what we did not know or what we did wrong.  
 
 ## Format Analysis
 
@@ -84,16 +98,26 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 * Strong ecosystem of supporting standards/capabilities (e.g. XSLT, XPATH, XPOINTER, XQUERY)
 * Strong/powerful schema validation language(s)
 * Human-readable
-* More natural to work with for many developers (enterprise, government)
+* More natural to work with for many developers (enterprise, government) **Jordan**: I think this is wrong.
 
 **CON**
 * Large size (unless you use [EXI](http://www.w3.org/XML/EXI/), which is not human-readable and has much worse tool/language support)
 * Powerful schema allows for complicated schema (elements vs. attributes, namespaces, xsi:type, etc.)
 * Somewhat difficult to work with in its raw form
+* Not very friendly for opensource, web application, and APP developers.  
+* XSI types and optionality
+* XML types do not map well to struct and types in programming languages
+* XML serialization can be very slow relative to other options
+* Can be overly complex and hard to use and understand
+* Most API in use today, do not use XML
+* Namespaces
+
 
 #### Discussion
 
 Wunder: One option we should consider is greatly simplifying the set of XML Schema constructs we actually use. For example, we could consider developing a binding to XML that only uses elements (no attributes), doesn't use namespaces, doesn't use `xsi:type`, etc. This would greatly simplify the XML that we use while maintaining the ability to use XML's great tool support and providing (some) backwards compatibility (though most everything would need to be rewritten, at least it's the same base technology).
+
+**Jordan**: Everything is going to need to be rewritten anyway.  But doing as Wunder as called out, would make it easier to use for sure.  If XML is chosen, then I would argue we MUST do the things Wunder calls out.
 
 ### JSON
 
@@ -105,15 +129,21 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 * Simpler to work with than XML or many other formats (maps easier to many programming language constructs)
 * More natural to work with for many developers (web developers, startups, etc)
 * Less verbose than XML
+* Easy to understand
+* Requires some level of simplification, similar to what Wunder called out for what would be good for XML.
+* Opensource, web application, and APP developers prefer this method.  This will eliminate an entry barrier we have today.
+* Groups like Soltra and others will no longer need to transcode STIX as soon as they get it to JSON, as it will be just JSON.  Soltra and others store all of their STIX data today in JSON on the backend. 
 
 **CON**
-* JSON Schema is not standard and therefore tool support may be inconsistent
+* JSON Schema is not standard and therefore tool support may be inconsistent **Jordan**: It is currently in Draft 4 at IETF
 * Would require tech stack refresh from legacy STIX/CybOX/TAXII XML
 * Not as compressed as binary format
 
 #### Discussion
 
 **Wunder**: IMO it would be nice to see some examples of equivalent constructs in XML and JSON (and XML Schema and JSON schema). I think Intelworks or someone else had converted some of STIX 1.2 over, can we link to that as an example? Did it have JSON schema?
+
+**Jordan**: IMO, JSON is the best option between XML and Binary.  It is also a solution that will give us the ability to recruit lots of developers to write tools.  Further, everything I hear, JSON is a lot easier to work with, especially in web applications.
 
 ### Binary Format
 
@@ -124,16 +154,24 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 * Varying tool support
 * Most have strong validation of message types
 * Much smaller and faster than XML or JSON (citation needed)
+* A better solution for large data sets.
 
 **CON**
 * Not as natural for developers to work with
 * Somewhat of a holy war between different formats
 * Not human readable
+* Support for various programming languages depends on the binary format chosen.  
+* Can be complex to understand and use in code.
 
 #### Discussion
 
 **Wunder**: I find binary protocols more compelling as alternative bindings than as an MTI binding. I think using a binary protocol is unnecessary for a lot of CTI traffic and would be a barrier to adoption because developers aren't as familiar with it.
 
+**Jordan**: I agree with Wunder here.
+
 ## Conclusions
 
 **Wunder**: If you were to ask me the format that I prefer to use personally knowing what I know now it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
+
+**Jordan**: From what I have heard from the developers and I have talked to, there is nearly unanimous desire for JSON.  I also believe JSON is easier to work with and it would be my choice.  If we were to chose XML, we would need to drastically clean it up and make it more JSON like.  Further, most groups us JSON on the backend to store their STIX data, so we should just give it to them in the format they are using on the backend. 
+
