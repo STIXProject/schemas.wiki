@@ -24,6 +24,8 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 
 **Wunder**: It's probably heretical to say this, but is it actually a requirement? I could imagine not having a standard validation capability and leaving it to the tools to make a best effort. That said, as a way to encode the format rules it would certainly be desirable, so given that IMO this item should be a SHOULD, not a MUST.
 
+**Barnum**: This seems like a pretty important criteria if we are striving for verifiable interoperability.
+
 ### 3. Speed and Scalability (MUST)
 
 The MTI format MUST be scalable to the level identified by the TC.
@@ -31,6 +33,8 @@ The MTI format MUST be scalable to the level identified by the TC.
 #### Discussion
 
 **Wunder**: We need to define what level of scale we care about supporting in the MTI specification, but I haven't seen any numbers other than what TAXII put together.
+
+**Barnum**: I would argue that this factor is completely use case dependent. Different use cases would have different requirements for speed and scalability. For choosing an MTI, I think the key question for this factor would be determining the threshold (from a speed and scalability perspective) for use cases that an MTI would support and which ones would need alternative forms to support.
 
 ### 4. Human-Readability (SHOULD)
 
@@ -40,6 +44,8 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 
 **Wunder**: IMO this is a nice-to-have but not a requirement. Human readable formats are much easier to debug, but IMO usage of the binding outside of tools is not something we should aim for.
 
+**Barnum**: Aligned to but not exactly the same as "human readability" is the potential advantage of a structured text-based format to support very simple transformations and filtering (e.g. markings-based tear lines) of content. Maybe this is a separate factor but seems heavily related here so I did not create a new factor.
+
 ### 5. Query Capability (SHOULD)
 
 The MTI format SHOULD support some kind of standard document query capability (e.g. XPath).
@@ -48,6 +54,8 @@ The MTI format SHOULD support some kind of standard document query capability (e
 
 **Wunder**: I'm not sure whether this is actually a requirement or even a nice-to-have? Currently the only place it's used is in profiles and in data markings, two of the most complicated parts of STIX/CybOX. Maybe this is one of those things we should toss aside for simplicity's sake?
 
+**Barnum**: I think this should stay here as a SHOULD. The whole point of the STIX language and any serialization format is to support the real world CTI use cases. The need to query STIX content is a key part of the real-world use cases not an artificial requirement added by the language itself. As such I don't think the factor can be discarded for simplicity's sake.
+
 ### 6. Extension Capability (SHOULD)
 
 The MTI format SHOULD support replaceable types (i.e. extensions). For example, the test mechanism construct would need to support Snort, YARA, OpenIOC, etc.
@@ -55,6 +63,8 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 #### Discussion
 
 **Wunder**: I don't know whether any formats wouldn't support this, but it's worth explicitly listing it if we expect the high-level model to leverage this capability.
+
+**Barnum**: I would assert that this should be a MUST rather than a SHOULD.
 
 ### 7. Backwards-Compatibility (MAY)
 
@@ -71,6 +81,7 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 **PRO**  
 * Strong cross-language support
 * Strong tooling support (e.g. JAXB)
+* Strong ecosystem of supporting standards/capabilities (e.g. XSLT, XPATH, XPOINTER, XQUERY)
 * Strong/powerful schema validation language(s)
 * Human-readable
 * More natural to work with for many developers (enterprise, government)
