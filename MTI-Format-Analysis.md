@@ -40,6 +40,8 @@ The MTI format MUST be scalable to the level identified by the TC.
 
 **Jordan**: If we are successful, then we are going to have an enormous amount of STIX data flowing around. While some use cases may only deal with a small number of items a day, those are not the use-cases we need to be concerned with as it is easy for them to deal with bloat. I am thinking that people need to plan for the processing, serialization and transmission of 50,000 STIX objects a day at the low end, and 10,000,000 a day on the high end.  This metric is based on a standard 20,000 FTE company where every device in the network can consume, produce, or enrich STIX data.  
 
+**MacDonald**: I know of an organization that has TBs of threat information they are able to share daily, but they have no efficient way of sharing that using STIX/TAXII. It just won't cope at present. We need to concentrate on minimizing the bandwidth usage across the network as much as possible, as businesses won't want to be spending money on their WAN links just to get threat information. They would much rather spend their money on things that make money. 
+
 ### 4. Human-Readability (SHOULD)
 
 The MTI format SHOULD be a human-readable text format. This allows for easy debugging and usage of the format outside of tools when necessary.
@@ -51,6 +53,8 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 **Barnum**: Aligned to but not exactly the same as "human readability" is the potential advantage of a structured text-based format to support very simple transformations and filtering (e.g. markings-based tear lines) of content. Maybe this is a separate factor but seems heavily related here so I did not create a new factor.
 
 **Jordan**: I agree with Wunder, this is a nice to have. At the end of the day, it will be hundreds of applications that consume and process the STIX data and make it pretty for the end user. Even in the debugging use case the documents can be so large that it is painful to even make sense of them.  I think we would really need to create command line tools that make sense of the data for debugging.  
+
+**MacDonald**: I agree with Jordan and Wunder. If we have debugging and testing applications that make it easy to interact with the protocol, then there is no need to have the protocol itself human readable. We just need better tools. Who likes reading raw XML anyway?
 
 ### 5. Query Capability (SHOULD)
 
@@ -64,6 +68,13 @@ The MTI format SHOULD support some kind of standard document query capability (e
 
 **Jordan**: I am okay with Query, as long as it is implementable.  I would argue that what we have today is not, and we might as well not even have it.  I am thinking that this might be a pending item for a 2.1 or 2.2 version of STIX.
 
+**MacDonald**: Querying should be part of the embedded protocols that TAXII transports. TAXII and STIX should operate in a similar principle as TCP/IP. TAXII should only transport from one end to the other, and STIX should contain and understand the Threat Information and support query and response. Each embedded protocol should have the ability to query and respond if it makes sense for that protocol. Keeping this separation of purpose has multiple benefits:
+* TAXII is simpler to implement
+* TAXII doesn't need to be updated when a new embedded protocol is added or changed
+* Each embedded protocol can choose if it needs the ability to query and respond.
+* * It makes TAXII loosely coupled, and highly cohesive - making it easier to create, maintain and enhance for the future
+
+
 ### 6. Extension Capability (SHOULD)
 
 The MTI format SHOULD support replaceable types (i.e. extensions). For example, the test mechanism construct would need to support Snort, YARA, OpenIOC, etc.
@@ -76,6 +87,8 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 
 **Jordan**: I think everything should support this. But it is good to call it out.  
 
+**MacDonald**: This is a problem for STIX, not TAXII. As I've said before, there should be loose coupling between STIX and TAXII, in the same way that there is between TCP/IP. There is a reason that TCP/IP has worked for decades, and a reason that IP can be used with UDP, ICMP, IGMP, etc... We should reflect those same principles in the development of TAXII/STIX.
+
 ### 7. Backwards-Compatibility (MAY)
 
 The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX, and TAXII. This would allow for easier upgrade paths.
@@ -85,6 +98,8 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 **Wunder**: Since the previous versions were XML, this is an argument for XML. Continuity is a good thing.
 
 **Jordan**: I think STIX 2.0 is going to be a big enough change that people will need to refactor and rewrite code.  So this is not really a requirement at this point. STIX 1.x was about getting our feet wet and figuring out what we did not know or what we did wrong.  
+
+** MacDonald **: STIX v2.0 should be a change. Large amounts of code will need change to support the new standard, so I'm not sure that backwards compatibility is key. We already need to run multiple python-stix libraries in order to generate multiple versions of STIX, so making the same requirement for STIX v2.0 doesn't concern me.
 
 ## Format Analysis
 
@@ -117,6 +132,12 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 
 **Jordan**: Everything is going to need to be rewritten anyway.  But doing as Wunder as called out, would make it easier to use for sure.  If XML is chosen, then I would argue we MUST do the things Wunder calls out.
 
+**MacDonald**: I believe that the two most important things for TAXII are:
+* smallest size possible
+* ability to carry any protocol within it to maintain upper level protocol flexibility
+I am not a fan of XML as it is too verbose.
+
+
 ### JSON
 
 **PRO**  
@@ -143,16 +164,25 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 
 **Jordan**: IMO, JSON is the best option between XML and Binary.  It is also a solution that will give us the ability to recruit lots of developers to write tools.  Further, everything I hear, JSON is a lot easier to work with, especially in web applications.
 
+**MacDonald**: I am not convinced that JSON is the answer, as binary protocols will have smaller bandwidth requirements, but I am also aware of the difficulty in developing using binary protocols and the lack of libraries on all end devices. So JSON may be a good 'halfway house' on the road to binary protocols. A valid scenario may be the use of JSON in most environments(e.g. client to endpoint), but the use of binary in high bandwidth situations (e.g. sharing between Google, Facebook and Microsoft)
+
 ### Binary Format
 
 **Wunder: Please break apart into thrift, protobuf, etc. if you have the expertise. I don't**
 
+**Options:**
+* cap'n proto
+* thrift
+* avro
+* protobuf
+
+
 **PRO**  
+* Much smaller and faster than XML or JSON (citation needed)
+* A better solution for large data sets.
 * Varying cross-language support
 * Varying tool support
 * Most have strong validation of message types
-* Much smaller and faster than XML or JSON (citation needed)
-* A better solution for large data sets.
 
 **CON**
 * Not as natural for developers to work with
@@ -160,6 +190,7 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 * Not human readable
 * Support for various programming languages depends on the binary format chosen.  
 * Can be complex to understand and use in code.
+* Binary protocols performance is dependent on data ingested. Need to test to find the best solution for the type of data we need.
 
 #### Discussion
 
