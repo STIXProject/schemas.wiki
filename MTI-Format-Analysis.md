@@ -198,8 +198,12 @@ I am not a fan of XML as it is too verbose.
 
 **Jordan**: I agree with Wunder here.
 
+**MacDonald**: I would agree that at present using binary as an alternative MTI makes sense. Initially I see this as only being used where there is a huge volume of threat information being shared, but slowly over time as threat sharing becomes more popular and the tools get more refined I see this becoming the main MTI.
+
 ## Conclusions
 
 **Wunder**: If you were to ask me the format that I prefer to use personally knowing what I know now it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
 
 **Jordan**: From what I have heard from the developers and I have talked to, there is nearly unanimous desire for JSON.  I also believe JSON is easier to work with and it would be my choice.  If we were to chose XML, we would need to drastically clean it up and make it more JSON like.  Further, most groups use JSON on the backend to store their STIX data, so we should just give it to them in the format they are using on the backend. 
+
+**MacDonald**: I would prefer binary from a purists perspective, due to it being the smallest bandwidth consumption. But I also recognize there is a chance of alienating current users by such a large jump. I would be fine with JSON as the primary MTI, with a binary protocol selected as an alternative (after a bakeoff involving real data).
