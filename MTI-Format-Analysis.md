@@ -16,6 +16,8 @@ The MTI format MUST be supported across a wide variety of languages, minimally P
 
 **Jordan**: Must have languages also include C, C++, PHP, Go, Ruby, Perl. The nice to have list is a lot larger. 
 
+**Davidson**: I think we should consider dependencies. For instance, in most (all?) languages, XML introduces a dependency on an XML library. My preference (not requirement) is that the MTI choice does not introduce a dependency.
+
 ### 2. Schema Validation (MUST)
 
 The MTI format MUST allow for instance documents/messages to be validated against a pre-defined schema that encodes rules for the format.
@@ -27,6 +29,8 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 **Barnum**: This seems like a pretty important criteria if we are striving for verifiable interoperability.
 
 **Jordan**: I am not sure this is really a requirement.  And some serialization libraries handle extra or missing data better than others.  XML and JSON both have schema validation, and I believe binary solutions do as well. So regardless, we should be covered here. 
+
+**Davidson**: I'm not sure this is a requirement either (I lean toward nice-to-have). I guess I need to be convinced that schema validation provides value in a production setting (vs just being a performance penalty).
 
 ### 3. Speed and Scalability (MUST)
 
@@ -42,6 +46,8 @@ The MTI format MUST be scalable to the level identified by the TC.
 
 **MacDonald**: I know of an organization that has TBs of threat information they are able to share daily, but they have no efficient way of sharing that using STIX/TAXII. It just won't cope at present. We need to concentrate on minimizing the bandwidth usage across the network as much as possible, as businesses won't want to be spending money on their WAN links just to get threat information. They would much rather spend their money on things that make money. 
 
+**Davidson**: I'm not sure this has any bearing on the MTI selection. However, I think it does matter in terms of the _design_ of the MTI selection. I'll posit that every option we've discussed so far (XML, JSON, CaptProto, etc) can meet or not meet (depending on design) any scalability requirements we might have. I'd vote to move this to design requirement.
+
 ### 4. Human-Readability (SHOULD)
 
 The MTI format SHOULD be a human-readable text format. This allows for easy debugging and usage of the format outside of tools when necessary.
@@ -55,6 +61,8 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 **Jordan**: I agree with Wunder, this is a nice to have. At the end of the day, it will be hundreds of applications that consume and process the STIX data and make it pretty for the end user. Even in the debugging use case the documents can be so large that it is painful to even make sense of them.  I think we would really need to create command line tools that make sense of the data for debugging.  
 
 **MacDonald**: I agree with Jordan and Wunder. If we have debugging and testing applications that make it easy to interact with the protocol, then there is no need to have the protocol itself human readable. We just need better tools. Who likes reading raw XML anyway?
+
+**Davidson**: I put this as "very nice to have" but not at the "requirement" level. If I consider how most security teams operate, they have people who can hack around / script a little bit, but aren't full blown software engineers. As a result, I think we have to aim simple if we ever want a security person to "pop open the hood" and do anything useful with STIX/TAXII. I think we want your typical security team to be able to "pop open the hood", but that's just my opinion. This gets into a tangent, but I see a world where a security person can subscribe to a TAXII channel, print messages to stdout, and see something they can work with.
 
 ### 5. Query Capability (SHOULD)
 
@@ -74,6 +82,7 @@ The MTI format SHOULD support some kind of standard document query capability (e
 * Each embedded protocol can choose if it needs the ability to query and respond.
 * * It makes TAXII loosely coupled, and highly cohesive - making it easier to create, maintain and enhance for the future
 
+**Davidson**: I would personally vote to make this a non-requirement. A format-based query mechanism makes a huge assumption about the underlying software implementation and IMO locks implementations to a very specific technology stack (all drawbacks). I agree wholeheartedly that we need to be able to query the information contained in STIX; we just don't need to be able to query the wire format.
 
 ### 6. Extension Capability (SHOULD)
 
@@ -89,6 +98,8 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 
 **MacDonald**: This is a problem for STIX, not TAXII. As I've said before, there should be loose coupling between STIX and TAXII, in the same way that there is between TCP/IP. There is a reason that TCP/IP has worked for decades, and a reason that IP can be used with UDP, ICMP, IGMP, etc... We should reflect those same principles in the development of TAXII/STIX.
 
+**Davidson**: I think all formats support this (nominally with a `Content-Type=<MIME-Type>; Content=<...>` structure) and therefore doesn't need to be considered as an MTI criteria.
+
 ### 7. Backwards-Compatibility (MAY)
 
 The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX, and TAXII. This would allow for easier upgrade paths.
@@ -100,6 +111,8 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 **Jordan**: I think STIX 2.0 is going to be a big enough change that people will need to refactor and rewrite code.  So this is not really a requirement at this point. STIX 1.x was about getting our feet wet and figuring out what we did not know or what we did wrong.  
 
 ** MacDonald **: STIX v2.0 should be a change. Large amounts of code will need change to support the new standard, so I'm not sure that backwards compatibility is key. We already need to run multiple python-stix libraries in order to generate multiple versions of STIX, so making the same requirement for STIX v2.0 doesn't concern me.
+
+**Davidson**: I don't understand. How can a MAY be a requirement? I think we should just pick the thing that meets our needs the best and go with it.
 
 ## Format Analysis
 
@@ -137,6 +150,11 @@ Wunder: One option we should consider is greatly simplifying the set of XML Sche
 * ability to carry any protocol within it to maintain upper level protocol flexibility
 I am not a fan of XML as it is too verbose.
 
+**Davidson**: Ok, a few opinions here
+* If we go XML, we need to simplify the schemas we have
+* I disagree with XML being more natural to work with many developers. While there are plenty of people who write code that works with XML, I can't say I've ever heard a preference for working with XML (this is anecdotal, but it's my experience).
+* As a con, I would add that XML generally introduces a dependency on a 3rd party library.
+* Personally, I just haven't seen a strong argument for XML.
 
 ### JSON
 
@@ -165,6 +183,9 @@ I am not a fan of XML as it is too verbose.
 **Jordan**: IMO, JSON is the best option between XML and Binary.  It is also a solution that will give us the ability to recruit lots of developers to write tools.  Further, everything I hear, JSON is a lot easier to work with, especially in web applications.
 
 **MacDonald**: I am not convinced that JSON is the answer, as binary protocols will have smaller bandwidth requirements, but I am also aware of the difficulty in developing using binary protocols and the lack of libraries on all end devices. So JSON may be a good 'halfway house' on the road to binary protocols. A valid scenario may be the use of JSON in most environments(e.g. client to endpoint), but the use of binary in high bandwidth situations (e.g. sharing between Google, Facebook and Microsoft)
+
+**Davidson**: I am generally for JSON. I recognize that other formats may be more performant, but I think JSON can be performant enough.
+
 
 ### Binary Format
 
@@ -200,6 +221,8 @@ I am not a fan of XML as it is too verbose.
 
 **MacDonald**: I would agree that at present using binary as an alternative MTI makes sense. Initially I see this as only being used where there is a huge volume of threat information being shared, but slowly over time as threat sharing becomes more popular and the tools get more refined I see this becoming the main MTI.
 
+**Davidson**: +1 to Wunder
+
 ## Conclusions
 
 **Wunder**: If you were to ask me the format that I prefer to use personally knowing what I know now it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
@@ -207,3 +230,5 @@ I am not a fan of XML as it is too verbose.
 **Jordan**: From what I have heard from the developers and I have talked to, there is nearly unanimous desire for JSON.  I also believe JSON is easier to work with and it would be my choice.  If we were to chose XML, we would need to drastically clean it up and make it more JSON like.  Further, most groups use JSON on the backend to store their STIX data, so we should just give it to them in the format they are using on the backend. 
 
 **MacDonald**: I would prefer binary from a purists perspective, due to it being the smallest bandwidth consumption. But I also recognize there is a chance of alienating current users by such a large jump. I would be fine with JSON as the primary MTI, with a binary protocol selected as an alternative (after a bakeoff involving real data).
+
+**Davidson**: I generally prefer JSON, and I'd like to move forward with JSON as a strawman MTI.
