@@ -110,7 +110,7 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 
 **Jordan**: I think STIX 2.0 is going to be a big enough change that people will need to refactor and rewrite code.  So this is not really a requirement at this point. STIX 1.x was about getting our feet wet and figuring out what we did not know or what we did wrong.  
 
-** MacDonald **: STIX v2.0 should be a change. Large amounts of code will need change to support the new standard, so I'm not sure that backwards compatibility is key. We already need to run multiple python-stix libraries in order to generate multiple versions of STIX, so making the same requirement for STIX v2.0 doesn't concern me.
+** MacDonald**: STIX v2.0 should be a change. Large amounts of code will need change to support the new standard, so I'm not sure that backwards compatibility is key. We already need to run multiple python-stix libraries in order to generate multiple versions of STIX, so making the same requirement for STIX v2.0 doesn't concern me.
 
 **Davidson**: I don't understand. How can a MAY be a requirement? I think we should just pick the thing that meets our needs the best and go with it.
 
