@@ -261,6 +261,36 @@ I am not a fan of XML as it is too verbose.
 
 **Davidson**: +1 to Wunder
 
+### RDF (JSON Serialization)
+
+**PRO**  
+* Strong cross-language support (equal to XML)
+* Medium-strong tooling support (somewhat worse than XML, but by no means bad)
+* Multiple open source implementations in multiple languages, including repositories
+* Can Map to internal SQL data
+* Strong schema and semantic validation
+* Human-readable
+* Based on a simple data model
+* Less verbose than unconstrained XML
+* Inherently distributes based on use of URI
+* Standardized by W3C
+* Has full query language (SPARQL)
+* Easy to generate from logical models such as in UML
+* Provides for a very flexible distributed data graph (linked data)
+* Serialization can optionally be hierarchical.
+* Natural progression to use of deeper semantics within application
+* Can be used in REST, query, request/reply or pub/sub interactions
+
+**CON**
+* Less well known
+* Graph structure a leap for some programmers
+* Individual "triples" (the fundamental element) are not identified and so can't have metadata (e.g. source), this can be overcome but requires a specific style of use
+* Can be more verbose than some other formats
+
+#### Discussion
+**Casanave**: If there is "buy in" to the no dominate decomposition and distribution requirements, this is about the only game in town. If there is not buy-in to those requirements the alternative is a LOT of smaller and more purpose-specific "exchange formats" for specific purposes mapped to a broader reference model - so no one MTI. A single encapsulated single decomposition will NEVER meet the CTI community needs.
+
+
 ## Conclusions
 
 **Wunder**: If you were to ask me the format that I prefer to use personally knowing what I know now it would be JSON: it's MUCH easier to work with in the languages I use and because it's so much less powerful in XML it's easier to stay simple and focus on what you want to say rather than encoding things perfectly to support validation. The two big downsides of JSON are that JSON schema is less reliable than XML schema and that tooling support in enterprise/government products are much better in XML. So I would not be upset if XML were chosen.
@@ -274,3 +304,5 @@ I am not a fan of XML as it is too verbose.
 **Kirillov**: +1 for JSON as the MTI. I feel that a binary format may be suitable as a secondary implementation. However, I do worry about the potential for fragmentation by allowing for any number of serializations. I think we should seriously considering limiting serializations to one MTI and one alternative format.
 
 **Anderson**: JSON is very popular and arguably more approachable than XML for the average developer. Moving to JSON may improve adoption of STIX. However, I'm not convinced that this standard needs an MTI format at all. If this standard can clearly define unambiguous models at a high level, then implementing various formats will be (nearly?) trivial and can be accomplished by others. IMHO, our time may be best spent removing ambiguity from the STIX models.
+
+**Casanave**: First, is one MTI a good idea? Will it stand the test of time and very different needs? Would MLD (Mandatory logical data) work better? If developers code to the logical data they will be happier over time and support more data formats and use cases as they come. If one MTI is required it MUST be a distributed graph model, this is the only thing that has a chance of wide scale success, beyond sending about an arbitrarily list of indicators. The XML format CAN be made general to be a graph and distributed, and the current format starts in that direction. But XML schema is not great for this and it becomes complex - RDF is built for it and is standard. The JSON representation reads well and is not hard to utilize.
