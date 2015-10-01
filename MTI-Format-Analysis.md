@@ -36,6 +36,8 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 
 **Kirillov**: For schema validation to really be useful, our data model has to be much more constrained. Given that almost all of STIX/CybOX is optional, and many of the fields are free-form strings, our current XML schema validation doesn't give us much beyond verifying general document structure. Accordingly, I'd say this should be a SHOULD and not a MUST.
 
+**Casanave**: Over constrained "schema validation" can work against interoperability. For example, is a piece of data that is well formed against a schema I don't understand invalid? Does it require information I may not know or may not be able to share? Consider 3 levels: If you say it, this is how. You must say this. You can't say anything else.
+
 ### 3. Speed and Scalability (MUST)
 
 The MTI format MUST be scalable to the level identified by the TC.
@@ -72,6 +74,8 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 
 **Kirillov**: I was originally in the MUST camp for this one, but I think it should really be a SHOULD. The reality is that, given the decentralized (i.e., reference-heavy) structure of STIX and CybOX, it will be difficult for humans to consume no matter which MTI we choose.
 
+**Casanave**: Agree with "nice to have"
+
 ### 5. Query Capability (SHOULD)
 
 The MTI format SHOULD support some kind of standard document query capability (e.g. XPath).
@@ -93,6 +97,8 @@ The MTI format SHOULD support some kind of standard document query capability (e
 **Davidson**: I would personally vote to make this a non-requirement. A format-based query mechanism makes a huge assumption about the underlying software implementation and IMO locks implementations to a very specific technology stack (all drawbacks). I agree wholeheartedly that we need to be able to query the information contained in STIX; we just don't need to be able to query the wire format.
 
 **Kirillov**: I'm in the camp that this shouldn't be a requirement. At best it's a nice-to-have; most query capabilities can be achieved with other methods, especially if the format is simple enough.
+
+**Casanave**: I think this requirement is at the wrong level. The issue is not what you can do in one document - that is an internal processing issue. The issue is accessing large scale distributed data - you may not get that in a "message", you need to be able to query repositories at "web scale". Thus I would suggest distributed query a "must".
 
 ### 6. Extension Capability (SHOULD)
 
@@ -127,6 +133,20 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 **Davidson**: I don't understand. How can a MAY be a requirement? I think we should just pick the thing that meets our needs the best and go with it.
 
 **Kirillov**: Agree with Terry and Bret - this shouldn't be a requirement for STIX 2.0/CybOX 3.0. Going forward, we may want to think about it more, but it shouldn't have any impact on our decisions for the next major version.
+
+### 7. No required dominate decomposition (MUST)
+
+The MTI format MUST support a wide variety of use cases and viewpoints. This implies that the information MUST NOT require one specific hierarchy in a communication but will allow the consumer of the information to select and structure the information they need in the decomposition applicable to their application and stakeholders. Must such solutions are "graph" structures but other approaches can be considered.
+
+#### Discussion
+
+
+### 7. Well formed and typed internal end external (web) references (MUST)
+
+No one information "package" is complete, additional detail, supporting information or other sources need to be accessible and linkable (e.g. linked data). Within a document links are required between entities else everything must be in a very strict value-only hierarchy. The MTI MUST support internal and external references to entities in a standards based format. Such references should correspond to the types defined in the data model.
+
+#### Discussion
+
 
 ## Format Analysis
 
