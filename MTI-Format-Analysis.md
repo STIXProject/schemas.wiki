@@ -279,7 +279,7 @@ I am not a fan of XML as it is too verbose.
 * Based on a simple data model
 * Less verbose than unconstrained XML
 * Inherently distributes based on use of URI
-* Standardized by W3C
+* Standardized by W3C: [JSON-LD](http://www.w3.org/TR/json-ld/)
 * Has full query language (SPARQL)
 * Easy to generate from logical models such as in UML
 * Provides for a very flexible distributed data graph (linked data)
