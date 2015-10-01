@@ -134,19 +134,25 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 
 **Kirillov**: Agree with Terry and Bret - this shouldn't be a requirement for STIX 2.0/CybOX 3.0. Going forward, we may want to think about it more, but it shouldn't have any impact on our decisions for the next major version.
 
-### 7. No required dominate decomposition (MUST)
+### 8. No required dominate decomposition (MUST)
 
 The MTI format MUST support a wide variety of use cases and viewpoints. This implies that the information MUST NOT require one specific hierarchy in a communication but will allow the consumer of the information to select and structure the information they need in the decomposition applicable to their application and stakeholders. Must such solutions are "graph" structures but other approaches can be considered.
 
 #### Discussion
+
 **Casanave**: Dominate decompositions work very well in coupled systems for one particular purpose under single management. CTI is none of that. The transition to thinking about what best supports a community is different than building a system. Instead of saying one viewpoint is "wrong" or "less important", lets not encode the viewpoint into the data structure - but allow them when it makes sense. In essence, this means moving from tabular or hierarchical data to graph data. Current STIX tries to do this in XML, it can be done but is cumbersome. There is more than one way to skin this cat, I have suggested RDF, but the fundamental requirement is about flexibility and broad applicability. The consideration is that more general data will be harder to program for, sorry.
 
-### 7. Well formed and typed internal end external (web) references (MUST)
+**Jordan**: This is not a MUST and if I understand what is being stated, then I disagree with it.  We need one way of doing things for the vast majority, 90+% of the use cases. Products and solutions need to be able to just work.  We need DLNA for CTI, this means a single format that everyone uses.  And for those people that needs something different and are only going to communicate within their niche eco-system, then they can do what ever they want.  But for wide-spread communication of CTI, we need one way and it should be native JSON, something everyone already fully understands and can use.
+
+### 9. Well formed and typed internal end external (web) references (MUST)
 
 No one information "package" is complete, additional detail, supporting information or other sources need to be accessible and linkable (e.g. linked data). Within a document links are required between entities else everything must be in a very strict value-only hierarchy. The MTI MUST support internal and external references to entities in a standards based format. Such references should correspond to the types defined in the data model.
 
 #### Discussion
+
 **Casanave**: It should be noted that, based on my understanding, current STIX does not use "REF" in a XML valid way. REF is only defined within a document but it is being used across documents. The XML standard for external references is "XPOINTER'. The URI is the standard way to reference things and should be used. 
+
+**Jordan**: I am not sure this is a MUST, more like a nice to have and I think we can do this with simple string values.
 
 ## Format Analysis
 
@@ -288,8 +294,10 @@ I am not a fan of XML as it is too verbose.
 * Can be more verbose than some other formats
 
 #### Discussion
+
 **Casanave**: If there is "buy in" to the no dominate decomposition and distribution requirements, this is about the only game in town. If there is not buy-in to those requirements the alternative is a LOT of smaller and more purpose-specific "exchange formats" for specific purposes mapped to a broader reference model - so no one MTI. A single encapsulated single decomposition will NEVER meet the CTI community needs.
 
+**Jordan**: Not sure how this differs from native JSON other than adding complexity and being something that the majority of developers will not understand.  We need an MTI that is super easy to implement and that the average opensource, web app, and APP developer can use today. Things that scare off developers, like XML, are not good options. 
 
 ## Conclusions
 
@@ -306,3 +314,5 @@ I am not a fan of XML as it is too verbose.
 **Anderson**: JSON is very popular and arguably more approachable than XML for the average developer. Moving to JSON may improve adoption of STIX. However, I'm not convinced that this standard needs an MTI format at all. If this standard can clearly define unambiguous models at a high level, then implementing various formats will be (nearly?) trivial and can be accomplished by others. IMHO, our time may be best spent removing ambiguity from the STIX models.
 
 **Casanave**: First, is one MTI a good idea? Will it stand the test of time and very different needs? Would MLD (Mandatory logical data) work better? If developers code to the logical data they will be happier over time and support more data formats and use cases as they come. If one MTI is required it MUST be a distributed graph model, this is the only thing that has a chance of wide scale success, beyond sending about an arbitrarily list of indicators. The XML format CAN be made general to be a graph and distributed, and the current format starts in that direction. But XML schema is not great for this and it becomes complex - RDF is built for it and is standard. The JSON representation reads well and is not hard to utilize. Note: I have no vested interest in RDF, I use it when it is the right choice.
+
+**Jordan**: We need a MTI and it should be JSON.  Is RDF or what ever better, maybe, I do not know enough about it. But what I do know is that JSON is highly favored by the development community and product managers.  Think of it this way....  Token Ring, FDDI, and ATM are much better solutions, however, Ethernet won.  JSON is the de facto solution for sharing data between applications and products today and looks to be the long-term solution.  Lets not fight against the grain.  
