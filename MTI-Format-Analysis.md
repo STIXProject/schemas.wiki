@@ -146,7 +146,7 @@ The MTI format MUST support a wide variety of use cases and viewpoints. This imp
 No one information "package" is complete, additional detail, supporting information or other sources need to be accessible and linkable (e.g. linked data). Within a document links are required between entities else everything must be in a very strict value-only hierarchy. The MTI MUST support internal and external references to entities in a standards based format. Such references should correspond to the types defined in the data model.
 
 #### Discussion
-
+**Casanave**: It should be noted that, based on my understanding, current STIX does not use "REF" in a XML valid way. REF is only defined within a document but it is being used across documents. The XML standard for external references is "XPOINTER'. The URI is the standard way to reference things and should be used. 
 
 ## Format Analysis
 
@@ -191,6 +191,7 @@ I am not a fan of XML as it is too verbose.
 * Personally, I just haven't seen a strong argument for XML.
 
 **Kirillov**: IMO, we don't really take advantage of the things that XML does well, such as schema validation. I don't see a strong argument to keeping it as the MTI.
+
 
 ### JSON
 
