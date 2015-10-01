@@ -18,6 +18,8 @@ The MTI format MUST be supported across a wide variety of languages, minimally P
 
 **Davidson**: I think we should consider dependencies. For instance, in most (all?) languages, XML introduces a dependency on an XML library. My preference (not requirement) is that the MTI choice does not introduce a dependency.
 
+**Kirillov**: I don't think native language support is a must. Honestly, I think isn't a huge consideration as whatever we end up picking will more than likely be well supported across a wide variety of languages, whether natively or through additional libraries.
+
 ### 2. Schema Validation (MUST)
 
 The MTI format MUST allow for instance documents/messages to be validated against a pre-defined schema that encodes rules for the format.
@@ -31,6 +33,8 @@ The MTI format MUST allow for instance documents/messages to be validated agains
 **Jordan**: I am not sure this is really a requirement.  And some serialization libraries handle extra or missing data better than others.  XML and JSON both have schema validation, and I believe binary solutions do as well. So regardless, we should be covered here. 
 
 **Davidson**: I'm not sure this is a requirement either (I lean toward nice-to-have). I guess I need to be convinced that schema validation provides value in a production setting (vs just being a performance penalty).
+
+**Kirillov**: For schema validation to really be useful, our data model has to be much more constrained. Given that almost all of STIX/CybOX is optional, and many of the fields are free-form strings, our current XML schema validation doesn't give us much beyond verifying general document structure. Accordingly, I'd say this should be a SHOULD and not a MUST.
 
 ### 3. Speed and Scalability (MUST)
 
@@ -48,6 +52,8 @@ The MTI format MUST be scalable to the level identified by the TC.
 
 **Davidson**: I'm not sure this has any bearing on the MTI selection. However, I think it does matter in terms of the _design_ of the MTI selection. I'll posit that every option we've discussed so far (XML, JSON, CaptProto, etc) can meet or not meet (depending on design) any scalability requirements we might have. I'd vote to move this to design requirement.
 
+**Kirillov**: I agree with John - speed and scalability are relative, so I think we need some harder metrics on this one. 
+
 ### 4. Human-Readability (SHOULD)
 
 The MTI format SHOULD be a human-readable text format. This allows for easy debugging and usage of the format outside of tools when necessary.
@@ -63,6 +69,8 @@ The MTI format SHOULD be a human-readable text format. This allows for easy debu
 **MacDonald**: I agree with Jordan and Wunder. If we have debugging and testing applications that make it easy to interact with the protocol, then there is no need to have the protocol itself human readable. We just need better tools. Who likes reading raw XML anyway?
 
 **Davidson**: I put this as "very nice to have" but not at the "requirement" level. If I consider how most security teams operate, they have people who can hack around / script a little bit, but aren't full blown software engineers. As a result, I think we have to aim simple if we ever want a security person to "pop open the hood" and do anything useful with STIX/TAXII. I think we want your typical security team to be able to "pop open the hood", but that's just my opinion. This gets into a tangent, but I see a world where a security person can subscribe to a TAXII channel, print messages to stdout, and see something they can work with.
+
+**Kirillov**: I was originally in the MUST camp for this one, but I think it should really be a SHOULD. The reality is that, given the decentralized (i.e., reference-heavy) structure of STIX and CybOX, it will be difficult for humans to consume no matter which MTI we choose.
 
 ### 5. Query Capability (SHOULD)
 
@@ -84,6 +92,8 @@ The MTI format SHOULD support some kind of standard document query capability (e
 
 **Davidson**: I would personally vote to make this a non-requirement. A format-based query mechanism makes a huge assumption about the underlying software implementation and IMO locks implementations to a very specific technology stack (all drawbacks). I agree wholeheartedly that we need to be able to query the information contained in STIX; we just don't need to be able to query the wire format.
 
+**Kirillov**: I'm in the camp that this shouldn't be a requirement. At best it's a nice-to-have; most query capabilities can be achieved with other methods, especially if the format is simple enough.
+
 ### 6. Extension Capability (SHOULD)
 
 The MTI format SHOULD support replaceable types (i.e. extensions). For example, the test mechanism construct would need to support Snort, YARA, OpenIOC, etc.
@@ -100,6 +110,8 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 
 **Davidson**: I think all formats support this (nominally with a `Content-Type=<MIME-Type>; Content=<...>` structure) and therefore doesn't need to be considered as an MTI criteria.
 
+**Kirillov**: This seems to be more of a data model issue rather than one that impacts the MTI directly. There are likely ways to implement extension points in any MTI, even if they're not explicitly defined.
+
 ### 7. Backwards-Compatibility (MAY)
 
 The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX, and TAXII. This would allow for easier upgrade paths.
@@ -113,6 +125,8 @@ The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX
 ** MacDonald**: STIX v2.0 should be a change. Large amounts of code will need change to support the new standard, so I'm not sure that backwards compatibility is key. We already need to run multiple python-stix libraries in order to generate multiple versions of STIX, so making the same requirement for STIX v2.0 doesn't concern me.
 
 **Davidson**: I don't understand. How can a MAY be a requirement? I think we should just pick the thing that meets our needs the best and go with it.
+
+**Kirillov**: Agree with Terry and Bret - this shouldn't be a requirement for STIX 2.0/CybOX 3.0. Going forward, we may want to think about it more, but it shouldn't have any impact on our decisions for the next major version.
 
 ## Format Analysis
 
@@ -156,6 +170,8 @@ I am not a fan of XML as it is too verbose.
 * As a con, I would add that XML generally introduces a dependency on a 3rd party library.
 * Personally, I just haven't seen a strong argument for XML.
 
+**Kirillov**: IMO, we don't really take advantage of the things that XML does well, such as schema validation. I don't see a strong argument to keeping it as the MTI.
+
 ### JSON
 
 **PRO**  
@@ -186,6 +202,7 @@ I am not a fan of XML as it is too verbose.
 
 **Davidson**: I am generally for JSON. I recognize that other formats may be more performant, but I think JSON can be performant enough.
 
+**Kirillov**: JSON seems to be on the path of eclipsing XML as the defacto serialization for web applications and message transport, has less overhead, and has wide language support. I feel that its downsides of less powerful schema support and potential lack of support in certain domains (enterprise/government products) are outweighed by these benefits. 
 
 ### Binary Format
 
@@ -232,3 +249,5 @@ I am not a fan of XML as it is too verbose.
 **MacDonald**: I would prefer binary from a purists perspective, due to it being the smallest bandwidth consumption. But I also recognize there is a chance of alienating current users by such a large jump. I would be fine with JSON as the primary MTI, with a binary protocol selected as an alternative (after a bakeoff involving real data).
 
 **Davidson**: I generally prefer JSON, and I'd like to move forward with JSON as a strawman MTI.
+
+**Kirillov**: +1 for JSON as the MTI. I feel that a binary format may be suitable as a secondary implementation. However, I do worry about the potential for fragmentation by allowing for any number of serializations. I think we should seriously considering limiting serializations to one MTI and one alternative format.
