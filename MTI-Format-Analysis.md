@@ -118,6 +118,9 @@ The MTI format SHOULD support replaceable types (i.e. extensions). For example, 
 
 **Kirillov**: This seems to be more of a data model issue rather than one that impacts the MTI directly. There are likely ways to implement extension points in any MTI, even if they're not explicitly defined.
 
+**Athias**: I would assert that this should be a MUST rather than a SHOULD.
+NB: IODEF, CAPEC, CVE, CWE, CPE, etc. are currently XML based
+
 ### 7. Backwards-Compatibility (MAY)
 
 The MTI format MAY be backwards-compatible with previous versions of STIX, CybOX, and TAXII. This would allow for easier upgrade paths.
@@ -153,6 +156,16 @@ No one information "package" is complete, additional detail, supporting informat
 **Casanave**: It should be noted that, based on my understanding, current STIX does not use "REF" in a XML valid way. REF is only defined within a document but it is being used across documents. The XML standard for external references is "XPOINTER'. The URI is the standard way to reference things and should be used. 
 
 **Jordan**: I am not sure this is a MUST, more like a nice to have and I think we can do this with simple string values.
+
+### 10. Support of digital signatures or/and encryption (SHOULD)
+
+Integrity and Confidentiality + Traceability and Non-Repudiation are important security principles.
+If identified as a requirement, while there are known mechanisms for XML (for objects and content, without speaking about ease of implementation), are there good ones for JSON?
+
+#### Discussion
+
+**Athias**: MUST be evaluated as a requirement
+
 
 ## Format Analysis
 
