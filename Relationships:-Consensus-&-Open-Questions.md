@@ -31,19 +31,19 @@ We should allow users to define and use their own custom types of relationships.
 
 ##### Open Questions
 
-* Is there an expectation or need for validation based on these custom relationship types?
-* How should these custom relationships be defined?
-    * A free-form string?
-    * A value from a custom controlled vocabulary?
+1. Is there an expectation or need for validation based on these custom relationship types?
+1. How should these custom relationships be defined?
+    1. A free-form string?
+    1. A value from a custom controlled vocabulary?
 
 #### Allow bi-directional relationships
 We should allow for bi-directional relationships to be expressed and used in STIX. This does not necessarily mean that we have a separate structure for them, but rather that STIX does not enforce unidirectionality when used to build graph edges.
 
 ##### Open Questions
 
-* Do we require the ability to explicitly specify whether a relationship is bidirectional?
-    * If so, how should this be done?
-        * Should this be done in a single relationship structure (e.g., `is_bidirectional = true`)?
-        * Should this be done with a separate `BidirectionalRelationship` structure?
-        * Or, should this be done by having explicit semantic understanding of whether a particular type of relationships (e.g., "Contains") is bidirectional or unidirectional?
-    * If so, is this something that MUST be defined in STIX 2.0, or can it be added in a point release?
+1. Do we require the ability to explicitly specify whether a relationship is bidirectional?
+    1. If so, how should this be done?
+        1. Should this be done in a single relationship structure (e.g., `is_bidirectional = true`)?
+        1. Should this be done with a separate `BidirectionalRelationship` structure?
+        1. Or, should this be done by having explicit semantic understanding of whether a particular type of relationships (e.g., "Contains") is bidirectional or unidirectional?
+    1. If so, is this something that MUST be defined in STIX 2.0, or can it be added in a point release?
