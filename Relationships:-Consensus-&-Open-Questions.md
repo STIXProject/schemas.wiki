@@ -19,12 +19,13 @@ We should help users NOT shoot themselves in the foot with the generic relations
 
 ##### Open Questions
 1. Where should this set of established relationships be defined?
-    1. At the data model level?
-    1. At the specification level?
-    1. Both?
+    * **(A)** At the data model level?
+    * **(B)** At the specification level?
+    * **(C)** Both?
 1. Should these relationships be validated at the serialization level?
-    1. If so, which particular mechanism should be used to capture these "default" relationships?
-        1. A controlled vocabulary? An enumeration? 
+    * If so, which particular mechanism should be used to capture these "default" relationships?
+        * **(A)** A controlled vocabulary?
+        * **(B)** An enumeration?
 
 #### Allow user-defined relationship types
 We should allow users to define and use their own custom types of relationships. For instance, a new type of relationship may be discovered between STIX TTPs and Indicators that is not included in the default set of relationships. 
