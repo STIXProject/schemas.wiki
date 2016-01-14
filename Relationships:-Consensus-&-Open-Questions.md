@@ -15,7 +15,7 @@ We should allow generic types of relationships, i.e., those that are not constra
 * Should this generic relationship exist by itself, or be defined in conjunction with other sub-classed relationships?
 
 #### Help users NOT shoot themselves in the foot
-We should help users NOT shoot themselves in the foot with the generic relationship, by defining a set of established relationship types and their semantics. Both STIX and CybOX already do this to an extent with their various controlled vocabularies.
+We should help users NOT shoot themselves in the foot with the generic relationship, by defining a set of established relationship types along with their semantics. Both STIX and CybOX already do this to an extent with their various controlled vocabularies.
 
 ##### Open Questions
 1. Where should this set of established relationships be defined?
@@ -46,5 +46,5 @@ We should allow for bi-directional relationships to be expressed and used in STI
     1. If so, how should this be done?
         * **(A)** Should this be done in a single relationship structure (e.g., `is_bidirectional = true`)?
         * **(B)** Should this be done with a separate `BidirectionalRelationship` structure?
-        * **(C)** Or, should this be done by having explicit semantic understanding of whether a particular type of relationships (e.g., "Contains") is bidirectional or unidirectional?
+        * **(C)** Or, should this be done by defining the explicit semantics of each relationship type (e.g., "Contains") and accordingly whether it is bidirectional or unidirectional?
     1. If so, is this something that MUST be defined in STIX 2.0, or can it be added in a point release?
