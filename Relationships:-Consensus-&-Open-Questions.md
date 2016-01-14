@@ -12,7 +12,7 @@ We should allow generic types of relationships, i.e., those that are not constra
 
 ##### Open Questions
 
-* Should this generic relationship exist by itself, or be defined in conjunction with other sub-classed relationships?
+1. Should this generic relationship exist by itself, or be defined in conjunction with other sub-classed relationships?
 
 #### Help users NOT shoot themselves in the foot
 We should help users NOT shoot themselves in the foot with the generic relationship, by defining a set of established relationship types along with their semantics. Both STIX and CybOX already do this to an extent with their various controlled vocabularies.
