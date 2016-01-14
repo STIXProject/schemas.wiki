@@ -18,13 +18,13 @@ We should allow generic types of relationships, i.e., those that are not constra
 We should help users NOT shoot themselves in the foot with the generic relationship, by defining a set of established relationship types and their semantics. Both STIX and CybOX already do this to an extent with their various controlled vocabularies.
 
 ##### Open Questions
-* Where should this set of established relationships be defined?
-    * At the data model level?
-    * At the specification level?
-    * Both?
-* Should these relationships be validated at the serialization level?
-    * If so, which particular mechanism should be used to capture these "default" relationships?
-        * A controlled vocabulary? An enumeration? 
+1. Where should this set of established relationships be defined?
+    1. At the data model level?
+    1. At the specification level?
+    1. Both?
+1. Should these relationships be validated at the serialization level?
+    1. If so, which particular mechanism should be used to capture these "default" relationships?
+        1. A controlled vocabulary? An enumeration? 
 
 #### Allow user-defined relationship types
 We should allow users to define and use their own custom types of relationships. For instance, a new type of relationship may be discovered between STIX TTPs and Indicators that is not included in the default set of relationships. 
