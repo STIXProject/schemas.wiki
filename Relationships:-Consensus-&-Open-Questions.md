@@ -38,7 +38,7 @@ We should allow users to define and use their own custom types of relationships.
     * **(B)** A value from a custom controlled vocabulary?
 
 #### Allow bi-directional relationships
-We should allow for bi-directional relationships to be expressed and used in STIX. This does not necessarily mean that we have a separate structure for them, but rather that STIX does not enforce unidirectionality when used to build graph edges.
+We should allow for bi-directional relationships to be expressed and used in STIX. This does not necessarily mean that we define a method for expressing them explicitly, but rather that STIX does not enforce unidirectionality when used to build graph edges.
 
 ##### Open Questions
 
