@@ -26,6 +26,9 @@ We should help users NOT shoot themselves in the foot with the generic relations
     * If so, which particular mechanism should be used to capture these "default" relationships?
         * **(A)** A controlled vocabulary?
         * **(B)** An enumeration?
+1. What language should we use to describe relationships?
+    * **(A)** "Uni-directional" / "Bi-directional"?
+    * **(B)** "Directed" / "Undirected"?
 
 #### Allow user-defined relationship types
 We should allow users to define and use their own custom types of relationships. For instance, a new type of relationship may be discovered between STIX TTPs and Indicators that is not included in the default set of relationships. 
